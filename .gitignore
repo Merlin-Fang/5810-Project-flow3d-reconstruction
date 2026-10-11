@@ -1,4 +1,12 @@
 # Byte-compiled / optimized / DLL files
+# Local datasets and generated experiment artifacts
+data/*
+!data/.gitkeep
+runs/*
+!runs/.gitkeep
+wandb/
+ShapeNetCompletion.zip
+
 __pycache__/
 *.py[codz]
 *$py.class

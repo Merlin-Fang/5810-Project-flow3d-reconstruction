@@ -83,15 +83,9 @@ ShapeNet CAD model
       +--> render depth from camera -> partial observation
 ```
 
-The official PCN data commonly uses:
-
-$$
-N_{\mathrm{input}} = 2048,
-\qquad
-N_{\mathrm{GT}} = 16384.
-$$
-
-For a first class-project implementation, this is a very convenient scale to copy.
+Use the released depth-derived partial clouds as inputs and the released 16,384-point
+complete clouds as targets. Native partial point counts vary; do not synthesize inputs
+from complete clouds or force a fixed input size.
 
 ---
 
@@ -207,216 +201,65 @@ For the first experiment:
 
 > Use the **car-only PCN/ShapeNet subset** if it is easy to download and parse.
 
-If parsing the original LMDB format becomes annoying, use ShapeNet meshes directly and write a lightweight preprocessing pipeline.
+The local `ShapeNetCompletion.zip` already supplies partial and complete PCD files
+for all three official splits. Use those files rather than generating replacement data.
 
 ---
 
-# 4. First dataset version: keep it simple
+# 4. Required dataset protocol
 
-The fastest useful dataset pair is:
+Use the supplied PCN partial/complete pairs in `ShapeNetCompletion.zip`.
 
-$$
-(X_{\mathrm{obs}}, X_{\mathrm{GT}}).
-$$
+- Training: 5,677 cars, eight released views (00–07), 45,416 pairs.
+- Validation: 100 cars, one released view (00), 100 pairs.
+- Test: 150 cars, one released view (00), 150 pairs.
+- Targets: all 16,384 points in each released complete cloud.
+- Training partials: 225–2,048 points; median 798 in the inspected archive.
 
-For each complete ground-truth point cloud:
-
-$$
-X_{\mathrm{GT}} \in \mathbb{R}^{N_{\mathrm{GT}}\times 3},
-$$
-
-construct a sparse observation.
-
-## Version A: simplest debug dataset
-
-Randomly sample:
-
-$$
-N_{\mathrm{obs}} = 2048
-$$
-
-points from the dense cloud, then optionally add Gaussian noise:
-
-$$
-X_{\mathrm{obs}}
-=
-\operatorname{Subsample}(X_{\mathrm{GT}})
-+
-\epsilon,
-$$
-
-with
-
-$$
-\epsilon \sim \mathcal{N}(0,\sigma^2 I).
-$$
-
-Suggested first sizes:
-
-$$
-N_{\mathrm{obs}} = 2048,
-\qquad
-N_{\mathrm{GT}} = 16384.
-$$
-
-This dataset is **not intended to be our final realistic MVS simulation**. It is only the first milestone so we can verify:
-
-- data loading;
-- model forward pass;
-- training;
-- sampling;
-- metrics;
-- plotting;
-- baselines.
+An observation is read from its `partial/02958343/<model>/<view>.pcd` file and its
+matching target from `complete/02958343/<model>.pcd`. Preserve the supplied point
+order and coordinates. Random point sampling from ground truth, artificial noise,
+coordinate renormalization, and target subsampling are excluded from this pipeline.
 
 ---
 
-# 5. Second dataset version: view-based sparse observations
+# 5. Storage and loading
 
-Once the simple pipeline works, make the data more realistic.
+Store each full target once per object. Store every supplied partial scan in a flat
+float32 array with offsets; native input lengths vary. Packed batches include the
+length of each scan, so batching does not discard or add points. Integrating the FM
+trainer requires handling these lengths correctly.
 
-Use a virtual camera and produce partial observations from a dense object.
-
-Conceptually:
-
-```text
-dense ShapeNet object
-      |
-      v
-choose virtual camera
-      |
-      v
-visible surface only
-      |
-      v
-subsample + noise
-      |
-      v
-X_obs
-```
-
-This can be implemented either by:
-
-1. using PCN's provided partial views; or
-2. rendering depth maps from ShapeNet meshes ourselves.
-
-This version creates spatially structured sparsity rather than uniformly deleting points.
+An epoch visits every supplied training view/target pair once. Shuffle pair order
+only; scan coordinates and target contents remain unchanged.
 
 ---
 
-# 6. Third dataset version: approximate few-view MVS
+# 6. Data inspection and provenance
 
-This is the intended final data direction if time allows.
-
-Place several virtual cameras:
-
-$$
-C_1,\dots,C_K.
-$$
-
-For every surface point $x$, define its view support:
-
-$$
-s(x)
-=
-\#\{C_i \text{ that can observe } x\}.
-$$
-
-Then make sparsity/noise depend on support.
-
-For example:
-
-```text
-high support  -> high retention, low noise
-medium support -> medium retention, medium noise
-low support -> low retention, higher noise
-```
-
-Conceptually:
-
-$$
-P(\text{retain }x \mid s(x)=3)
->
-P(\text{retain }x \mid s(x)=2)
->
-P(\text{retain }x \mid s(x)=1).
-$$
-
-Optional additions:
-
-- larger noise in weakly supported regions;
-- contiguous holes;
-- a small percentage of outliers;
-- stronger degradation at grazing viewing angles.
-
-This is meant to approximate the behavior of few-view MVS, where reconstruction quality is non-uniform across the surface.
-
-COLMAP reference:
-
-https://colmap.github.io/
-
-COLMAP documentation explains the standard pipeline:
-
-```text
-SfM
- ->
-camera poses + sparse geometry
- ->
-MVS depth / normal estimation
- ->
-depth-map fusion
- ->
-dense point cloud
-```
+Display released partial inputs beside their complete targets using shared cameras,
+axis limits, and point sizes. The notebook should let us choose an object and one of
+its supplied camera views. Verify prepared arrays against the actual source PCDs,
+including point order, before training.
 
 ---
 
 # 7. Data split
 
-Split by **object identity**, not by generated observation.
-
-Bad:
-
-```text
-car A, view 1 -> train
-car A, view 2 -> test
-```
-
-Good:
-
-```text
-car A -> train only
-car B -> train only
-car C -> validation only
-car D -> test only
-```
-
-Use the dataset's official split if available.
-
-Otherwise use something like:
-
-```text
-70% train
-15% validation
-15% test
-```
-
-For evaluation, keep corruption seeds fixed.
+Use the published PCN object splits. All views of an object belong to the same split.
+Reject missing views, unexpected objects, duplicate identities, and train/validation/
+test overlap. Validation and test use their single supplied view, without regenerated
+observations or corruption seeds.
 
 ---
 
-# 8. Normalization
+# 8. Coordinates
 
-All objects should use a consistent coordinate normalization before entering any method.
+Keep the released coordinate frame and canonical orientation for both partial inputs
+and complete targets. Apply no extra centering, scaling, rotation, or noise.
 
-Suggested:
-
-1. center the point cloud at the origin;
-2. scale it to a fixed bounding-box size or unit sphere.
-
-For the first version, keep the dataset's canonical orientation.
-
-Do not add arbitrary 3D rotation augmentation until the basic experiment works.
+The original PCN trainer caps partial inputs at 3,000 points. This archive's car
+inputs are at most 2,048 points, so that cap would not truncate any of these scans.
 
 ---
 
@@ -748,55 +591,22 @@ If time allows, add:
 
 ---
 
-# 15. Suggested repository structure
-
-Do not reorganize existing working model code unnecessarily.
-
-A reasonable structure is:
+# 15. Repository structure
 
 ```text
 repo/
 ├── README.md
 ├── PROJECT_PLAN.md
-├── requirements.txt
-│
-├── models/
-│   ├── ... existing Flow Matching files ...
-│   └── ...
-│
-├── src/
-│   ├── data/
-│   │   ├── dataset.py
-│   │   ├── normalize.py
-│   │   ├── corrupt.py
-│   │   └── cameras.py
-│   │
-│   ├── baselines/
-│   │   ├── raw.py
-│   │   └── kde.py
-│   │
-│   ├── eval/
-│   │   ├── chamfer.py
-│   │   ├── metrics.py
-│   │   └── rendering.py
-│   │
-│   └── visualization/
-│       └── pointcloud.py
-│
-├── scripts/
-│   ├── prepare_data.py
-│   ├── train_flow.py
-│   ├── evaluate.py
-│   └── render_results.py
-│
-├── configs/
-│   ├── data.yaml
-│   └── experiment.yaml
-│
-└── outputs/
+├── data/                         # raw and prepared PCN data, ignored by Git
+├── data_processing/              # preparation, loading, inspection, requirements, tests
+│   └── notebooks/01_dataset_inspection.ipynb
+├── models/                       # existing Flow Matching implementations
+├── configs/                      # experiment settings
+├── scripts/                      # transferred training/evaluation machinery
+├── src/flow3d/                   # baseline/evaluation placeholders
+├── notebooks/03_results_comparison.ipynb
+└── runs/                         # generated artifacts, ignored by Git
 ```
-
-Adapt this to the existing repository rather than forcing a rewrite.
 
 ---
 
@@ -840,21 +650,11 @@ car
 
 ---
 
-## Milestone 3 — generate simple observations
+## Milestone 3 — verify released observations
 
-Implement:
-
-```text
-X_GT
- ->
-random sample 2048 points
- ->
-optional Gaussian noise
- ->
-X_obs
-```
-
-Save several visual examples.
+Load each supplied partial view and its matching complete target. Verify source
+coordinate equality and all eight training views, then display partial/complete
+comparisons. Do not generate replacement observations.
 
 ---
 
@@ -871,8 +671,8 @@ Test them on known cases:
 
 ```text
 GT vs GT -> near zero
-GT vs noisy GT -> larger
-sparse GT vs GT -> worse coverage
+different complete objects -> larger
+released partial vs complete target -> worse coverage
 ```
 
 ---
@@ -927,29 +727,10 @@ Save:
 
 ---
 
-## Milestone 9 — view-based observations
+## Milestone 9 — analyze native partiality
 
-Replace random subsampling with either:
-
-- PCN partial views; or
-- our own virtual-camera observations.
-
-Repeat the same benchmark.
-
----
-
-## Milestone 10 — MVS-like corruption
-
-Only if time permits.
-
-Add:
-
-- support-dependent sparsity;
-- noise;
-- holes;
-- outliers.
-
-This moves the project closer to the motivating few-view reconstruction problem.
+Compare performance across the supplied views and native input-point-count ranges.
+Use the same released scans throughout training and evaluation.
 
 ---
 
@@ -966,10 +747,7 @@ This is useful for the final presentation but should not block the core 3D evalu
 If time becomes tight, the project is still valid if we finish only:
 
 ```text
-PCN / ShapeNet dense GT
-       |
-       v
-synthetic sparse/noisy observations
+Released PCN partial input + matching complete target
        |
        +---------> Raw
        |
@@ -986,7 +764,7 @@ and report:
 - Chamfer;
 - coverage;
 - visual examples;
-- performance vs different sparsity/noise levels.
+- performance across native input counts and supplied camera views.
 
 That is already enough for a coherent class project.
 
@@ -994,81 +772,18 @@ That is already enough for a coherent class project.
 
 # 18. Experiments worth doing
 
-## Experiment A — sparsity
-
-Vary number of observed points:
-
-$$
-N_{\mathrm{obs}}
-\in
-\{256, 512, 1024, 2048, 4096\}.
-$$
-
-Plot:
-
-```text
-Chamfer vs number of observed points
-```
-
-for:
-
-- Raw;
-- KDE;
-- Flow.
+Analyze Raw, KDE, and Flow performance across bins of the **supplied** input point
+counts, supplied viewing directions, and object geometry. Keep the full 16,384-point
+target for every case. These comparisons do not alter the observations.
 
 ---
 
-## Experiment B — noise
+# 19. Immediate engineering target
 
-Vary:
-
-$$
-\sigma.
-$$
-
-Plot:
-
-```text
-Chamfer vs Gaussian noise level
-```
-
-This tests robustness.
-
----
-
-## Experiment C — upsampling ratio
-
-If practical, vary:
-
-$$
-r
-=
-\frac{N_{\mathrm{output}}}{N_{\mathrm{input}}}.
-$$
-
-For example:
-
-$$
-r \in \{2,4,8\}.
-$$
-
----
-
-## Experiment D — view-based partiality
-
-Later, compare performance as input views become more limited.
-
-This is closest to the original few-image motivation.
-
----
-
-# 19. What Codex should do first
-
-Recommended first request to Codex:
-
-> Inspect the existing repository without changing the model implementation. Determine how the files under `models/` are intended to train and sample. Then build the smallest possible data/evaluation pipeline around the existing model for a point-cloud task. Start with one ShapeNet/PCN category, use dense GT point clouds, generate 2048-point sparse observations by random subsampling, and implement Chamfer plus raw and KDE baselines. Keep components modular so we can later replace random subsampling with view-based/MVS-like corruption.
-
-That should be the immediate engineering target.
+Use the existing model implementations with the released partial/complete car pairs.
+The data pipeline must preserve all input and target points. Implement any necessary
+variable-length model adapter explicitly, then compare Raw, KDE, and Flow using
+Chamfer and coverage. Do not generate synthetic inputs as a shortcut.
 
 ---
 
@@ -1118,4 +833,6 @@ https://github.com/Holmes-Alan/PUFM
 
 # 21. One-sentence summary
 
-> Start simple: use a standard dense ShapeNet/PCN point cloud as ground truth, synthetically degrade it into a sparse/noisy observation, compare Raw vs KDE vs the existing Flow Matching model using Chamfer/coverage, and only after that works add more realistic view-based/MVS-style corruption and downstream rendering.
+> Use the supplied PCN car partial/complete pairs and official splits, preserve every
+> released point, and compare Raw, KDE, and the existing Flow Matching model using
+> Chamfer, coverage, and downstream rendering.

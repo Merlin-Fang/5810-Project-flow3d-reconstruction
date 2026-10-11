@@ -1,0 +1,7 @@
+# Data preparation and inspection; use the existing flax-nnx environment.
+numpy>=1.26,<3
+ml-collections>=0.1
+matplotlib>=3.8
+scipy>=1.11
+nbformat>=5.9
+ipywidgets>=8.0
