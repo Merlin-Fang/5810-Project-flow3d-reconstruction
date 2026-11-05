@@ -34,17 +34,17 @@ def canonical_id(value, category=CAR_CATEGORY):
     return f"{cat}/{model}"
 
 
-def validate_splits(split_ids):
-    if set(split_ids) != set(SPLITS):
-        raise ValueError("must provide train, val, and test object IDs")
+def validate_splits(split_ids, *, required_splits=SPLITS):
+    if set(split_ids) != set(required_splits):
+        raise ValueError("must provide every requested official split's object IDs")
     sets = {}
-    for split in SPLITS:
+    for split in required_splits:
         ids = list(split_ids[split])
         if not ids or len(set(ids)) != len(ids):
             raise ValueError(f"{split}: empty split or duplicate object IDs")
         sets[split] = set(ids)
-    for i, left in enumerate(SPLITS):
-        for right in SPLITS[i + 1:]:
+    for i, left in enumerate(required_splits):
+        for right in required_splits[i + 1:]:
             overlap = sets[left] & sets[right]
             if overlap:
                 raise ValueError(f"object leakage between {left} and {right}: {sorted(overlap)[:5]}")

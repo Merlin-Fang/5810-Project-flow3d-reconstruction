@@ -52,7 +52,10 @@ class Batch:
 
 
 class PointCloudDataset:
-    def __init__(self, prepared_dir, *, train_seed=0, verify=False):
+    def __init__(self, prepared_dir, *, train_seed=0, verify=False, splits=SPLITS):
+        splits = tuple(splits)
+        if not splits or len(set(splits)) != len(splits) or not set(splits) <= set(SPLITS):
+            raise ValueError("splits must be a nonempty, unique selection of official splits")
         self.path = Path(prepared_dir).expanduser().resolve()
         manifest_path = self.path / "manifest.json"
         if not manifest_path.exists():
@@ -67,18 +70,18 @@ class PointCloudDataset:
             raise ValueError("dataset is not the released partial/complete protocol; reprepare from both source folders")
         if self.manifest.get("n_gt_points") != 16384:
             raise ValueError("PCN targets must contain all 16,384 released points")
-        self.ids = {s: tuple(json.loads((self.path / f"{s}_ids.json").read_text())) for s in SPLITS}
-        validate_splits(self.ids)
+        self.ids = {s: tuple(json.loads((self.path / f"{s}_ids.json").read_text())) for s in splits}
+        validate_splits(self.ids, required_splits=splits)
         self.points = {s: np.load(self.path / f"{s}_complete.npy", mmap_mode="r", allow_pickle=False)
-                       for s in SPLITS}
+                       for s in splits}
         self.partial = {s: np.load(self.path / f"{s}_partial.npy", mmap_mode="r", allow_pickle=False)
-                        for s in SPLITS}
+                        for s in splits}
         self.offsets = {s: np.load(self.path / f"{s}_offsets.npy", mmap_mode="r", allow_pickle=False)
-                        for s in SPLITS}
-        self.pairs = {s: json.loads((self.path / f"{s}_pairs.json").read_text()) for s in SPLITS}
-        self._rows = {s: {x: i for i, x in enumerate(self.ids[s])} for s in SPLITS}
+                        for s in splits}
+        self.pairs = {s: json.loads((self.path / f"{s}_pairs.json").read_text()) for s in splits}
+        self._rows = {s: {x: i for i, x in enumerate(self.ids[s])} for s in splits}
         self._pair_rows = {}
-        for split in SPLITS:
+        for split in splits:
             n_objects = len(self.ids[split])
             n_pairs = n_objects * VIEWS_PER_OBJECT[split]
             offsets = self.offsets[split]
@@ -104,15 +107,18 @@ class PointCloudDataset:
             if expected != self.manifest["fingerprint"]:
                 raise ValueError("invalid prepared-data fingerprint")
             for name, expected_hash in hashes.items():
+                if name.split("_", 1)[0] not in splits:
+                    continue
                 if Path(name).name != name or sha256_file(self.path / name) != expected_hash:
                     raise ValueError(f"prepared-data checksum mismatch: {name}")
         self.train_seed = int(train_seed)
-        self.train_ids, self.val_ids, self.test_ids = (self.ids[s] for s in SPLITS)
+        self.train_ids, self.val_ids, self.test_ids = (self.ids.get(s, ()) for s in SPLITS)
 
     @classmethod
     def build(cls, config):
         path = Path(config.data_root) / "pcn" / "processed" / config.dataset_version
-        return cls(path, train_seed=config.seed, verify=config.get("verify_data", False))
+        return cls(path, train_seed=config.seed, verify=config.get("verify_data", False),
+                   splits=config.get("data_splits", SPLITS))
 
     def ground_truth(self, split, object_id):
         if split not in SPLITS or object_id not in self._rows[split]:

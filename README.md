@@ -1,98 +1,62 @@
-# 5810-Project-flow3d-reconstruction
+# PCN Car completion with Flow Matching
 
-Sparse 3D point-cloud reconstruction with conditional Flow Matching.
+This project reconstructs a complete 3D car point cloud from a released partial
+scan. Merlin maintains the Flow Matching model and research experiments; the team
+baseline task is a small, observation-only **KDE baseline**.
 
-The data pipeline uses **released PCN partial/complete car pairs**. Inputs come directly
-from the archive's `partial/` files. Complete targets retain all 16,384 points. Native
-coordinates, point counts, camera views, and object splits are preserved.
+We use PCN / ShapeNet Car (`02958343`): **5,677 training objects × 8 released views
+= 45,416 training pairs**, plus **100 validation cars using view 00**. Complete
+targets contain **16,384 XYZ points**. Partial scans retain their original point
+counts, point order and native coordinates; no synthetic observations or extra
+normalization are used.
 
-Training contains 5,677 cars with eight supplied views each (45,416 pairs). Validation
-contains 100 cars and test contains 150 cars, each with one supplied partial view.
+## Dataset
 
-All data preparation code, tests, dependencies, and visualization notebooks are in
-[`data_processing/`](data_processing/README.md). Actual data stays in `data/`, models
-in `models/`, run settings in `configs/`, and training/evaluation commands in `scripts/`.
-The training CLI uses masked padding for the native scans and retains every released
-target point. It trains the existing `ca_enc_fm` model on a single selected GPU.
+Obtain `ShapeNetCompletion.zip` separately using the **PCN Dataset** links in
+[PoinTr's dataset instructions](https://github.com/yuxumin/PoinTr/blob/master/DATASET.md).
+The existing `data_processing/download_data.py` expects that local archive; it does
+**not** download the ZIP automatically.
 
-From the repository root:
-
-```bash
-conda activate flax-nnx
-python -m pip install -r data_processing/requirements.txt
-python data_processing/download_data.py --archive ShapeNetCompletion.zip
-python data_processing/check_data.py --verify-source
-```
-
-Open [`01_dataset_inspection.ipynb`](data_processing/notebooks/01_dataset_inspection.ipynb)
-with the `flax-nnx` Jupyter kernel. It displays the supplied partial inputs alongside
-their complete targets and lets you inspect each released training view.
-
-The ZIP supplies all three splits. No separate LMDB download is needed. See the
-[data workflow documentation](data_processing/README.md) for storage, verification,
-loader interfaces, and the distinction between preserving all released points and
-the original PCN trainer's partial-scan input cap.
+Inspect the existing setup command without opening geometry or preparing data:
 
 ```bash
-python -m unittest discover -s data_processing/tests -v
+python data_processing/download_data.py --archive ShapeNetCompletion.zip --dry-run
 ```
 
-Run the short pipeline test from the repository root:
+The real legacy preparation command processes **all three official splits**.
+It must not be run during train/validation-only work that prohibits official-test
+access. Use Merlin's existing prepared `cars_official_v1` train/validation files
+for the KDE handoff. See the authoritative [dataset guide](data_processing/README.md)
+for the preparation commands, folder structure, safe loading and hash checks.
 
-```bash
-conda activate flax-nnx
-python scripts/train.py --config car_fm_pipeline_test --gpu 1 --check
-python scripts/train.py --config car_fm_pipeline_test --gpu 1
+From the repository root, the current local loader supports:
+
+```python
+from data_processing import PointCloudDataset
+
+dataset = PointCloudDataset(
+    "data/pcn/processed/cars_official_v1", splits=("train", "val")
+)
+example = dataset.example("val", dataset.val_ids[0], view=0)
+partial = example.observation  # [N, 3], unpadded released partial XYZ
+complete = example.target     # [16384, 3], GT for evaluation only
 ```
 
-Replace `1` with the physical GPU index shown by `nvidia-smi`. Selection happens
-before JAX imports. `--check` only validates dependencies, settings, and real data
-batches; it does not initialize a GPU or start training. The test config uses the
-small model (width 128, three encoder layers, four decoder layers), batch size 4,
-Adam at `1e-4` with 100 warmup updates, and a runtime target of approximately an
-hour. After the first 100 updates it estimates a total step count from measured
-steady throughput, accounting for setup and the five diagnostics. It then finishes
-that count normally, even if the actual runtime differs. There is no elapsed-time
-cutoff or process termination. The cosine schedule is adjusted to the chosen count
-without resetting model or optimizer state. Resolved settings are saved to
-`config.json`, and the estimate is recorded in `logs/metrics.jsonl`.
-Use `--num-steps N` to select a fixed count instead of runtime estimation.
+The shared data change includes explicit `splits=` loading and validation; no
+FM configuration or research helper is needed. Keep `splits=("train", "val")`:
+the historical default still loads all three splits. See the
+[dataset guide](data_processing/README.md#loading-without-official-test-access).
 
-Five PNGs are saved at update 1, approximately 25%, 50%, 75%, and the final update
-of the chosen step count. Each image shows the same validation car:
-**official input / generated output / desired complete target**, with the same
-camera. Input and target share native axis limits. Output axes expand when needed
-to show every generated point, with the wider range labeled explicitly; this keeps
-the reference cars readable before the model learns their scale. All input points
-and all 16,384 output/target points are drawn.
-All current FM configurations use 50 Euler steps and fixed noise seeds so
-changes across snapshots reflect model changes. At each snapshot, exact KD-tree
-Chamfer is recorded on eight fixed validation cars; the test split is not used.
-W&B is enabled in the configurations with project `flow3d-car`. Training logs
-scalars to W&B; progress images and point-cloud arrays stay local. Configure
-your W&B login before starting a run. Set `use_wandb=False` for local logging or
-`wandb_mode="offline"` to record W&B artifacts without connecting during a run.
-Readiness checks and unit tests never start W&B runs.
+## Project layout
 
-Artifacts are written under `runs/car_fm_pipeline_test_<timestamp>/`:
+- [`data_processing/`](data_processing/README.md): existing PCN preparation and loader.
+- [`models/`](models/): Flow Matching models.
+- [`configs/`](configs/): research configurations.
+- [`scripts/`](scripts/): existing training/evaluation entry points.
+- [`src/flow3d/`](src/flow3d/): training, evaluation and visualization utilities.
+- `data/` and `runs/`: local datasets and generated artifacts; keep them out of Git.
+- `docs/experiments/`: local historical reports; not required for KDE onboarding.
 
-```text
-config.json, environment.json, run.json, summary.json
-logs/metrics.jsonl
-images/snapshot_01_step_0000001.png   # five triptychs; output arrays beside them
-checkpoints/rolling/                 # latest full state
-checkpoints/permanent/               # final full state
-checkpoints/best/                    # best of the fixed validation snapshots
-code/                               # source snapshot
-```
-
-The checkpoints include model parameters, model RNGs, optimizer state, and the
-next dataset position. This is a pipeline diagnostic, not a converged benchmark.
-
-The separate [`car_fm_refinement.py`](configs/car_fm_refinement.py) configuration
-adds a conditional second stage, trained from cached first-stage outputs to a
-geometrically reordered complete target. It freezes the existing **best**
-checkpoint at step 58,608, uses 50 Euler steps per stage, and keeps the original
-partial observation as conditioning. See the [refinement guide](docs/refinement.md)
-for matching benchmarks, atomic cache preparation, evaluation, and commands.
-Implementation checks do not start training or prepare the full cache.
+Read [TEAM_COLLABORATION.md](docs/TEAM_COLLABORATION.md) for responsibilities,
+KDE requirements, evaluation and the Git workflow. KDE needs ordinary NumPy/SciPy,
+not JAX, Flax, CUDA, a GPU, or Merlin's checkpoint. There is no VAE task.
