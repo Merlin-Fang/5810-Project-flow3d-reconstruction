@@ -1,18 +1,26 @@
-# Team collaboration: KDE baseline
+# Team collaboration: KDE, CVAE and FM completion
 
-The task is released partial car XYZ → 16,384-point complete-size output. We share
-the existing PCN Car data and exact evaluation metric. There is **no VAE task**,
-new neural baseline, environment work or change to the FM architecture.
+The task is released partial car XYZ → 16,384-point completion. The primary team
+comparison is **observation-only KDE | completed PCN-CVAE16K | FM2048 + PDR-style
+RFNet16K when training finishes**. We share the PCN Car data, exact evaluation
+metric and a lightweight prediction artifact contract. The KDE teammate's task
+remains an isolated observation-only implementation; no neural training or
+research-environment work is required.
+
+The authoritative, executable handoff is
+[MODEL_INFERENCE_API.md](MODEL_INFERENCE_API.md). It includes the real frozen
+CVAE loader, shared weights location/checksum, prediction export, full 100-car
+scoring, matched figures and downstream NPY/PLY export.
 
 ## Responsibilities
 
 | Merlin | Teammate |
 | --- | --- |
-| Flow Matching model, training and research experiments | Small observation-only KDE implementation |
-| Existing trained Vanilla checkpoint | Existing PCN loader; all 100 validation cars, view00 |
+| Flow Matching/CVAE training, frozen CVAE inference and integration | Small observation-only KDE implementation |
+| Selected CVAE seed 0/50K bundle; final paired FM/RFNet after completion | Existing PCN loader; all 100 validation cars, view 0 |
 | Final comparison and integration | Reproducible per-object/mean metrics, several figures and a short run README |
 
-The teammate does not need Merlin's checkpoint, JAX, Flax, CUDA or a GPU. Use an
+The KDE teammate does not need Merlin's checkpoint, JAX, Flax, CUDA or a GPU. Use an
 existing Python environment with ordinary NumPy/SciPy and Matplotlib for figures.
 Do not modify the working `flax-nnx` environment or install anything into it.
 There is no need to understand or rerun E1/E2/E3/E4/E4b.
@@ -50,11 +58,14 @@ replacing the observation. Do not modify the shared data loader.
 
 Generate **exactly `[16384,3]` finite XYZ points in native coordinates**. Record a
 fixed base seed and deterministic per-object seeds; do not use Python's randomized
-`hash()`. To match the existing FM seed convention without importing JAX, base
+`hash()`. KDE can retain the established `object_hash_v1` convention without JAX: base
 seed 2026 uses the first four SHA256 bytes of compact JSON
 `[2026,"val",canonical_object_id,0]`, interpreted as a little-endian unsigned
-integer. Record the NumPy/SciPy RNG used; different model samplers need not return
-identical random draws.
+integer. `team_completion.artifacts.stable_object_seed` implements this exactly.
+Record the NumPy/SciPy RNG used. The frozen CVAE's audited fold-in key policy is
+documented separately; different backends need reproducibility, not identical
+random draws. Keep inference seed 2026 distinct from a model's training seed;
+observation-only KDE uses `training_seed=None`.
 
 KDE smooths/resamples observed geometry; it has no learned semantic prior for
 missing parts. Treat it as an observation-only baseline. Its measured ranking
@@ -62,7 +73,7 @@ against FM is not predetermined.
 
 ## Evaluation and deliverables
 
-Use all **100 official validation cars, released view00**, against their complete
+Use all **100 official validation cars, released view 0**, against their complete
 **16,384-point GT**, through
 [`src/flow3d/evaluation/metrics.py`](../src/flow3d/evaluation/metrics.py):
 
@@ -75,12 +86,43 @@ apply no ICP, GT-guided alignment, trimming, evaluation normalization or best-of
 oracle sample selection. No official test access. The shared metric uses NumPy
 and SciPy, not JAX; do not substitute the older model utility's training loss.
 
-Deliver a small isolated KDE implementation, its run README, saved mean and
-per-object scores with IDs/seeds/bandwidth settings, and a few representative
-figures. Include ordinary and challenging elongated/tall cars rather than
-cherry-picking. Merlin will later integrate **Partial | GT | KDE | Vanilla FM**
-with matching IDs, native axis ranges, point sizes and camera angles. No new
-prediction format, checkpoint loader or comparison notebook is required now.
+Deliver a small isolated KDE implementation, its run README, canonical prediction
+records and saved mean/per-object scores with IDs/seeds/bandwidth settings.
+Include ordinary and challenging elongated/tall cars rather than cherry-picking.
+Merlin will integrate **Partial | GT16K | KDE16K | CVAE16K | FM+RFNet16K** with
+matching IDs, native axis ranges, point sizes and cameras. The final FM output
+must come from the completed, correctly paired pipeline; no incomplete refiner,
+coarse-only or historical Vanilla output is silently substituted. Historical
+Vanilla FM remains contextual evidence rather than the current three-method
+handoff target.
+
+## Shared Inference and Prediction Handoff for KDE, CVAE and FM
+
+Follow [the canonical API guide](MODEL_INFERENCE_API.md) and its checked-in
+[100-car ordered cohort manifest](../team_completion/data/pcn_cars_development_v1.json).
+The KDE teammate only needs to:
+
+1. Implement the observation-only KDE using valid partial XYZ; ignore padding.
+2. Return exactly finite float32 `(16384,3)` in native coordinates.
+3. Export through `team_completion.artifacts.export_prediction`, with model
+   name `kde`, a version, `training_seed=None`, the base inference seed, exact
+   object ID/view, and bandwidth/regularization/RNG reproduction metadata.
+4. Run the shared NumPy/SciPy evaluator; preserve per-object CSV/JSON and the
+   equally weighted100-car means. A subset smoke test is labeled explicitly.
+5. Keep their implementation/tests independently reproducible in their own
+   branch, without altering shared loaders, CVAE/FM code or the active GPU3 job.
+
+`ObservationCompletionAdapter` is a thin optional wrapper for the teammate's
+existing valid-point callable. It does not prescribe or replace their KDE.
+The guide includes a clearly labeled NumPy-only **format mock**, not a claimed
+KDE result. KDE needs no neural checkpoint or ML-framework import. Prediction
+interchange is one `prediction.npz` (`xyz` only) plus `metadata.json`; use the
+shared exporter/schema instead of inventing a competing format.
+
+CVAE users can start at [CVAE16K_TEAM_USAGE.md](CVAE16K_TEAM_USAGE.md). The bundle
+is on the lab shared filesystem, with identity metadata in Git; an off-server
+fresh clone needs to obtain that bundle before neural inference. This does not
+block KDE implementation, export, evaluation or visualization.
 
 ## Git workflow
 

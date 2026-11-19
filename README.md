@@ -1,8 +1,33 @@
 # PCN Car completion with Flow Matching
 
 This project reconstructs a complete 3D car point cloud from a released partial
-scan. Merlin maintains the Flow Matching model and research experiments; the team
-baseline task is a small, observation-only **KDE baseline**.
+scan. The team compares an observation-only **KDE baseline**, the completed
+**PCN-CVAE16K**, and **FM2048 + PDR-style RFNet16K** after its active training
+finishes. Merlin maintains the learned models; KDE remains an independent,
+lightweight teammate task.
+
+## Team inference and prediction interchange
+
+Read [MODEL_INFERENCE_API.md](docs/MODEL_INFERENCE_API.md) for the tested public
+CVAE loader, dependency-light prediction format, shared evaluation, matched
+figures and NPY/PLY export. The public loader is:
+
+```python
+from team_completion import load_cvae_predictor
+predictor = load_cvae_predictor(checkpoint_path="weights/cvae16k_seed0_u050000")
+# predictor(partial_float32_B2048x3, valid_bool_mask_B2048, explicit_jax_key)
+```
+
+The default reference is CVAE training seed 0, selected update 50K. Its inference
+bundle is available on lab shared storage; weights are not in Git or GitHub
+release assets. Follow the guide's exact copy/checksum instructions before
+running a fresh clone. KDE needs only NumPy/SciPy and the artifact/evaluation
+tools; it never needs to load this predictor.
+
+The primary CVAE result is **CD-L1 =0.009884490±0.000020597**, mean/sample SD over
+three independent training seeds on 100 development-validation cars, not a
+held-out test result or the result of this single default checkpoint. The final
+FM/RFNet predictor is not published while its training is incomplete.
 
 We use PCN / ShapeNet Car (`02958343`): **5,677 training objects × 8 released views
 = 45,416 training pairs**, plus **100 validation cars using view 00**. Complete
@@ -54,9 +79,12 @@ the historical default still loads all three splits. See the
 - [`configs/`](configs/): research configurations.
 - [`scripts/`](scripts/): existing training/evaluation entry points.
 - [`src/flow3d/`](src/flow3d/): training, evaluation and visualization utilities.
+- [`team_completion/`](docs/MODEL_INFERENCE_API.md): frozen CVAE inference and
+  NumPy-only prediction handoff, adapters, scoring and rendering.
 - `data/` and `runs/`: local datasets and generated artifacts; keep them out of Git.
 - `docs/experiments/`: local historical reports; not required for KDE onboarding.
 
 Read [TEAM_COLLABORATION.md](docs/TEAM_COLLABORATION.md) for responsibilities,
-KDE requirements, evaluation and the Git workflow. KDE needs ordinary NumPy/SciPy,
-not JAX, Flax, CUDA, a GPU, or Merlin's checkpoint. There is no VAE task.
+preserved KDE requirements and the isolated Git workflow. The shared inference
+guide is authoritative for cross-model artifacts and evaluation. KDE needs
+ordinary NumPy/SciPy, not JAX, Flax, CUDA, a GPU, or Merlin's checkpoint.

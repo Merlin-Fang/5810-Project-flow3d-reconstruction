@@ -1,0 +1,5 @@
+# Verified inference stack, Python3.11/Linux. Install in a separate environment.
+-r requirements-light.txt
+jax[cuda12]==0.10.1
+flax==0.12.7
+optax==0.2.8

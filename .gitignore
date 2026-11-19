@@ -4,6 +4,8 @@ data/*
 !data/.gitkeep
 runs/*
 !runs/.gitkeep
+# Published inference bundles are copied from shared storage, never committed.
+/weights/
 wandb/
 ShapeNetCompletion.zip
 
