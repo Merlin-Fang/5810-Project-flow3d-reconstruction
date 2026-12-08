@@ -1,90 +1,49 @@
-# PCN Car completion with Flow Matching
+# Vehicle point-cloud completion
 
-This project reconstructs a complete 3D car point cloud from a released partial
-scan. The team compares an observation-only **KDE baseline**, the completed
-**PCN-CVAE16K**, and **FM2048 + PDR-style RFNet16K** after its active training
-finishes. Merlin maintains the learned models; KDE remains an independent,
-lightweight teammate task.
+Complete a sparse vehicle point cloud into 16,384 points. This repository compares an observation-only KDE baseline, Vanilla Flow Matching, a conditional VAE, deterministic PCN, and a two-stage Flow Matching model with an RFNet refiner.
 
-## Team inference and prediction interchange
+![Pipeline from prepared partial point clouds and photographs to vehicle completion](assets/pipeline.svg)
 
-Read [MODEL_INFERENCE_API.md](docs/MODEL_INFERENCE_API.md) for the tested public
-CVAE loader, dependency-light prediction format, shared evaluation, matched
-figures and NPY/PLY export. The public loader is:
+## Benchmark
 
-```python
-from team_completion import load_cvae_predictor
-predictor = load_cvae_predictor(checkpoint_path="weights/cvae16k_seed0_u050000")
-# predictor(partial_float32_B2048x3, valid_bool_mask_B2048, explicit_jax_key)
-```
+We evaluated 100 PCN/ShapeNet Cars development-validation objects using released view 00, native coordinates, and equal weighting across objects. Lower CD-L1 is better. The ± values are sample standard deviations across independent training-seed means. This cohort was used for model selection.
 
-The default reference is CVAE training seed 0, selected update 50K. Its inference
-bundle is available on lab shared storage; weights are not in Git or GitHub
-release assets. Follow the guide's exact copy/checksum instructions before
-running a fresh clone. KDE needs only NumPy/SciPy and the artifact/evaluation
-tools; it never needs to load this predictor.
+| Method | CD-L1 × 1,000 ↓ | Training runs |
+| --- | ---: | ---: |
+| Observation-only Gaussian KDE | 27.626 | — |
+| Vanilla Flow Matching | 12.795 | 1 |
+| PCN-CVAE | 9.884 ± 0.021 | 3 |
+| Deterministic PCN | 8.958 ± 0.010 | 3 |
+| FM2048 + RFNet16K | **8.700** | 1 |
 
-The primary CVAE result is **CD-L1 =0.009884490±0.000020597**, mean/sample SD over
-three independent training seeds on 100 development-validation cars, not a
-held-out test result or the result of this single default checkpoint. The final
-FM/RFNet predictor is not published while its training is incomplete.
+The [CVAE](assets/cvae_architecture.svg) decodes a conditional latent through a PCN-style folding decoder. [FM + RFNet](assets/fm_rfnet_architecture.svg) generates 2,048 coarse points with 50 Euler steps and refines them to 16,384. FM + RFNet had the lowest mean Chamfer distance in this comparison. CVAE ran in **2.98 ms** versus **155.12 ms** for FM + RFNet in the matched warm batch-one GPU benchmark. Deterministic PCN covered more of the missing region at the reported threshold (**94.42%** versus **92.51%** for FM + RFNet).
 
-We use PCN / ShapeNet Car (`02958343`): **5,677 training objects × 8 released views
-= 45,416 training pairs**, plus **100 validation cars using view 00**. Complete
-targets contain **16,384 XYZ points**. Partial scans retain their original point
-counts, point order and native coordinates; no synthetic observations or extra
-normalization are used.
+[Benchmark CSV](runs/CIS5180_KDE16K_20261119/five_model_comparison.csv) · [Quantitative figure](assets/cd_l1.png) · [Protocols and results](docs/REPRODUCIBILITY.md#benchmark-evidence)
 
-## Dataset
+## From photographs to point clouds
 
-Obtain `ShapeNetCompletion.zip` separately using the **PCN Dataset** links in
-[PoinTr's dataset instructions](https://github.com/yuxumin/PoinTr/blob/master/DATASET.md).
-The existing `data_processing/download_data.py` expects that local archive; it does
-**not** download the ZIP automatically.
+We explored COLMAP sparse reconstruction and dense stereo, then used MoGe-2 to estimate visible vehicle geometry from individual photographs. Manual masks and landmarks support foreground filtering, alignment, and uniform scaling before farthest-point sampling. Six saved cases include the prepared partial and three completions. Their complete geometry is unknown, so the comparison is qualitative.
 
-Inspect the existing setup command without opening geometry or preparing data:
+![Saved SUV partial and KDE, CVAE, and FM plus RFNet completions in a common view](assets/realworld_completion.png)
+
+[Reconstruction methods and saved cases](colmap/README.md)
+
+## Quickstart
+
+Use Python 3.11. The light environment is enough for CPU KDE and rendering the saved output above.
 
 ```bash
-python data_processing/download_data.py --archive ShapeNetCompletion.zip --dry-run
+python -m pip install -r team_completion/requirements-light.txt
+
+case_dir="$(mktemp -d)"
+cp colmap/phase3_model_compare_20261204_211335/{input_partial,kde_output,cvae_output,fm_rfnet_output}.npy "$case_dir/"
+python colmap/phase3_tools/render_compare.py --run "$case_dir"
 ```
 
-The real legacy preparation command processes **all three official splits**.
-It must not be run during train/validation-only work that prohibits official-test
-access. Use Merlin's existing prepared `cars_official_v1` train/validation files
-for the KDE handoff. See the authoritative [dataset guide](data_processing/README.md)
-for the preparation commands, folder structure, safe loading and hash checks.
+Start with the [inference guide](docs/MODEL_INFERENCE_API.md) for CPU KDE on your own XYZ data. The [reproduction guide](docs/REPRODUCIBILITY.md) covers the PCN dataset, exact configurations, CUDA dependencies, and evaluation. Checkpoints require authorized external access. A fresh checkout can inspect the saved results without model weights.
 
-From the repository root, the current local loader supports:
+## Code and references
 
-```python
-from data_processing import PointCloudDataset
-
-dataset = PointCloudDataset(
-    "data/pcn/processed/cars_official_v1", splits=("train", "val")
-)
-example = dataset.example("val", dataset.val_ids[0], view=0)
-partial = example.observation  # [N, 3], unpadded released partial XYZ
-complete = example.target     # [16384, 3], GT for evaluation only
-```
-
-The shared data change includes explicit `splits=` loading and validation; no
-FM configuration or research helper is needed. Keep `splits=("train", "val")`:
-the historical default still loads all three splits. See the
-[dataset guide](data_processing/README.md#loading-without-official-test-access).
-
-## Project layout
-
-- [`data_processing/`](data_processing/README.md): existing PCN preparation and loader.
-- [`models/`](models/): Flow Matching models.
-- [`configs/`](configs/): research configurations.
-- [`scripts/`](scripts/): existing training/evaluation entry points.
-- [`src/flow3d/`](src/flow3d/): training, evaluation and visualization utilities.
-- [`team_completion/`](docs/MODEL_INFERENCE_API.md): frozen CVAE inference and
-  NumPy-only prediction handoff, adapters, scoring and rendering.
-- `data/` and `runs/`: local datasets and generated artifacts; keep them out of Git.
-- `docs/experiments/`: local historical reports; not required for KDE onboarding.
-
-Read [TEAM_COLLABORATION.md](docs/TEAM_COLLABORATION.md) for responsibilities,
-preserved KDE requirements and the isolated Git workflow. The shared inference
-guide is authoritative for cross-model artifacts and evaluation. KDE needs
-ordinary NumPy/SciPy, not JAX, Flax, CUDA, a GPU, or Merlin's checkpoint.
+- [Completion models](experiments/cis5180_16k/README.md), [observation-only KDE](baselines/README.md), and [PCN data preparation](data_processing/README.md)
+- [Development experiments](docs/experiments/README.md) and [figure provenance](assets/README.md)
+- [PCN](https://arxiv.org/abs/1808.00671), [Flow Matching](https://arxiv.org/abs/2210.02747), [Transolver](https://arxiv.org/abs/2402.02366), [PDR](https://arxiv.org/abs/2112.03530), [COLMAP](https://colmap.github.io/), and [MoGe-2](https://arxiv.org/abs/2507.02546)
