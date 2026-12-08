@@ -1,0 +1,23 @@
+{
+  "format": "fm2048_rfnet16k_inference_v1",
+  "sampling": "Euler50",
+  "source_cache_manifest_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471",
+  "fm": {
+    "seed": 0,
+    "update": 50000,
+    "model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+    "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+    "parameters_sha256": "9b2a1d945156c5f8e8cd2e1f211d136ea55749fe5c2981b7a3a4551ee71e1369",
+    "weights_sha256": "c294e879d47bc7adc16dbd72fb07ad9efbaff337fff7b29decca284454f5834e",
+    "weights_bytes": 4579818
+  },
+  "rfnet": {
+    "seed": 0,
+    "update": 120000,
+    "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+    "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+    "parameters_sha256": "c52e8c636289ce3712420b0ef729d40f06c5b571c7842dcae1676427a5686eb9",
+    "weights_sha256": "d7b2f47503c1dfa33c507d0c59a4accc93b34b05c959d887112513e5f72fa25d",
+    "weights_bytes": 33535000
+  }
+}
