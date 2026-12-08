@@ -4,6 +4,7 @@ from dataclasses import dataclass
 import hashlib
 import json
 import os
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -14,6 +15,22 @@ from .splits import SPLITS, stable_rng, validate_splits
 
 def data_root():
     return Path(os.environ.get("FLOW3D_DATA_ROOT", Path(__file__).resolve().parents[1] / "data")).expanduser().resolve()
+
+
+def protect_official_test_split(root):
+    """Fail closed on test-file opens under this dataset root in E1 processes."""
+    root = Path(root).expanduser().resolve()
+    def guard(event, args):
+        if event != "open" or not isinstance(args[0], (str, bytes, os.PathLike)):
+            return
+        path = Path(os.fsdecode(args[0])).absolute()
+        try:
+            parts = path.relative_to(root).parts
+        except ValueError:
+            return
+        if any(part == "test" or part.startswith("test_") for part in parts):
+            raise PermissionError("E1 must not access the official test split")
+    sys.addaudithook(guard)
 
 
 @dataclass(frozen=True)

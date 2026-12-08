@@ -1,9 +1,9 @@
 # Byte-compiled / optimized / DLL files
 # Local datasets and generated experiment artifacts
-data/*
-!data/.gitkeep
-runs/*
-!runs/.gitkeep
+/data/*
+!/data/.gitkeep
+/runs/*
+!/runs/.gitkeep
 # Published inference bundles are copied from shared storage, never committed.
 /weights/
 wandb/
@@ -228,3 +228,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local research archive and workstation metadata
+/reports/
+/slides/
+/notebooks/
+/.agents/
+/.codex/
+/.aws/
+
+# Local photographs and full reconstruction workspaces
+/colmap/HONA_2048/
+/colmap/pickup_2048/
+/colmap/ups_2048/
+/colmap/phase2/*/workspace/
+/colmap/phase2/*/database.db*
+/colmap/**/compilation_cache/
