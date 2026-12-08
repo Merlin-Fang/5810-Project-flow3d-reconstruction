@@ -13,3 +13,5 @@ This package implements the PCN-CVAE and the FM2048 + RFNet16K cascade. The dete
 Use the [CUDA runtime lock](requirements.lock.txt) and the [16K CLI](../../scripts/cis5180_16k.py). `defaults.json` has pilot settings. The final runs used 60K FM updates, 120K RFNet updates, and 60K CVAE updates per seed. The [reproduction guide](../../docs/REPRODUCIBILITY.md#training-and-evaluation-entrypoints) links the resolved configs, selection, and evaluation records. [Checkpoint access and compatibility](../../docs/MODEL_INFERENCE_API.md) · [Source integrity manifest](source_manifest.json)
 
 The PCN encoder and decoder build on [PCN](https://arxiv.org/abs/1808.00671). RFNet follows the refinement design of [PDR](https://arxiv.org/abs/2112.03530). [PCN MIT notice](licenses/pcn.txt) · [PDR Apache-2.0 notice](licenses/pdr.txt)
+
+For deployment, use the [portable paired loader](portable.py) and the [checkpoint guide](../../docs/MODEL_INFERENCE_API.md#reference-bundles). The portable path loads the verified model parameters using the original inference graph. The [archived-run loader](api.py) remains available for experiment replay.

@@ -19,7 +19,17 @@ The [reconstruction summary](phase2/results_final/summary.json) records the meas
 | USPS truck side, 7247 | [Outputs](realworld_extension_20261204_214750/usps_IMG_7247/completion/) | [Accepted input](realworld_extension_20261204_214750/usps_IMG_7247/partial_v2/) |
 | USPS truck front-quarter, 7249 | [Outputs](viewpoint_extension_20261204_222441/usps_IMG_7249/completion/) | [Accepted input](viewpoint_extension_20261204_222441/usps_IMG_7249/partial_v2/) |
 
-Each case includes `input_arrays.npz` with the masked batch-one observation, `input_partial.npy` with the display cloud, and `{kde,cvae,fm_rfnet}_output.npy` with three 16,384-point predictions. The receipts identify the inference seeds and checksums. The USPS cases use the reviewed `partial_v2` inputs in both runs. [Render saved outputs](../README.md#quickstart)
+Each case includes `input_arrays.npz` with the masked batch-one observation, `input_partial.npy` with the display cloud, and `{kde,cvae,fm_rfnet}_output.npy` with three 16,384-point predictions. The receipts identify the inference seeds and checksums. The USPS cases use the reviewed `partial_v2` inputs in both runs. [Render saved outputs](../README.md#installation-and-quickstart)
+
+## Comparing observations
+
+These two rows use different photographs of the pickup. Within either row, all four clouds share the same rendering camera and scale.
+
+![Pickup side-view input and frozen model completions](../assets/pickup_side_completion.png)
+
+![Pickup rear-quarter input and frozen model completions](../assets/pickup_rear_completion.png)
+
+The [USPS front-quarter example](../assets/truck_front_completion.png) shows a larger shape shift from the training category. Rendering a saved cloud at another angle changes only its display. An independent photograph produces a new partial, mask, landmark fit, and completion.
 
 ## Reconstruct with authorized inputs
 

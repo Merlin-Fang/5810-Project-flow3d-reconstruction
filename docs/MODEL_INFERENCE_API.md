@@ -21,13 +21,28 @@ xyz = predictor.complete(partial, valid, seed=2026)
 
 For your own data, pass the observed `(N, 3)` array and a boolean mask of length `N`. Preserve the original points and exclude padding. [KDE policy](../baselines/README.md)
 
-## Frozen PCN-CVAE
+## Reference bundles
 
-Use the [CVAE requirements](../team_completion/requirements-cvae.txt) in a Python 3.11 Linux/CUDA12 environment. The reference inference bundle contains `manifest.json` and `weights.npz`, with seed 0 selected at 50,000 updates. The bundle is available through the authorized lab shared filesystem. There is currently no public download. From a lab checkout with access, use the default source below. A permitted local copy can be supplied using `--source /path/to/bundle`.
+| Archive | Checkpoint identity | Extracted files |
+| --- | --- | --- |
+| `pcn_cvae16k.zip` | PCN-CVAE, seed 0, selected update 50,000 | `pcn_cvae16k/{manifest.json,config.json,weights.npz,README.txt}` |
+| `fm2048_rfnet16k.zip` | FM seed 0 at 50,000, paired RFNet at 120,000 | `fm2048_rfnet16k/manifest.json`, `README.txt`, and `{fm,rfnet}/{config.json,weights.npz}` |
+
+The archive download links will be available after the release assets are uploaded and cleared for redistribution. The reference CVAE inference bundle is also available through authorized institutional storage. Both ZIPs are intended for the matching source revision. The bundled configs are byte-exact copies of the original configs. The portable loaders rely on the architecture and integrity metadata rather than the historical paths recorded in those files.
+
+Place the two archives and `SHA256SUMS.txt` in a fresh directory and run:
 
 ```bash
-python -m team_completion fetch-weights --out weights/cvae16k_seed0_u050000
+sha256sum --check SHA256SUMS.txt
+unzip pcn_cvae16k.zip -d weights
+unzip fm2048_rfnet16k.zip -d weights
 ```
+
+Use the [learned runtime lock](../experiments/cis5180_16k/requirements.lock.txt) for the Linux/Python 3.11 JAX environment. GPU is the default for the examples. To use CPU explicitly, set `JAX_PLATFORMS=cpu` before importing JAX and pass `allow_cpu=True`. The paired model is substantially slower on CPU. The original benchmark timings are from RTX 6000 Ada.
+
+## Frozen PCN-CVAE
+
+The reference prior-only export folds around 1,024 predicted centers. It contains the original inference-active tensors and omits the training posterior. The loader checks the frozen graph, tensor names, shapes, and weight checksum. This single checkpoint is distinct from the reported three-seed aggregate. [Bundle identity](../team_completion/data/cvae16k_seed0_u050000.json)
 
 ```python
 import jax
@@ -37,26 +52,30 @@ from team_completion import load_cvae_predictor
 
 with np.load("colmap/phase3_model_compare_20261204_211335/input_arrays.npz", allow_pickle=False) as example:
     partial, valid = example["partial"], example["mask"]
-
-predictor = load_cvae_predictor(checkpoint_path="weights/cvae16k_seed0_u050000")
-keys = jax.random.split(jax.random.key(2026), len(partial))
-xyz = predictor(partial, valid, keys)
+key = jax.random.PRNGKey(2026)[None]
+predictor = load_cvae_predictor(checkpoint_path="weights/pcn_cvae16k")
+xyz = predictor(partial, valid, key)
 ```
 
-The loader verifies tensor names, shapes, and the weight checksum. The single exported bundle differs from the three-seed aggregate used in the benchmark. [CVAE bundle identity and checksum](../team_completion/data/cvae16k_seed0_u050000.json)
+Use the direct seed above for the recorded SUV. For synthetic benchmark objects, use `team_completion.cvae.object_key` and the recorded cohort and inference protocol.
 
 ## Paired FM2048 + RFNet16K
 
-[The learned runtime lock](../experiments/cis5180_16k/requirements.lock.txt) and [paired loader](../experiments/cis5180_16k/api.py) describe the cluster-backed route. The loader restores the RFNet run at 120,000 updates and the exact seed-0 FM source at 50,000 updates, then applies Euler50 and ×8 refinement.
-
-Supply the original RFNet run directory, config, latest-checkpoint pointer, checkpoint state and receipt. The RFNet config names the original generated-cache manifest, which in turn names the Stage 1 run and checkpoint. The predictor verifies hashes at each step. The cache manifest is required to restore the predictor. The generated training cloud array is used by training. Preserve the original paths and metadata in the verified lab environment. Public weight distribution and off-cluster relocation are pending. [Checkpoint identities](../runs/CIS5180_FM_RFNet16K_final_evaluation_20261119/pipeline_identity.json)
+The extracted bundle loads the selected FM and RFNet as one pair. The original run uses the generated-source cache manifest to bind the two stages. Export verifies that manifest and both model state hashes. Import checks the recorded pair identity, source hashes, exact config bytes, tensor metadata, and reconstructed parameter hashes. The generated training array, optimizer state, and training RNG/counters are absent. The inference key comes from the caller.
 
 ```python
-from experiments.cis5180_16k.api import load_completion
+from experiments.cis5180_16k.portable import load_portable_completion
 
-predictor = load_completion("/path/to/original/rfnet-run")
-xyz = predictor(partial, valid, keys)
+# Reuse partial, valid, and key from the SUV example above.
+predictor = load_portable_completion("weights/fm2048_rfnet16k")
+xyz = predictor(partial, valid, key)
 ```
+
+The portable path leaves the [archived-run checkpoint loader](../experiments/cis5180_16k/api.py) unchanged. It verifies the [portable identity](../experiments/cis5180_16k/portable_identity.json) and has no runtime dependency on an Orbax checkpoint directory, dataset, or generated cache. [Original paired checkpoint record](../runs/CIS5180_FM_RFNet16K_final_evaluation_20261119/pipeline_identity.json) · [CPU-only exporter](../scripts/export_pretrained.py)
+
+## Numerical verification
+
+The exporter compared the portable tensors against the exact restored source states. On the saved SUV partial with key 2026, CPU CVAE matched the saved CUDA prediction to a maximum coordinate error of `2.68e-7` native units. The original FM/RFNet states and the portable states produced bit-for-bit identical coarse and dense outputs on CPU. The resulting cloud differed from the saved CUDA prediction by CD-L1 `0.008415`. Use CPU for local inference, and use the recorded CUDA runtime for benchmark replay. Portable bundle replay on that CUDA backend remains to be verified.
 
 ## Scoring and export
 

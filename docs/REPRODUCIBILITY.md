@@ -36,6 +36,10 @@ The [common 16K CLI](../scripts/cis5180_16k.py) can prepare targets, train, gene
 ## Assets and replay scope
 
 - **From this checkout:** inspect the frozen metrics and configurations, render the six normalized real-world cases, run CPU KDE on supplied XYZ, or score compatible saved prediction records against independently obtained validation data.
-- **From authorized lab storage:** obtain the exact [checkpoint states and inference bundle](MODEL_INFERENCE_API.md), and retain the hash-bound configs, receipts, and paired FM cache manifest. The CVAE bundle contains a single inference state. Multi-seed evaluation needs the additional original states.
+- **For pretrained inference:** use the selected [portable inference bundles](MODEL_INFERENCE_API.md#reference-bundles). Multi-seed evaluation needs the additional original states. Original checkpoint replay still requires the hash-bound configs, receipts, and paired FM cache manifest.
 - **For historical and full-pipeline replay:** the archived run scripts refer to original run paths, cached predictions and FPS targets, and historical checkpoints and diagnostics. Use an isolated writable run copy with those inputs available. The saved config digests cover the original paths and must remain intact. The full off-cluster workflow has not been validated.
 - **For photographs to partials:** see the [reconstruction guide](../colmap/README.md) for permissions, dependencies, and commands. The released cases support re-rendering and inspection independently of image access.
+
+## Export the reference models
+
+The [exporter](../scripts/export_pretrained.py) accepts the original final run root, the verified CVAE inference bundle, and a fresh output directory outside the checkout. It forces a CPU backend, restores one model state at a time, and verifies the original state against its checkpoint receipt. Use the pinned environment and bound wall time and CPU parallelism. The exporter reads the generated coarse manifest for pairing, while the coarse arrays and optimizer states stay in the archive. The public archives are checksummed separately and require redistribution clearance.
