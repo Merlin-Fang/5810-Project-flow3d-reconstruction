@@ -1,0 +1,189 @@
+{
+  "status": "candidate prepared for review; no completion inference",
+  "source": "colmap/phase2/moge_single_7279_small",
+  "evaluation_setting": "genuine single-image geometry; alignment uses only same-image landmarks and explicit training distribution size priors",
+  "front_sign_evidence": "First four training car targets visually show hood/front at +X; pcn_orientation_audit/training_axes.png",
+  "target_convention": "+X forward, +Y up, right-handed +Z visible-side direction",
+  "landmarks_pixels": {
+    "rear_hub": [
+      109,
+      265
+    ],
+    "front_hub": [
+      376,
+      287
+    ],
+    "rear_contact": [
+      109,
+      294
+    ],
+    "front_contact": [
+      378,
+      320
+    ],
+    "rear_bumper": [
+      69,
+      230
+    ],
+    "front_bumper": [
+      458,
+      266
+    ],
+    "roof": [
+      236,
+      151
+    ]
+  },
+  "landmark_camera_xyz": {
+    "rear_hub": [
+      -1.6049385070800781,
+      0.805208146572113,
+      3.7735581398010254
+    ],
+    "front_hub": [
+      1.1524033546447754,
+      0.9133155941963196,
+      3.295032501220703
+    ],
+    "rear_contact": [
+      -1.5955060720443726,
+      1.1163098812103271,
+      3.7545180320739746
+    ],
+    "front_contact": [
+      1.1630932092666626,
+      1.220375418663025,
+      3.271183967590332
+    ],
+    "rear_bumper": [
+      -2.0422847270965576,
+      0.42159783840179443,
+      3.7718300819396973
+    ],
+    "front_bumper": [
+      1.9224175214767456,
+      0.7072598338127136,
+      3.2699215412139893
+    ],
+    "roof": [
+      -0.2094859629869461,
+      -0.43508633971214294,
+      3.700284719467163
+    ]
+  },
+  "rotation": [
+    [
+      0.9845383763313293,
+      0.03860091790556908,
+      -0.17086268961429596
+    ],
+    [
+      0.048699330538511276,
+      -0.9972808957099915,
+      0.05530991777777672
+    ],
+    [
+      -0.16826310753822327,
+      -0.0627756416797638,
+      -0.9837412238121033
+    ]
+  ],
+  "scale": 0.21999487280845642,
+  "whole_vehicle_center_camera": [
+    0.09476363658905029,
+    0.42458176612854004,
+    4.380671977996826
+  ],
+  "transform": [
+    [
+      0.216593399643898,
+      0.008492004126310349,
+      -0.03758891671895981,
+      0.14053398370742798
+    ],
+    [
+      0.010713603347539902,
+      -0.2193966805934906,
+      0.012167898006737232,
+      0.038832999765872955
+    ],
+    [
+      -0.03701702132821083,
+      -0.013810318894684315,
+      -0.21641802787780762,
+      0.9574278593063354
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inverse_transform": [
+    [
+      4.47527905623018,
+      0.2213657515167123,
+      -0.7648500334064594,
+      0.09476364002345902
+    ],
+    [
+      0.1754628289073916,
+      -4.533200709953554,
+      -0.2853504495509234,
+      0.42458176183499197
+    ],
+    [
+      -0.7766668033332469,
+      0.25141457579291543,
+      -4.471654966941445,
+      4.380671940278122
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "uniform_scale_singular_values": [
+    0.21999488088994823,
+    0.2199948692904391,
+    0.2199948669676774
+  ],
+  "centering": "visible bumper midpoint longitudinally; contact/roof midpoint vertically; visible wheel-hub side shifted inward by half the native full-car width prior",
+  "priors": {
+    "full_length": 0.8800203204154968,
+    "full_width": 0.37810343503952026,
+    "source": "Phase 1 first-64-training-object native-coordinate summary"
+  },
+  "limitations": [
+    "Monocular depth, scale and orientation are estimated, not measured",
+    "Hidden-side center uses a width prior; SUV width/length may differ from typical training cars",
+    "Bumper, roof and wheel landmarks are manual and approximate; they do not prove metric calibration",
+    "Native training data were not renormalized; this is a separately audited proposed real-data similarity"
+  ],
+  "sampling": "deterministic exact FPS, lexicographic XYZ start, 2048 unique indices; real observations only; zero-pad and mask if fewer",
+  "source_clean_points": 41425,
+  "input_points": 2048,
+  "partial_shape": [
+    1,
+    2048,
+    3
+  ],
+  "mask_shape": [
+    1,
+    2048
+  ],
+  "inverse_roundtrip_max_abs_error": 7.088266640309371e-08,
+  "processed_min_xyz": [
+    -0.45398123709970206,
+    -0.1795695257290384,
+    0.027950619369530694
+  ],
+  "processed_max_xyz": [
+    0.4567396120139,
+    0.18432298051667773,
+    0.22706854489885153
+  ]
+}

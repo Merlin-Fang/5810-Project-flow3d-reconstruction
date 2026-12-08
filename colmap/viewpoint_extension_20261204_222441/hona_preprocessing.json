@@ -1,0 +1,40 @@
+{
+  "vehicle_id": "hona",
+  "display_name": "HONA SUV near-front",
+  "image": "colmap/HONA_2048/IMG_7285.jpeg",
+  "landmarks_pixels_512": {
+    "rear_hub": [
+      185,
+      209
+    ],
+    "front_hub": [
+      196,
+      278
+    ],
+    "rear_contact": [
+      185,
+      228
+    ],
+    "front_contact": [
+      198,
+      319
+    ],
+    "rear_bumper": [
+      185,
+      209
+    ],
+    "front_bumper": [
+      310,
+      319
+    ],
+    "roof": [
+      267,
+      136
+    ]
+  },
+  "native_full_length": 0.8800203204154968,
+  "native_full_width": 0.37810343503952026,
+  "rear_extension_fraction_of_body_length": 0.15,
+  "prior_rationale": "Same native whole-length .8800203204 and full-width .3781034350 priors as the reviewed HONA side case, retained to isolate viewpoint. Rear bumper is occluded in the near-front image: rear_hub serves as longitudinal proxy, extrapolated by 15% of the visible front-bumper-to-rear-hub span behind it (about 13% of whole length). This is an explicit approximate SUV-overhang prior, not a measured dimension or hidden-surface observation.",
+  "landmark_notes": "Current-image landmarks independently selected. Rear hub is estimated from the thin visible rear-tyre silhouette; front wheel is also foreshortened. Rear bumper pixel is explicitly the same rear-wheel proxy, not a claim that the bumper is visible. Rear endpoint extrapolation is fixed before any model inference. Front bumper point lies on the large visible front face; roof/contact midpoint estimates vertical center. Near-front length and wheel-side centering are more uncertain than side view. No axis stretching or new geometry is introduced."
+}

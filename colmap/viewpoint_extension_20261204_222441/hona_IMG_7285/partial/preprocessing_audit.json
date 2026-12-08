@@ -1,0 +1,236 @@
+{
+  "status": "candidate prepared for review; no completion inference",
+  "source": "colmap/viewpoint_extension_20261204_222441/hona_IMG_7285/moge",
+  "evaluation_setting": "genuine single-image geometry; alignment uses only same-image landmarks and explicit training distribution size priors",
+  "front_sign_evidence": "First four training car targets visually show hood/front at +X; pcn_orientation_audit/training_axes.png",
+  "target_convention": "+X forward, +Y up, right-handed +Z",
+  "visible_side_native_z_sign": 1.0,
+  "landmarks_pixels": {
+    "rear_hub": [
+      185,
+      209
+    ],
+    "front_hub": [
+      196,
+      278
+    ],
+    "rear_contact": [
+      185,
+      228
+    ],
+    "front_contact": [
+      198,
+      319
+    ],
+    "rear_bumper": [
+      185,
+      209
+    ],
+    "front_bumper": [
+      310,
+      319
+    ],
+    "roof": [
+      267,
+      136
+    ]
+  },
+  "landmark_camera_xyz": {
+    "rear_hub": [
+      -1.1326738595962524,
+      0.2820703387260437,
+      6.087886810302734
+    ],
+    "front_hub": [
+      -0.5138456225395203,
+      0.7470194101333618,
+      3.2724010944366455
+    ],
+    "rear_contact": [
+      -1.1392258405685425,
+      0.5898118019104004,
+      6.12310266494751
+    ],
+    "front_contact": [
+      -0.4973781108856201,
+      1.1028821468353271,
+      3.2793219089508057
+    ],
+    "rear_bumper": [
+      -1.1326738595962524,
+      0.2820703387260437,
+      6.087886810302734
+    ],
+    "front_bumper": [
+      0.3790229856967926,
+      0.8864840269088745,
+      2.6345810890197754
+    ],
+    "roof": [
+      0.15250879526138306,
+      -0.7367960214614868,
+      5.030429363250732
+    ]
+  },
+  "rear_endpoint_camera_xyz": [
+    -1.251770257949829,
+    0.1925887018442154,
+    6.629740238189697
+  ],
+  "rear_extension_fraction_of_body_length": 0.15,
+  "rotation": [
+    [
+      0.21193137764930725,
+      0.15923206508159637,
+      -0.9642252326011658
+    ],
+    [
+      0.006519453600049019,
+      -0.9868456125259399,
+      -0.1615346521139145
+    ],
+    [
+      -0.9772628545761108,
+      0.027948038652539253,
+      -0.21018163859844208
+    ]
+  ],
+  "scale": 0.2042597234249115,
+  "whole_vehicle_center_camera": [
+    0.11205065250396729,
+    0.08842550963163376,
+    4.6782050132751465
+  ],
+  "transform": [
+    [
+      0.04328904300928116,
+      0.03252469748258591,
+      -0.19695237278938293,
+      0.913657009601593
+    ],
+    [
+      0.0013316618278622627,
+      -0.20157280564308167,
+      -0.03299502283334732,
+      0.1720324456691742
+    ],
+    [
+      -0.19961543381214142,
+      0.00570865860208869,
+      -0.04293164238333702,
+      0.22270527482032776
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inverse_transform": [
+    [
+      1.0375583146813396,
+      0.031917461905810296,
+      -4.7844125676386975,
+      0.11205064961957549
+    ],
+    [
+      0.7795568312229979,
+      -4.8313265969504995,
+      0.13682597315396242,
+      0.08842550111641316
+    ],
+    [
+      -4.720584119996089,
+      -0.7908295666524451,
+      -1.0289920104023682,
+      4.6782050635716885
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "uniform_scale_singular_values": [
+    0.20425973864908986,
+    0.2042597271247164,
+    0.20425972272305412
+  ],
+  "centering": "visible bumper midpoint longitudinally; contact/roof midpoint vertically; visible wheel-hub side shifted inward by half the explicit whole-vehicle width prior",
+  "priors": {
+    "full_length": 0.8800203204154968,
+    "full_width": 0.37810343503952026,
+    "source": "Same native whole-length .8800203204 and full-width .3781034350 priors as the reviewed HONA side case, retained to isolate viewpoint. Rear bumper is occluded in the near-front image: rear_hub serves as longitudinal proxy, extrapolated by 15% of the visible front-bumper-to-rear-hub span behind it (about 13% of whole length). This is an explicit approximate SUV-overhang prior, not a measured dimension or hidden-surface observation.",
+    "vehicle_spec": {
+      "vehicle_id": "hona",
+      "display_name": "HONA SUV near-front",
+      "image": "colmap/HONA_2048/IMG_7285.jpeg",
+      "landmarks_pixels_512": {
+        "rear_hub": [
+          185,
+          209
+        ],
+        "front_hub": [
+          196,
+          278
+        ],
+        "rear_contact": [
+          185,
+          228
+        ],
+        "front_contact": [
+          198,
+          319
+        ],
+        "rear_bumper": [
+          185,
+          209
+        ],
+        "front_bumper": [
+          310,
+          319
+        ],
+        "roof": [
+          267,
+          136
+        ]
+      },
+      "native_full_length": 0.8800203204154968,
+      "native_full_width": 0.37810343503952026,
+      "rear_extension_fraction_of_body_length": 0.15,
+      "prior_rationale": "Same native whole-length .8800203204 and full-width .3781034350 priors as the reviewed HONA side case, retained to isolate viewpoint. Rear bumper is occluded in the near-front image: rear_hub serves as longitudinal proxy, extrapolated by 15% of the visible front-bumper-to-rear-hub span behind it (about 13% of whole length). This is an explicit approximate SUV-overhang prior, not a measured dimension or hidden-surface observation.",
+      "landmark_notes": "Current-image landmarks independently selected. Rear hub is estimated from the thin visible rear-tyre silhouette; front wheel is also foreshortened. Rear bumper pixel is explicitly the same rear-wheel proxy, not a claim that the bumper is visible. Rear endpoint extrapolation is fixed before any model inference. Front bumper point lies on the large visible front face; roof/contact midpoint estimates vertical center. Near-front length and wheel-side centering are more uncertain than side view. No axis stretching or new geometry is introduced."
+    }
+  },
+  "limitations": [
+    "Monocular depth, scale and orientation are estimated, not measured",
+    "Hidden-side center uses an explicit approximate width prior; vehicle proportions can differ from training cars",
+    "Bumper, roof and wheel landmarks are manual and approximate; they do not prove metric calibration",
+    "Native training data were not renormalized; this is a separately audited proposed real-data similarity"
+  ],
+  "sampling": "deterministic exact FPS, lexicographic XYZ start, 2048 unique indices; real observations only; zero-pad and mask if fewer",
+  "source_clean_points": 37334,
+  "input_points": 2048,
+  "partial_shape": [
+    1,
+    2048,
+    3
+  ],
+  "mask_shape": [
+    1,
+    2048
+  ],
+  "inverse_roundtrip_max_abs_error": 7.508610533335514e-08,
+  "processed_min_xyz": [
+    -0.16988669183669014,
+    -0.17218694297982567,
+    -0.2480549539667683
+  ],
+  "processed_max_xyz": [
+    0.4477881264299457,
+    0.1646997046207756,
+    0.19710199480759474
+  ]
+}

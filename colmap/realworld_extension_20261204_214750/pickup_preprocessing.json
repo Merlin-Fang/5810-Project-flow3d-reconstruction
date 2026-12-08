@@ -1,0 +1,52 @@
+{
+  "vehicle_id": "pickup",
+  "display_name": "Pickup truck",
+  "image": "colmap/pickup_2048/IMG_7263.jpeg",
+  "landmarks_pixels_512": {
+    "rear_hub": [
+      115,
+      270
+    ],
+    "front_hub": [
+      438,
+      270
+    ],
+    "rear_contact": [
+      116,
+      298
+    ],
+    "front_contact": [
+      446,
+      293
+    ],
+    "rear_bumper": [
+      25,
+      248
+    ],
+    "front_bumper": [
+      488,
+      251
+    ],
+    "roof": [
+      270,
+      139
+    ]
+  },
+  "landmark_groups": {
+    "front_hub": [
+      [
+        419,
+        270
+      ],
+      [
+        458,
+        270
+      ]
+    ]
+  },
+  "native_full_length": 0.8800203204154968,
+  "assumed_length_m": 5.9,
+  "assumed_width_m": 2.05,
+  "prior_rationale": "Approximate crew-cab pickup width/overall-length ratio 2.05/5.9; a declared vehicle-class prior, not a measured or verified make/model dimension. No height constraint and no independent axis scaling.",
+  "landmark_notes": "Front is image-right. The wooden pole occludes the front hub: front_hub camera XYZ is the midpoint of same-image visible left/right wheel-rim samples at [419,270] and [458,270], not the pole depth. It is a virtual pose landmark only; no geometry is filled or generated for the input. Roof, wheel contacts and bumper points are independently selected for this photograph."
+}

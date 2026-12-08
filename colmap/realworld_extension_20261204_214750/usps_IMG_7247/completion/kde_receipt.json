@@ -1,0 +1,106 @@
+{
+  "model": "kde",
+  "entrypoint": "baselines.kde.ObservationGaussianKDE via team_completion.adapters.ObservationCompletionAdapter",
+  "status": "completed",
+  "forward_calls": 1,
+  "seed": 2026,
+  "batch_size": 1,
+  "key_policy": "direct single-object seed 2026 for all backends; no fabricated PCN dataset ID; no best-of-K",
+  "preprocessing_changed": false,
+  "input_sha256": "f95c43f0e56b128e6dd62a60f47d581bbd01ad33e30bb2bd731329a8e13d9001",
+  "evaluation": "real-world qualitative MoGe single-image observation; no GT, CD or benchmark claims",
+  "source_script_sha256": "889f3097c3a2a7e9c2d7fd104d731e5bb56e717b70fe953fcb24b585beae7d4b",
+  "forbidden_data_accesses": [],
+  "valid_input_points": 2048,
+  "inference_seconds": 0.0040827300399541855,
+  "model_load_seconds": 0.0,
+  "backend": "NumPy/SciPy CPU",
+  "kde_metadata": {
+    "implementation": "scipy.stats.gaussian_kde",
+    "version": "scott_observation_v1",
+    "n_valid": 2048,
+    "output_points": 16384,
+    "bandwidth": "scott",
+    "scott_factor": 0.33647504815808904,
+    "observation_covariance": [
+      [
+        0.04877269591603925,
+        -0.00609170615935314,
+        0.0031398221341435726
+      ],
+      [
+        -0.00609170615935314,
+        0.007354073590183952,
+        -0.0008993204363060846
+      ],
+      [
+        0.0031398221341435726,
+        -0.0008993204363060846,
+        0.00043969440120834863
+      ]
+    ],
+    "observation_covariance_eigenvalues": [
+      0.00019676564199059453,
+      0.006507744541762493,
+      0.049861953723678465
+    ],
+    "kernel_covariance": [
+      [
+        0.005521823107638044,
+        -0.000689675303033542,
+        0.00035547640105917954
+      ],
+      [
+        -0.000689675303033542,
+        0.0008325948099209791,
+        -0.00010181697511482029
+      ],
+      [
+        0.00035547640105917954,
+        -0.00010181697511482029,
+        4.978020302734373e-05
+      ]
+    ],
+    "regularized": false,
+    "regularization_reason": null,
+    "ridge_variance": 0.0,
+    "regularization_policy": {
+      "bandwidth": "scott",
+      "dimension": 3,
+      "factor": "n_valid**(-1/7)",
+      "weights": "uniform over original valid observation centers",
+      "near_singular_eigenvalue_ratio": 1e-10,
+      "ridge_relative_to_largest_covariance_eigenvalue": 1e-08,
+      "ridge_absolute_variance_floor": 1e-12,
+      "regularization": "Only if n<4, lambda_min<=1e-10*lambda_max, or ordinary Cholesky fails: C+lambda*I, lambda=max(1e-8*lambda_max,1e-12). No retries with larger ridge.",
+      "zero_spread_policy": "C=0 for a single/repeated point; same absolute variance floor, kernel SD<=1e-6 native units",
+      "no_GT": true,
+      "no_postprocessing": true
+    },
+    "derived_seed": 2026,
+    "rng": "numpy.random.Generator(PCG64)",
+    "numpy_version": "2.4.6",
+    "scipy_version": "1.17.1",
+    "fit_seconds": 0.0008303183130919933,
+    "sample_seconds": 0.003114769235253334,
+    "fit_and_sample_seconds": 0.0039985282346606255,
+    "GT_used": false,
+    "coordinates": "as_released",
+    "postprocessing": "none"
+  },
+  "mask_handling": "Existing adapter passes only mask-True observations; no normalization/filtering",
+  "output_points": 16384,
+  "output_dtype": "float32",
+  "output_sha256": "492680847238e426c2d95ca3cc531881e2e923748ae64965a7d5247ae4c8e4c3",
+  "output_min_xyz": [
+    -0.640238881111145,
+    -0.23084159195423126,
+    -0.18213984370231628
+  ],
+  "output_max_xyz": [
+    0.6240047216415405,
+    0.24509912729263306,
+    -0.013498769141733646
+  ],
+  "timing_note": "One cold inference call; compilation and output transfer included, no steady-state latency benchmark"
+}

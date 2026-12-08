@@ -1,0 +1,74 @@
+{
+  "scene_points": 53639,
+  "vehicle_raw_points": 15214,
+  "vehicle_clean_points": 14404,
+  "criterion": "inside >=2 mapped silhouettes and agree with >=2 MVS depth maps to 2%; then 8-neighbor mean-distance median+3 robust sigma",
+  "per_view_counts": [
+    {
+      "image": "IMG_7279.jpeg",
+      "scene_valid_depth_pixels": 232301,
+      "vehicle_mask_pixels": 113584,
+      "vehicle_valid_depth_pixels": 77736,
+      "vehicle_mask_depth_coverage": 0.6843921679109733,
+      "vehicle_depth_quantiles": [
+        3.331933319568634,
+        3.410290479660034,
+        3.775382876396179,
+        4.242860794067383,
+        4.43608772754669
+      ],
+      "foreground_occupied_20px_cells": 319,
+      "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+    },
+    {
+      "image": "IMG_7280.jpeg",
+      "scene_valid_depth_pixels": 269281,
+      "vehicle_mask_pixels": 116890,
+      "vehicle_valid_depth_pixels": 82429,
+      "vehicle_mask_depth_coverage": 0.7051843613653863,
+      "vehicle_depth_quantiles": [
+        3.0579106426239013,
+        3.133769655227661,
+        3.6444520950317383,
+        4.403231811523438,
+        4.739320735931397
+      ],
+      "foreground_occupied_20px_cells": 330,
+      "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+    },
+    {
+      "image": "IMG_7281.jpeg",
+      "scene_valid_depth_pixels": 244329,
+      "vehicle_mask_pixels": 88870,
+      "vehicle_valid_depth_pixels": 62808,
+      "vehicle_mask_depth_coverage": 0.7067401822887364,
+      "vehicle_depth_quantiles": [
+        2.816884899139404,
+        2.858074975013733,
+        3.4783648252487183,
+        4.7889923572540285,
+        5.273046441078186
+      ],
+      "foreground_occupied_20px_cells": 257,
+      "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+    },
+    {
+      "image": "IMG_7282.jpeg",
+      "scene_valid_depth_pixels": 192071,
+      "vehicle_mask_pixels": 85096,
+      "vehicle_valid_depth_pixels": 46500,
+      "vehicle_mask_depth_coverage": 0.5464416658832377,
+      "vehicle_depth_quantiles": [
+        2.6808704996109007,
+        2.710769438743591,
+        3.4083361625671387,
+        4.953228950500488,
+        5.287332310676575
+      ],
+      "foreground_occupied_20px_cells": 225,
+      "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+    }
+  ],
+  "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs",
+  "quality_gate": "Visual review required: count alone is insufficient"
+}

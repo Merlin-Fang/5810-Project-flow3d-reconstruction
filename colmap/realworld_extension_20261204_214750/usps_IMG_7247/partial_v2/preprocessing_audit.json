@@ -1,0 +1,238 @@
+{
+  "status": "candidate prepared for review; no completion inference",
+  "source": "colmap/realworld_extension_20261204_214750/usps_IMG_7247/moge",
+  "evaluation_setting": "genuine single-image geometry; alignment uses only same-image landmarks and explicit training distribution size priors",
+  "front_sign_evidence": "First four training car targets visually show hood/front at +X; pcn_orientation_audit/training_axes.png",
+  "target_convention": "+X forward, +Y up, right-handed +Z",
+  "visible_side_native_z_sign": -1.0,
+  "landmarks_pixels": {
+    "rear_hub": [
+      336,
+      294
+    ],
+    "front_hub": [
+      80,
+      291
+    ],
+    "rear_contact": [
+      336,
+      317
+    ],
+    "front_contact": [
+      81,
+      314
+    ],
+    "rear_bumper": [
+      424,
+      254
+    ],
+    "front_bumper": [
+      51,
+      278
+    ],
+    "roof": [
+      260,
+      160
+    ]
+  },
+  "landmark_camera_xyz": {
+    "rear_hub": [
+      1.699883222579956,
+      2.164508581161499,
+      8.549997329711914
+    ],
+    "front_hub": [
+      -3.8518013954162598,
+      2.1837849617004395,
+      8.88612174987793
+    ],
+    "rear_contact": [
+      1.66218900680542,
+      2.591362953186035,
+      8.3650484085083
+    ],
+    "front_contact": [
+      -3.852379322052002,
+      2.704392671585083,
+      8.938738822937012
+    ],
+    "rear_bumper": [
+      3.429468870162964,
+      1.2720580101013184,
+      8.241098403930664
+    ],
+    "front_bumper": [
+      -4.67199182510376,
+      1.978446125984192,
+      9.260040283203125
+    ],
+    "roof": [
+      0.0987854152917862,
+      -0.6973850131034851,
+      8.888373374938965
+    ]
+  },
+  "rear_endpoint_camera_xyz": [
+    4.039645195007324,
+    1.2699394226074219,
+    8.204155921936035
+  ],
+  "rear_extension_fraction_of_body_length": 0.075,
+  "rotation": [
+    [
+      -0.9981661438941956,
+      0.0034658005461096764,
+      0.06043355539441109
+    ],
+    [
+      0.005063723307102919,
+      -0.9900795817375183,
+      0.14041627943515778
+    ],
+    [
+      0.06032068654894829,
+      0.14046481251716614,
+      0.9882464408874512
+    ]
+  ],
+  "scale": 0.10043683648109436,
+  "whole_vehicle_center_camera": [
+    -0.23411470651626587,
+    1.1671384572982788,
+    10.113649368286133
+  ],
+  "transform": [
+    [
+      -0.1002526506781578,
+      0.0003480940358713269,
+      0.006069755181670189,
+      -0.08526426553726196
+    ],
+    [
+      0.000508584373164922,
+      -0.09944046288728714,
+      0.014102966524660587,
+      -0.026452600955963135
+    ],
+    [
+      0.006058419123291969,
+      0.014107841067016125,
+      0.09925634413957596,
+      -1.0188913345336914
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inverse_transform": [
+    [
+      -9.93824867810833,
+      0.050416994730878,
+      0.6005833454623756,
+      -0.23411464726568773
+    ],
+    [
+      0.03450726047015255,
+      -9.857733941320046,
+      1.3985387268062253,
+      1.1671385236925422
+    ],
+    [
+      0.6017071595255186,
+      1.3980556874523025,
+      9.839482410489707,
+      10.113649692584486
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "uniform_scale_singular_values": [
+    0.10043683593909584,
+    0.10043683309902904,
+    0.1004368312169332
+  ],
+  "centering": "visible bumper midpoint longitudinally; contact/roof midpoint vertically; visible wheel-hub side shifted inward by half the explicit whole-vehicle width prior",
+  "priors": {
+    "full_length": 0.8800203204154968,
+    "full_width": 0.2588295060045579,
+    "source": "Working full-size box-truck width/overall-length ratio 2.5/8.5; an explicit visual class prior, not a measured make/model dimension. No height prior or independent axis scaling. Rear liftgate included in whole-length endpoints.",
+    "vehicle_spec": {
+      "vehicle_id": "usps",
+      "display_name": "USPS truck",
+      "image": "colmap/ups_2048/IMG_7247.jpeg",
+      "landmarks_pixels_512": {
+        "rear_hub": [
+          336,
+          294
+        ],
+        "front_hub": [
+          80,
+          291
+        ],
+        "rear_contact": [
+          336,
+          317
+        ],
+        "front_contact": [
+          81,
+          314
+        ],
+        "rear_bumper": [
+          424,
+          254
+        ],
+        "front_bumper": [
+          51,
+          278
+        ],
+        "roof": [
+          260,
+          160
+        ]
+      },
+      "native_full_length": 0.8800203204154968,
+      "assumed_length_m": 8.5,
+      "assumed_width_m": 2.5,
+      "prior_rationale": "Working full-size box-truck width/overall-length ratio 2.5/8.5; an explicit visual class prior, not a measured make/model dimension. No height prior or independent axis scaling. Rear liftgate included in whole-length endpoints.",
+      "landmark_notes": "Front is image-left; hubs/contact points establish forward/up; cargo roof establishes vertical center; 3D visible-side sign is determined toward the camera. Rear liftgate has unstable edge depth (~10.76 versus 8.2\u20139.6 m supported body). Use the supported rear body at [424,254] and extrapolate rear endpoint by 7.5% of body length along -X, from the same-image projected extension (~29/373). This changes only the estimated whole-object similarity, not point aspect ratios.",
+      "partial_directory": "partial_v2",
+      "rear_extension_fraction_of_body_length": 0.075
+    }
+  },
+  "limitations": [
+    "Monocular depth, scale and orientation are estimated, not measured",
+    "Hidden-side center uses an explicit approximate width prior; vehicle proportions can differ from training cars",
+    "Bumper, roof and wheel landmarks are manual and approximate; they do not prove metric calibration",
+    "Native training data were not renormalized; this is a separately audited proposed real-data similarity"
+  ],
+  "sampling": "deterministic exact FPS, lexicographic XYZ start, 2048 unique indices; real observations only; zero-pad and mask if fewer",
+  "source_clean_points": 36934,
+  "input_points": 2048,
+  "partial_shape": [
+    1,
+    2048,
+    3
+  ],
+  "mask_shape": [
+    1,
+    2048
+  ],
+  "inverse_roundtrip_max_abs_error": 1.5165127331684403e-07,
+  "processed_min_xyz": [
+    -0.4075624212642999,
+    -0.16573794342321696,
+    -0.1696390361908815
+  ],
+  "processed_max_xyz": [
+    0.4301792581630177,
+    0.17000837551660503,
+    -0.02787269516456936
+  ]
+}

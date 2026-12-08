@@ -1,0 +1,248 @@
+{
+  "status": "candidate prepared for review; no completion inference",
+  "source": "colmap/realworld_extension_20261204_214750/pickup_IMG_7263/moge",
+  "evaluation_setting": "genuine single-image geometry; alignment uses only same-image landmarks and explicit training distribution size priors",
+  "front_sign_evidence": "First four training car targets visually show hood/front at +X; pcn_orientation_audit/training_axes.png",
+  "target_convention": "+X forward, +Y up, right-handed +Z",
+  "visible_side_native_z_sign": 1.0,
+  "landmarks_pixels": {
+    "rear_hub": [
+      115,
+      270
+    ],
+    "front_hub": [
+      438,
+      270
+    ],
+    "rear_contact": [
+      116,
+      298
+    ],
+    "front_contact": [
+      446,
+      293
+    ],
+    "rear_bumper": [
+      25,
+      248
+    ],
+    "front_bumper": [
+      488,
+      251
+    ],
+    "roof": [
+      270,
+      139
+    ]
+  },
+  "landmark_camera_xyz": {
+    "rear_hub": [
+      -1.660286784172058,
+      0.9276337027549744,
+      4.173781871795654
+    ],
+    "front_hub": [
+      2.197659492492676,
+      0.9424271583557129,
+      4.240147590637207
+    ],
+    "rear_contact": [
+      -1.642232894897461,
+      1.254075288772583,
+      4.160237789154053
+    ],
+    "front_contact": [
+      2.290480136871338,
+      1.2204509973526,
+      4.248135089874268
+    ],
+    "rear_bumper": [
+      -2.685516834259033,
+      0.6582663655281067,
+      4.116818428039551
+    ],
+    "front_bumper": [
+      2.93758225440979,
+      0.7517682909965515,
+      4.463865756988525
+    ],
+    "roof": [
+      0.1682586669921875,
+      -0.608345627784729,
+      4.104762077331543
+    ]
+  },
+  "rear_endpoint_camera_xyz": [
+    -2.685516834259033,
+    0.6582663655281067,
+    4.116818428039551
+  ],
+  "rear_extension_fraction_of_body_length": 0.0,
+  "rotation": [
+    [
+      0.9998447299003601,
+      0.0038339460734277964,
+      0.017199672758579254
+    ],
+    [
+      0.00362060172483325,
+      -0.9999164342880249,
+      0.012418027967214584
+    ],
+    [
+      0.01724584400653839,
+      -0.012353827245533466,
+      -0.9997749924659729
+    ]
+  ],
+  "scale": 0.1563492715358734,
+  "whole_vehicle_center_camera": [
+    0.1120094358921051,
+    0.32683122158050537,
+    5.189839839935303
+  ],
+  "transform": [
+    [
+      0.15632499754428864,
+      0.0005994346574880183,
+      0.0026891562156379223,
+      -0.03166207671165466
+    ],
+    [
+      0.0005660784663632512,
+      -0.1563362032175064,
+      0.0019415495917201042,
+      0.04095581918954849
+    ],
+    [
+      0.0026963751297444105,
+      -0.0019315119134262204,
+      -0.15631408989429474,
+      0.8115743398666382
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inverse_transform": [
+    [
+      6.394943149475818,
+      0.023157133923843828,
+      0.11030331209834593,
+      0.11200942347412185
+    ],
+    [
+      0.024521675312285066,
+      -6.395400830119387,
+      -0.07901427992430529,
+      0.3268312492774996
+    ],
+    [
+      0.11000800867024571,
+      0.07942491443282931,
+      -6.394496903928859,
+      5.189839773160083
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "uniform_scale_singular_values": [
+    0.15634928364654155,
+    0.15634927526959996,
+    0.15634927482682168
+  ],
+  "centering": "visible bumper midpoint longitudinally; contact/roof midpoint vertically; visible wheel-hub side shifted inward by half the explicit whole-vehicle width prior",
+  "priors": {
+    "full_length": 0.8800203204154968,
+    "full_width": 0.3057697723477573,
+    "source": "Approximate crew-cab pickup width/overall-length ratio 2.05/5.9; a declared vehicle-class prior, not a measured or verified make/model dimension. No height constraint and no independent axis scaling.",
+    "vehicle_spec": {
+      "vehicle_id": "pickup",
+      "display_name": "Pickup truck",
+      "image": "colmap/pickup_2048/IMG_7263.jpeg",
+      "landmarks_pixels_512": {
+        "rear_hub": [
+          115,
+          270
+        ],
+        "front_hub": [
+          438,
+          270
+        ],
+        "rear_contact": [
+          116,
+          298
+        ],
+        "front_contact": [
+          446,
+          293
+        ],
+        "rear_bumper": [
+          25,
+          248
+        ],
+        "front_bumper": [
+          488,
+          251
+        ],
+        "roof": [
+          270,
+          139
+        ]
+      },
+      "landmark_groups": {
+        "front_hub": [
+          [
+            419,
+            270
+          ],
+          [
+            458,
+            270
+          ]
+        ]
+      },
+      "native_full_length": 0.8800203204154968,
+      "assumed_length_m": 5.9,
+      "assumed_width_m": 2.05,
+      "prior_rationale": "Approximate crew-cab pickup width/overall-length ratio 2.05/5.9; a declared vehicle-class prior, not a measured or verified make/model dimension. No height constraint and no independent axis scaling.",
+      "landmark_notes": "Front is image-right. The wooden pole occludes the front hub: front_hub camera XYZ is the midpoint of same-image visible left/right wheel-rim samples at [419,270] and [458,270], not the pole depth. It is a virtual pose landmark only; no geometry is filled or generated for the input. Roof, wheel contacts and bumper points are independently selected for this photograph."
+    }
+  },
+  "limitations": [
+    "Monocular depth, scale and orientation are estimated, not measured",
+    "Hidden-side center uses an explicit approximate width prior; vehicle proportions can differ from training cars",
+    "Bumper, roof and wheel landmarks are manual and approximate; they do not prove metric calibration",
+    "Native training data were not renormalized; this is a separately audited proposed real-data similarity"
+  ],
+  "sampling": "deterministic exact FPS, lexicographic XYZ start, 2048 unique indices; real observations only; zero-pad and mask if fewer",
+  "source_clean_points": 43796,
+  "input_points": 2048,
+  "partial_shape": [
+    1,
+    2048,
+    3
+  ],
+  "mask_shape": [
+    1,
+    2048
+  ],
+  "inverse_roundtrip_max_abs_error": 9.567614678296366e-08,
+  "processed_min_xyz": [
+    -0.4481093554053004,
+    -0.14598541527855027,
+    0.05487864327626735
+  ],
+  "processed_max_xyz": [
+    0.45156157920340384,
+    0.147425942545957,
+    0.1850366831922664
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "vehicle_id": "pickup",
+  "display_name": "Pickup rear-quarter",
+  "image": "colmap/pickup_2048/IMG_7258.jpeg",
+  "gpu_index": 2,
+  "landmarks_pixels_512": {
+    "rear_hub": [
+      375,
+      287
+    ],
+    "front_hub": [
+      447,
+      207
+    ],
+    "rear_contact": [
+      368,
+      341
+    ],
+    "front_contact": [
+      444,
+      229
+    ],
+    "rear_bumper": [
+      266,
+      312
+    ],
+    "front_bumper": [
+      454,
+      182
+    ],
+    "roof": [
+      343,
+      100
+    ]
+  },
+  "native_full_length": 0.8800203204154968,
+  "native_full_width": 0.3057697723477573,
+  "assumed_length_m": 5.9,
+  "assumed_width_m": 2.05,
+  "prior_rationale": "Same approximate crew-cab pickup width/overall-length ratio 2.05/5.9 and native length .8800203204154968 as the side-view case. These are an explicit class prior, not measured make/model dimensions. No height constraint or independent axis scale.",
+  "landmark_notes": "New rear-quarter landmarks selected only from IMG_7258. Forward points from large near rear wheel to small distant front wheel. Rear and front bumper proxies use visible rear-right bumper and front-right body end; monocular front endpoint is partly foreshortened/occluded, documented uncertainty. Roof/contact midpoint estimates vertical center."
+}

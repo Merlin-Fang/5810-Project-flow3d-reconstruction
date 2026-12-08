@@ -1,0 +1,223 @@
+{
+  "model": "fm_rfnet",
+  "entrypoint": "experiments.cis5180_16k.api.load_completion",
+  "status": "completed",
+  "forward_calls": 1,
+  "seed": 2026,
+  "batch_size": 1,
+  "key_policy": "direct single-object seed 2026 for all backends; no fabricated PCN dataset ID; no best-of-K",
+  "preprocessing_changed": false,
+  "input_sha256": "61f47442307b3c62fa75da0400c329086a54cbe3d23b8131cb9c156ab018847f",
+  "evaluation": "real-world qualitative MoGe single-image observation; no GT, CD or benchmark claims",
+  "source_script_sha256": "26bb61b41804f16e170a9351ef16a0ca08a91162c7544102a5134372027472ac",
+  "forbidden_data_accesses": [],
+  "valid_input_points": 2048,
+  "jax_environment": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "JAX_PLATFORMS": "cuda",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": "0.06",
+    "XLA_FLAGS": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false --xla_cpu_multi_thread_eigen=false"
+  },
+  "jax_version": "0.10.1",
+  "devices": [
+    "cuda:0"
+  ],
+  "checkpoint": {
+    "config": {
+      "schema": 1,
+      "dataset_path": "data/pcn/processed/cars_official_v1",
+      "target_cache": "runs/CIS5180_16K_readiness_20261117/data_fps2048",
+      "input_points": 2048,
+      "chamfer": {
+        "kind": "l1",
+        "query_tile": 512,
+        "reference_tile": 2048
+      },
+      "reproducibility": "same GPU model and software stack: exact fresh-process next update; independent seeds; deterministic ops plus validated scatter determinism expander",
+      "xla_flags": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false",
+      "batch_size": 4,
+      "horizon": 120000,
+      "warmup": 100,
+      "learning_rate": 0.0002,
+      "end_learning_rate": 2e-05,
+      "output_points": 16384,
+      "output_scale": 0.001,
+      "upsample_factor": 8,
+      "minimum_full_stage1_updates": 7500,
+      "monitor_every": 10000,
+      "model": "rfnet",
+      "seed": 0,
+      "purpose": "full",
+      "source_hashes": {
+        "data_processing/dataset.py": "3a72aced14391242ae301c6182b5274994fc5064d29384095e990bfb579c01af",
+        "data_processing/splits.py": "7d9be0ba104ab0765c3b8a11fcb103a4f1bd1f2418330a8d59dba04d788c01bc",
+        "experiments/cis5180_16k/__init__.py": "75650600385c1de14cd65307ed870e700c2e8babcf430a0922a3b2c348c38882",
+        "experiments/cis5180_16k/chamfer.py": "752c265bb5a3e8808452af4a1ff6503473ebf27348c89b35f81a24168b7838e8",
+        "experiments/cis5180_16k/data.py": "0504c4d6777d28cf2fa6a3b5d2436cde85b8ad71d8295d0214281a94006819e9",
+        "experiments/cis5180_16k/driver.py": "58a09ba35e3580149e204616b36a17279c946e96cc6ff3f8c5551b403fbfe0e3",
+        "experiments/cis5180_16k/engine.py": "69863c37f69244f3a66dd2334100031e7d146aa4fee69b6884fa4683115a73ff",
+        "experiments/cis5180_16k/geometry.py": "ef101b662bf44637556fe0022ec087c92db8ad770f7f1468f26d4be49fe9cfad",
+        "experiments/cis5180_16k/inference.py": "4c15c74ddbdaafaab795711b5b6b9f00f7aa173d61c497a61fe58c61c0e41d46",
+        "experiments/cis5180_16k/models.py": "2e00165c6183b4480e52afdfe8e0d643575dbaf999556b8cca48acfcb40d211a",
+        "experiments/cis5180_16k/rfnet.py": "0693e171e0a6d35c1a5c4c3d22ef4e72624d2a45cdb250df26e727269c7cb2fa",
+        "experiments/cis5180_16k/runtime.py": "600279adaf7abd3f2d6acfddc55947b55d3d85219d761279bb06ca19c4439af7",
+        "models/ca_enc_fm.py": "12be71eb728ceabf137f7eaaa5f71cc4243a908b9592c0d4d4b8e362ca491972",
+        "models/coarse_conditioning_fm.py": "79fd8a8c897f60eae106e07f2655e92f368ee8ac458f9d905a40432e54721b7d",
+        "models/transenc_fm.py": "dc06c57fa9e3b1b0b3a26f95956ae6edfb776f2fdbd9a9ad94833eb845b44d89",
+        "models/utils.py": "d55c8866533bfc666910381941ccb937e6f11414b2080348d52cf47c082ca6b5"
+      },
+      "coarse_cache": "runs/CIS5180_final_20261118_020617_812125/coarse_seed0",
+      "launch_source_hashes": {
+        "experiments/cis5180_final/__init__.py": "ede356b158f2b1b03c17da0f24fb20a927467088bf9a0b8364c094226561c7eb",
+        "experiments/cis5180_final/common.py": "845dc6db68c70be1f92a8e8566deb8fe3f6fec70723c79badb5c18fd3fe4bad2",
+        "experiments/cis5180_final/control.py": "45f4d2870523c5f4e684e76fbc772a6e4000b6206727a4a682c125708dfa94f0",
+        "experiments/cis5180_final/prepare.py": "820b357fcc2132e2cdb82ca0b54e235958ebee9a60c09e726ff2cc47b2f985c5",
+        "experiments/cis5180_final/worker.py": "743b55dd6e218f9bd69d7cda3c3cd53b7d33cf05c406e964dcc0f20852352edc"
+      },
+      "validation_updates": [
+        10000,
+        20000,
+        30000,
+        40000,
+        50000,
+        60000,
+        70000,
+        80000,
+        90000,
+        100000,
+        110000,
+        120000
+      ],
+      "validation_seed": 2026,
+      "validation_cars": 100,
+      "checkpoint_every": 1000,
+      "early_stopping": false
+    },
+    "checkpoint": {
+      "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+      "updates": 120000,
+      "presentations": 480000,
+      "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+      "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+      "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+      "cursor": {
+        "pair_presentations": 480000,
+        "epoch": 5,
+        "within_epoch_offset": 25840,
+        "pair_count": 90832,
+        "next_source_rows": [
+          27090,
+          21713,
+          89707,
+          2904
+        ],
+        "seed": 0,
+        "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+        "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+      },
+      "training_key": [
+        363460685,
+        3245540450
+      ],
+      "save_seconds": 4.403088935185224
+    },
+    "stage1_checkpoint": {
+      "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000",
+      "updates": 50000,
+      "presentations": 1600000,
+      "model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+      "optimizer_sha256": "87101d4feee343a0fbfc5d01fd79e39491b0c34d5b568424bea5b782df637825",
+      "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+      "cursor": {
+        "pair_presentations": 1600000,
+        "epoch": 35,
+        "within_epoch_offset": 10440,
+        "pair_count": 45416,
+        "next_source_rows": [
+          44620,
+          29858,
+          43366,
+          26630,
+          20664,
+          8825,
+          1747,
+          35418,
+          43948,
+          15384,
+          38859,
+          30790,
+          37443,
+          13271,
+          2610,
+          41897,
+          39081,
+          9568,
+          21132,
+          39916,
+          3424,
+          26625,
+          27338,
+          5988,
+          10822,
+          19634,
+          35267,
+          290,
+          4251,
+          21202,
+          36426,
+          17921
+        ],
+        "seed": 0,
+        "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+        "source_cache_sha256": null
+      },
+      "training_key": [
+        4029976474,
+        80935248
+      ],
+      "save_seconds": 0.6499877998139709
+    },
+    "stage1_sampling": "Euler50"
+  },
+  "fm_sampling": "One full FM Euler50 inference followed once by paired RFNet x8; no separate coarse replay",
+  "model_load_seconds": 26.325331871397793,
+  "inference_seconds": 37.00155243789777,
+  "model_state_hashes_before": [
+    "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+    "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9"
+  ],
+  "model_state_hashes_after": [
+    "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+    "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9"
+  ],
+  "model_states_unchanged": true,
+  "backend": "JAX CUDA float32; no AMP",
+  "mask_handling": "Original float32 B1 partial and boolean mask passed unchanged",
+  "jax_device_memory_stats": {
+    "num_allocs": 8251,
+    "bytes_in_use": 43591424,
+    "peak_bytes_in_use": 315692288,
+    "largest_alloc_size": 268435456,
+    "bytes_limit": 3052044219,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 400556032,
+    "peak_pool_bytes": 400556032
+  },
+  "output_points": 16384,
+  "output_dtype": "float32",
+  "output_sha256": "9af85f5a480f75292864f1df1a9afc9bf39271458f729ac269f1510e6105d36e",
+  "output_min_xyz": [
+    -0.40778648853302,
+    -0.1808617115020752,
+    -0.2158341109752655
+  ],
+  "output_max_xyz": [
+    0.41779300570487976,
+    0.17440670728683472,
+    0.16064852476119995
+  ],
+  "timing_note": "One cold inference call; compilation and output transfer included, no steady-state latency benchmark"
+}

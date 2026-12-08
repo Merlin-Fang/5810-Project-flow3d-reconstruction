@@ -1,0 +1,905 @@
+{
+  "sparse": {
+    "input_images": 13,
+    "registered_unique_images": 13,
+    "registered_unique_fraction": 1.0,
+    "components": 1,
+    "unregistered_images": [],
+    "models": [
+      {
+        "component": "0",
+        "registered_images": 13,
+        "registered_names": [
+          "IMG_7279.jpeg",
+          "IMG_7280.jpeg",
+          "IMG_7281.jpeg",
+          "IMG_7282.jpeg",
+          "IMG_7283.jpeg",
+          "IMG_7284.jpeg",
+          "IMG_7285.jpeg",
+          "IMG_7286.jpeg",
+          "IMG_7287.jpeg",
+          "IMG_7288.jpeg",
+          "IMG_7289.jpeg",
+          "IMG_7290.jpeg",
+          "IMG_7291.jpeg"
+        ],
+        "input_images": 13,
+        "registered_fraction": 1.0,
+        "points3D": 3092,
+        "mean_track_length": 3.1296895213454077,
+        "mean_reprojection_error_pixels": 1.0274347657034184,
+        "vehicle_candidates": 332,
+        "vehicle_fraction": 0.1073738680465718,
+        "vehicle_mean_track_length": 3.072289156626506,
+        "vehicle_mean_reprojection_error_pixels": 1.0720415813026989,
+        "vehicle_criterion": ">=2 observations inside hand-marked silhouettes and >=75% of annotated track observations inside; approximate foreground proxy"
+      }
+    ],
+    "note": "Separate components have unrelated coordinates and scales; never merge directly."
+  },
+  "connectivity": {
+    "phase1": {
+      "cross_sequence_pairs": 11,
+      "max_cross_sequence_inliers": 34,
+      "direct_7287_7288_inliers": 0,
+      "pairs": [
+        {
+          "a": "IMG_7279.jpeg",
+          "b": "IMG_7288.jpeg",
+          "inliers": 21
+        },
+        {
+          "a": "IMG_7280.jpeg",
+          "b": "IMG_7288.jpeg",
+          "inliers": 17
+        },
+        {
+          "a": "IMG_7281.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 16
+        },
+        {
+          "a": "IMG_7282.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 28
+        },
+        {
+          "a": "IMG_7283.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 17
+        },
+        {
+          "a": "IMG_7283.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 28
+        },
+        {
+          "a": "IMG_7284.jpeg",
+          "b": "IMG_7289.jpeg",
+          "inliers": 18
+        },
+        {
+          "a": "IMG_7284.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 18
+        },
+        {
+          "a": "IMG_7284.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 34
+        },
+        {
+          "a": "IMG_7285.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 21
+        },
+        {
+          "a": "IMG_7285.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 19
+        }
+      ]
+    },
+    "phase2": {
+      "cross_sequence_pairs": 16,
+      "max_cross_sequence_inliers": 99,
+      "direct_7287_7288_inliers": 0,
+      "pairs": [
+        {
+          "a": "IMG_7279.jpeg",
+          "b": "IMG_7288.jpeg",
+          "inliers": 93
+        },
+        {
+          "a": "IMG_7279.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 43
+        },
+        {
+          "a": "IMG_7279.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 60
+        },
+        {
+          "a": "IMG_7280.jpeg",
+          "b": "IMG_7288.jpeg",
+          "inliers": 98
+        },
+        {
+          "a": "IMG_7281.jpeg",
+          "b": "IMG_7288.jpeg",
+          "inliers": 53
+        },
+        {
+          "a": "IMG_7281.jpeg",
+          "b": "IMG_7289.jpeg",
+          "inliers": 63
+        },
+        {
+          "a": "IMG_7282.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 61
+        },
+        {
+          "a": "IMG_7283.jpeg",
+          "b": "IMG_7289.jpeg",
+          "inliers": 76
+        },
+        {
+          "a": "IMG_7283.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 67
+        },
+        {
+          "a": "IMG_7283.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 73
+        },
+        {
+          "a": "IMG_7284.jpeg",
+          "b": "IMG_7289.jpeg",
+          "inliers": 95
+        },
+        {
+          "a": "IMG_7284.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 85
+        },
+        {
+          "a": "IMG_7284.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 99
+        },
+        {
+          "a": "IMG_7285.jpeg",
+          "b": "IMG_7289.jpeg",
+          "inliers": 59
+        },
+        {
+          "a": "IMG_7285.jpeg",
+          "b": "IMG_7290.jpeg",
+          "inliers": 76
+        },
+        {
+          "a": "IMG_7285.jpeg",
+          "b": "IMG_7291.jpeg",
+          "inliers": 71
+        }
+      ]
+    },
+    "cross_sequence_3d_tracks": 215,
+    "vehicle_supported_cross_sequence_tracks": 1
+  },
+  "dense_photometric": {
+    "scene_points": 51543,
+    "vehicle_raw_points": 14392,
+    "vehicle_clean_points": 13519,
+    "criterion": "inside >=2 mapped silhouettes and agree with >=2 MVS depth maps to 2%; then 8-neighbor mean-distance median+3 robust sigma",
+    "per_view_counts": [
+      {
+        "image": "IMG_7279.jpeg",
+        "scene_valid_depth_pixels": 295925,
+        "vehicle_mask_pixels": 113584,
+        "vehicle_valid_depth_pixels": 106239,
+        "vehicle_mask_depth_coverage": 0.9353342020002817,
+        "vehicle_depth_quantiles": [
+          2.2209547758102417,
+          3.406776714324951,
+          3.850310802459717,
+          4.37713737487793,
+          17.274906387329093
+        ],
+        "foreground_occupied_20px_cells": 329,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      },
+      {
+        "image": "IMG_7280.jpeg",
+        "scene_valid_depth_pixels": 370852,
+        "vehicle_mask_pixels": 116890,
+        "vehicle_valid_depth_pixels": 113442,
+        "vehicle_mask_depth_coverage": 0.9705021815381983,
+        "vehicle_depth_quantiles": [
+          1.8370798575878144,
+          3.122031497955322,
+          3.7856889963150024,
+          4.5895761013031,
+          17.10828199386594
+        ],
+        "foreground_occupied_20px_cells": 340,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      },
+      {
+        "image": "IMG_7281.jpeg",
+        "scene_valid_depth_pixels": 368659,
+        "vehicle_mask_pixels": 88870,
+        "vehicle_valid_depth_pixels": 87727,
+        "vehicle_mask_depth_coverage": 0.9871385169348487,
+        "vehicle_depth_quantiles": [
+          1.781160638332367,
+          2.8517449855804444,
+          3.599001407623291,
+          5.027334117889405,
+          16.329113311767586
+        ],
+        "foreground_occupied_20px_cells": 267,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      },
+      {
+        "image": "IMG_7282.jpeg",
+        "scene_valid_depth_pixels": 307823,
+        "vehicle_mask_pixels": 85096,
+        "vehicle_valid_depth_pixels": 72937,
+        "vehicle_mask_depth_coverage": 0.8571143179467895,
+        "vehicle_depth_quantiles": [
+          2.0043928050994873,
+          2.7029212474823,
+          3.4160242080688477,
+          5.10539083480835,
+          18.07348136901855
+        ],
+        "foreground_occupied_20px_cells": 244,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      }
+    ],
+    "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs",
+    "quality_gate": "Visual review required: count alone is insufficient"
+  },
+  "dense_geometric": {
+    "scene_points": 53639,
+    "vehicle_raw_points": 15214,
+    "vehicle_clean_points": 14404,
+    "criterion": "inside >=2 mapped silhouettes and agree with >=2 MVS depth maps to 2%; then 8-neighbor mean-distance median+3 robust sigma",
+    "per_view_counts": [
+      {
+        "image": "IMG_7279.jpeg",
+        "scene_valid_depth_pixels": 232301,
+        "vehicle_mask_pixels": 113584,
+        "vehicle_valid_depth_pixels": 77736,
+        "vehicle_mask_depth_coverage": 0.6843921679109733,
+        "vehicle_depth_quantiles": [
+          3.331933319568634,
+          3.410290479660034,
+          3.775382876396179,
+          4.242860794067383,
+          4.43608772754669
+        ],
+        "foreground_occupied_20px_cells": 319,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      },
+      {
+        "image": "IMG_7280.jpeg",
+        "scene_valid_depth_pixels": 269281,
+        "vehicle_mask_pixels": 116890,
+        "vehicle_valid_depth_pixels": 82429,
+        "vehicle_mask_depth_coverage": 0.7051843613653863,
+        "vehicle_depth_quantiles": [
+          3.0579106426239013,
+          3.133769655227661,
+          3.6444520950317383,
+          4.403231811523438,
+          4.739320735931397
+        ],
+        "foreground_occupied_20px_cells": 330,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      },
+      {
+        "image": "IMG_7281.jpeg",
+        "scene_valid_depth_pixels": 244329,
+        "vehicle_mask_pixels": 88870,
+        "vehicle_valid_depth_pixels": 62808,
+        "vehicle_mask_depth_coverage": 0.7067401822887364,
+        "vehicle_depth_quantiles": [
+          2.816884899139404,
+          2.858074975013733,
+          3.4783648252487183,
+          4.7889923572540285,
+          5.273046441078186
+        ],
+        "foreground_occupied_20px_cells": 257,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      },
+      {
+        "image": "IMG_7282.jpeg",
+        "scene_valid_depth_pixels": 192071,
+        "vehicle_mask_pixels": 85096,
+        "vehicle_valid_depth_pixels": 46500,
+        "vehicle_mask_depth_coverage": 0.5464416658832377,
+        "vehicle_depth_quantiles": [
+          2.6808704996109007,
+          2.710769438743591,
+          3.4083361625671387,
+          4.953228950500488,
+          5.287332310676575
+        ],
+        "foreground_occupied_20px_cells": 225,
+        "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs"
+      }
+    ],
+    "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs",
+    "quality_gate": "Visual review required: count alone is insufficient"
+  },
+  "moge": {
+    "raw_foreground_points": 45928,
+    "clean_foreground_points": 41425,
+    "removed_points": 4503,
+    "filter": "8-neighbor mean distance <= median + 3 robust sigma; no synthesized/duplicated points",
+    "clean_min_xyz": [
+      -2.1060099601745605,
+      -0.48814648389816284,
+      3.1293931007385254
+    ],
+    "clean_max_xyz": [
+      2.0384202003479004,
+      1.261860728263855,
+      3.9997313022613525
+    ],
+    "vehicle_depth_quantiles": [
+      3.144258737564087,
+      3.2172006368637085,
+      3.4801902770996094,
+      3.7897539138793945,
+      5.123957781791792
+    ],
+    "evaluation_setting": "genuine single-image observation; predicted camera-space surface, not measured ground truth",
+    "quality_gate": "Manual multi-angle inspection required; point count is not sufficient"
+  },
+  "moge_inference": {
+    "inference_seconds": 0.8250262262299657,
+    "foreground_pixels": 45928,
+    "torch_peak_allocated_bytes": 582929920,
+    "torch_peak_reserved_bytes": 652214272,
+    "intrinsics_normalized": [
+      [
+        0.6727360486984253,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.8969813585281372,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "preprocessing": {
+    "status": "candidate prepared for review; no completion inference",
+    "source": "colmap/phase2/moge_single_7279_small",
+    "evaluation_setting": "genuine single-image geometry; alignment uses only same-image landmarks and explicit training distribution size priors",
+    "front_sign_evidence": "First four training car targets visually show hood/front at +X; pcn_orientation_audit/training_axes.png",
+    "target_convention": "+X forward, +Y up, right-handed +Z visible-side direction",
+    "landmarks_pixels": {
+      "rear_hub": [
+        109,
+        265
+      ],
+      "front_hub": [
+        376,
+        287
+      ],
+      "rear_contact": [
+        109,
+        294
+      ],
+      "front_contact": [
+        378,
+        320
+      ],
+      "rear_bumper": [
+        69,
+        230
+      ],
+      "front_bumper": [
+        458,
+        266
+      ],
+      "roof": [
+        236,
+        151
+      ]
+    },
+    "landmark_camera_xyz": {
+      "rear_hub": [
+        -1.6049385070800781,
+        0.805208146572113,
+        3.7735581398010254
+      ],
+      "front_hub": [
+        1.1524033546447754,
+        0.9133155941963196,
+        3.295032501220703
+      ],
+      "rear_contact": [
+        -1.5955060720443726,
+        1.1163098812103271,
+        3.7545180320739746
+      ],
+      "front_contact": [
+        1.1630932092666626,
+        1.220375418663025,
+        3.271183967590332
+      ],
+      "rear_bumper": [
+        -2.0422847270965576,
+        0.42159783840179443,
+        3.7718300819396973
+      ],
+      "front_bumper": [
+        1.9224175214767456,
+        0.7072598338127136,
+        3.2699215412139893
+      ],
+      "roof": [
+        -0.2094859629869461,
+        -0.43508633971214294,
+        3.700284719467163
+      ]
+    },
+    "rotation": [
+      [
+        0.9845383763313293,
+        0.03860091790556908,
+        -0.17086268961429596
+      ],
+      [
+        0.048699330538511276,
+        -0.9972808957099915,
+        0.05530991777777672
+      ],
+      [
+        -0.16826310753822327,
+        -0.0627756416797638,
+        -0.9837412238121033
+      ]
+    ],
+    "scale": 0.21999487280845642,
+    "whole_vehicle_center_camera": [
+      0.09476363658905029,
+      0.42458176612854004,
+      4.380671977996826
+    ],
+    "transform": [
+      [
+        0.216593399643898,
+        0.008492004126310349,
+        -0.03758891671895981,
+        0.14053398370742798
+      ],
+      [
+        0.010713603347539902,
+        -0.2193966805934906,
+        0.012167898006737232,
+        0.038832999765872955
+      ],
+      [
+        -0.03701702132821083,
+        -0.013810318894684315,
+        -0.21641802787780762,
+        0.9574278593063354
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "inverse_transform": [
+      [
+        4.47527905623018,
+        0.2213657515167123,
+        -0.7648500334064594,
+        0.09476364002345902
+      ],
+      [
+        0.1754628289073916,
+        -4.533200709953554,
+        -0.2853504495509234,
+        0.42458176183499197
+      ],
+      [
+        -0.7766668033332469,
+        0.25141457579291543,
+        -4.471654966941445,
+        4.380671940278122
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "uniform_scale_singular_values": [
+      0.21999488088994823,
+      0.2199948692904391,
+      0.2199948669676774
+    ],
+    "centering": "visible bumper midpoint longitudinally; contact/roof midpoint vertically; visible wheel-hub side shifted inward by half the native full-car width prior",
+    "priors": {
+      "full_length": 0.8800203204154968,
+      "full_width": 0.37810343503952026,
+      "source": "Phase 1 first-64-training-object native-coordinate summary"
+    },
+    "limitations": [
+      "Monocular depth, scale and orientation are estimated, not measured",
+      "Hidden-side center uses a width prior; SUV width/length may differ from typical training cars",
+      "Bumper, roof and wheel landmarks are manual and approximate; they do not prove metric calibration",
+      "Native training data were not renormalized; this is a separately audited proposed real-data similarity"
+    ],
+    "sampling": "deterministic exact FPS, lexicographic XYZ start, 2048 unique indices; real observations only; zero-pad and mask if fewer",
+    "source_clean_points": 41425,
+    "input_points": 2048,
+    "partial_shape": [
+      1,
+      2048,
+      3
+    ],
+    "mask_shape": [
+      1,
+      2048
+    ],
+    "inverse_roundtrip_max_abs_error": 7.088266640309371e-08,
+    "processed_min_xyz": [
+      -0.45398123709970206,
+      -0.1795695257290384,
+      0.027950619369530694
+    ],
+    "processed_max_xyz": [
+      0.4567396120139,
+      0.18432298051667773,
+      0.22706854489885153
+    ]
+  },
+  "stages": [
+    {
+      "job": "sparse_2048_f8192_guided/stages/analysis_0",
+      "seconds": 0.06862800195813179,
+      "returncode": 0,
+      "host_peak_bytes": 36261888,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/extraction",
+      "seconds": 0.7306717382743955,
+      "returncode": 0,
+      "host_peak_bytes": 223236096,
+      "gpu_peak_mib": 1062.0,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/help_exhaustive_matcher",
+      "seconds": 0.06824548309668899,
+      "returncode": 0,
+      "host_peak_bytes": 34971648,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/help_feature_extractor",
+      "seconds": 0.06860154122114182,
+      "returncode": 0,
+      "host_peak_bytes": 34914304,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/help_mapper",
+      "seconds": 0.06835141591727734,
+      "returncode": 0,
+      "host_peak_bytes": 34824192,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/help_model_analyzer",
+      "seconds": 0.06848508911207318,
+      "returncode": 0,
+      "host_peak_bytes": 34693120,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/help_model_converter",
+      "seconds": 0.06833255523815751,
+      "returncode": 0,
+      "host_peak_bytes": 35004416,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/inspection",
+      "seconds": 3.74261081404984,
+      "returncode": 0,
+      "host_peak_bytes": 163225600,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/mapping",
+      "seconds": 4.959081793669611,
+      "returncode": 0,
+      "host_peak_bytes": 70361088,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/matching",
+      "seconds": 1.86980544263497,
+      "returncode": 0,
+      "host_peak_bytes": 171966464,
+      "gpu_peak_mib": 1044.0,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/ply_0",
+      "seconds": 0.06886275671422482,
+      "returncode": 0,
+      "host_peak_bytes": 36683776,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/text_0",
+      "seconds": 0.1507602548226714,
+      "returncode": 0,
+      "host_peak_bytes": 40378368,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "sparse_2048_f8192_guided/stages/version",
+      "seconds": 0.06882457574829459,
+      "returncode": 0,
+      "host_peak_bytes": 34045952,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_pilot_800_4views/stages/export_cameras",
+      "seconds": 0.19484825897961855,
+      "returncode": 0,
+      "host_peak_bytes": 40767488,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_pilot_800_4views/stages/extract_foreground",
+      "seconds": 2.619524347130209,
+      "returncode": 0,
+      "host_peak_bytes": 188026880,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_pilot_800_4views/stages/fusion",
+      "seconds": 1.2358389743603766,
+      "returncode": 0,
+      "host_peak_bytes": 111128576,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_pilot_800_4views/stages/inspect_depth",
+      "seconds": 9.175632336176932,
+      "returncode": 0,
+      "host_peak_bytes": 372924416,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_pilot_800_4views/stages/stereo",
+      "seconds": 1.7383786500431597,
+      "returncode": 0,
+      "host_peak_bytes": 217755648,
+      "gpu_peak_mib": 504.0,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_pilot_800_4views/stages/undistort",
+      "seconds": 1.0181554649025202,
+      "returncode": 0,
+      "host_peak_bytes": 136179712,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_refine_geom_800_4views/stages/export_cameras",
+      "seconds": 0.19535601092502475,
+      "returncode": 0,
+      "host_peak_bytes": 40669184,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_refine_geom_800_4views/stages/extract_foreground",
+      "seconds": 2.690054071135819,
+      "returncode": 0,
+      "host_peak_bytes": 188649472,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_refine_geom_800_4views/stages/fusion",
+      "seconds": 1.0236661178059876,
+      "returncode": 0,
+      "host_peak_bytes": 110432256,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_refine_geom_800_4views/stages/inspect_depth",
+      "seconds": 8.950426099356264,
+      "returncode": 0,
+      "host_peak_bytes": 357490688,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_refine_geom_800_4views/stages/stereo",
+      "seconds": 3.7947757868096232,
+      "returncode": 0,
+      "host_peak_bytes": 277053440,
+      "gpu_peak_mib": 510.0,
+      "stop_reason": null
+    },
+    {
+      "job": "mvs_refine_geom_800_4views/stages/undistort",
+      "seconds": 1.0284419837407768,
+      "returncode": 0,
+      "host_peak_bytes": 151674880,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/fallback_metadata_job",
+      "seconds": 0.8295755870640278,
+      "returncode": 1,
+      "host_peak_bytes": 36675584,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/fallback_metadata_job_v2",
+      "seconds": 0.4491782058030367,
+      "returncode": 0,
+      "host_peak_bytes": 36536320,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/finalize_results_job",
+      "seconds": 3.240573714952916,
+      "returncode": 0,
+      "host_peak_bytes": 163643392,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/geometry_tests",
+      "seconds": 0.7039771471172571,
+      "returncode": 0,
+      "host_peak_bytes": 123465728,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_checkpoint_download",
+      "seconds": 1.7834535762667656,
+      "returncode": 0,
+      "host_peak_bytes": 40275968,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_pip_dry_run",
+      "seconds": 1.0200838348828256,
+      "returncode": 0,
+      "host_peak_bytes": 94289920,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_pip_install",
+      "seconds": 1.775237392168492,
+      "returncode": 0,
+      "host_peak_bytes": 94924800,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_single_inference",
+      "seconds": 4.9632491250522435,
+      "returncode": 0,
+      "host_peak_bytes": 1919090688,
+      "gpu_peak_mib": 1172.0,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_single_inspection",
+      "seconds": 4.20984947681427,
+      "returncode": 0,
+      "host_peak_bytes": 207753216,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_sources_job",
+      "seconds": 0.8306510308757424,
+      "returncode": 0,
+      "host_peak_bytes": 39436288,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/moge_venv_job",
+      "seconds": 2.9534191521815956,
+      "returncode": 0,
+      "host_peak_bytes": 144359424,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/pcn_orientation_audit_job",
+      "seconds": 2.660965002141893,
+      "returncode": 0,
+      "host_peak_bytes": 120844288,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/prepare_partial_job",
+      "seconds": 4.69135828409344,
+      "returncode": 1,
+      "host_peak_bytes": 138706944,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    },
+    {
+      "job": "setup/prepare_partial_job_v2",
+      "seconds": 4.69866390619427,
+      "returncode": 0,
+      "host_peak_bytes": 137424896,
+      "gpu_peak_mib": null,
+      "stop_reason": null
+    }
+  ],
+  "disk_bytes": {
+    "sparse_2048_f8192_guided": 21278720,
+    "mvs_pilot_800_4views": 65712128,
+    "mvs_refine_geom_800_4views": 93851648,
+    "moge_single_7279_small": 16703488,
+    "partial_moge_7279_review_v2": 4194304,
+    "envs/moge2": 32206848,
+    "checkpoints": 140570624,
+    "vendor": 25067520
+  },
+  "peak_host_bytes": 1919090688,
+  "peak_gpu_mib": 1172.0
+}

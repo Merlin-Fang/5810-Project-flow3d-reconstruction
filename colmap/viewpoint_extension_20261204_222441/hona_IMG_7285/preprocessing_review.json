@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual and numerical preprocessing inspection before completion calls",
+  "prepared_partial": "partial",
+  "reviewed_figures": [
+    "moge/inspection/mask_overlay.png",
+    "partial/partial_views/multiview.png"
+  ],
+  "observations": [
+    "The observed front face, hood, windshield and narrow visible flank remain recognizable in one camera-space shell.",
+    "The rear bumper is genuinely occluded; fixed rear-wheel proxy and 15% rear-extension prior define the estimated whole-length center. No hidden geometry is inserted.",
+    "Rear wheel depth is fragile at the silhouette (about 6.1 model units, beyond much of the dense cleaned body); this increases orientation/length uncertainty relative to side view.",
+    "Cleaned input covers only about 0.618 native X units of the .880 whole-length prior. This is retained as a front-heavy partial observation, not stretched to fill the full length.",
+    "One uniform scale and proper rotation passed numerical checks; aspect ratios unchanged; +X forward,+Y up.",
+    "This pass confirms usable observed geometry and pipeline compatibility, not measured metric accuracy or a complete SUV surface."
+  ],
+  "input_sha256": "1667068e65455761d917ed2a85a6a8bce007c64839eeaee8f3e15b793e66bb31",
+  "scale": 0.2042597234249115,
+  "processed_min_xyz": [
+    -0.16988669183669014,
+    -0.17218694297982567,
+    -0.2480549539667683
+  ],
+  "processed_max_xyz": [
+    0.4477881264299457,
+    0.1646997046207756,
+    0.19710199480759474
+  ]
+}

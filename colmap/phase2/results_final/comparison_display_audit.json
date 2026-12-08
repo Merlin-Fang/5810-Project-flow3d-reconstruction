@@ -1,0 +1,59 @@
+{
+  "classical_rotation": [
+    [
+      0.443069726228714,
+      0.2584058344364166,
+      -0.8584378957748413
+    ],
+    [
+      0.16960544139382017,
+      -0.9644262080051759,
+      -0.20277101262844385
+    ],
+    [
+      -0.8802972173478428,
+      -0.05575404116967042,
+      -0.4711350915569769
+    ]
+  ],
+  "classical_center_rotated": [
+    -1.2069996751203722,
+    -0.7694564718909952,
+    -2.266237095514972
+  ],
+  "classical_uniform_scale": 0.18257161574806255,
+  "per_row_display_scales": {
+    "COLMAP sparse \u00b7 13 images": {
+      "uniform_scale": 0.9750453874258159,
+      "longitudinal_center": -0.0063093667921430285,
+      "target_robust_longitudinal_span": 0.88
+    },
+    "MVS photometric \u00b7 4 stereo images": {
+      "uniform_scale": 1.1176649280761621,
+      "longitudinal_center": 0.030658412898541126,
+      "target_robust_longitudinal_span": 0.88
+    },
+    "MVS geometric refinement \u00b7 4 stereo images": {
+      "uniform_scale": 1.1184967269727062,
+      "longitudinal_center": 0.03144717333187738,
+      "target_robust_longitudinal_span": 0.88
+    },
+    "MoGe-2 Small \u00b7 genuine single image": {
+      "uniform_scale": 1.015343237494974,
+      "longitudinal_center": -0.00034590542316439987,
+      "target_robust_longitudinal_span": 0.88
+    }
+  },
+  "view_limits": [
+    -0.55,
+    0.55
+  ],
+  "clipped_fraction": {
+    "COLMAP sparse \u00b7 13 images": 0.006024096385542169,
+    "MVS photometric \u00b7 4 stereo images": 0.0,
+    "MVS geometric refinement \u00b7 4 stereo images": 0.0,
+    "MoGe-2 Small \u00b7 genuine single image": 0.0
+  },
+  "display_only": true,
+  "cross_method_registration_claimed": false
+}

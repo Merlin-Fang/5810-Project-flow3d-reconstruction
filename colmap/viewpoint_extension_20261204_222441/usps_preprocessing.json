@@ -1,0 +1,44 @@
+{
+  "vehicle_id": "usps",
+  "display_name": "USPS front-quarter",
+  "image": "colmap/ups_2048/IMG_7249.jpeg",
+  "gpu_index": 1,
+  "landmarks_pixels_512": {
+    "rear_hub": [
+      389,
+      259
+    ],
+    "front_hub": [
+      242,
+      327
+    ],
+    "rear_contact": [
+      390,
+      278
+    ],
+    "front_contact": [
+      237,
+      380
+    ],
+    "rear_bumper": [
+      385,
+      220
+    ],
+    "front_bumper": [
+      107,
+      303
+    ],
+    "roof": [
+      289,
+      88
+    ]
+  },
+  "native_full_length": 0.8800203204154968,
+  "native_full_width": 0.2588295060045579,
+  "assumed_length_m": 8.5,
+  "assumed_width_m": 2.5,
+  "prior_rationale": "Same explicit USPS whole-object width/length ratio 2.5/8.5 used in the earlier side-view case, retaining native length .8800203204 and width .2588295060. Approximate vehicle-class prior, not measured make/model calibration. No height prior or axis-specific scaling.",
+  "landmark_notes": "New front-quarter image landmarks only: visible near-side front and rear wheel hubs/contact points establish forward/up. Rear lower box corner is an approximate whole-length rear endpoint proxy; front bumper at the grille/bumper face supplies the front endpoint. Roof point is on the cargo roof, preserving cab-to-box height difference. Closest front wheel approaches the image bottom, so contact location has image-boundary uncertainty. Hidden-side center retains the same USPS width ratio as the side case. Initial rear-edge depth was rejected before completion. The rear-body proxy is [385,220] at supported depth ~8.43 m; extend rearward by 10% of the front-to-proxy length, estimated from the same-image rear projection (about 27/278 pixels). This is an approximate whole-length centering prior under perspective, not new point geometry or axis deformation. Initial candidate and rejection are preserved.",
+  "partial_directory": "partial_v2",
+  "rear_extension_fraction_of_body_length": 0.1
+}

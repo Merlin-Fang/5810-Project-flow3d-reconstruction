@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual and numeric preprocessing inspection before any completion call",
+  "prepared_partial": "partial",
+  "reviewed_figures": [
+    "moge/inspection/mask_overlay.png",
+    "partial/partial_views/multiview.png",
+    "partial/landmarks.png"
+  ],
+  "observations": [
+    "Rear-quarter observation contains a broad tailgate plane, open U-shaped cargo bed and visible cab/right side, rather than the one-sided strip of the old side view.",
+    "Vehicle-only silhouette excludes food truck, parked vehicles, road, sidewalk and cast shadow; conservative erosion omits thin tow-hardware/mirror details.",
+    "The projected front end is foreshortened; its visible side-body endpoint is a manual front-bumper proxy. Wheel landmarks establish a clear forward depth direction.",
+    "Estimated native XYZ bounds are length 0.851 and width 0.398; the same 0.306 full-width prior sets only centering, without compressing the observed MoGe width. Monocular width/length and centering uncertainty remain.",
+    "Sparse underbody/boundary fragments remain, and the hidden front/other side are not measured.",
+    "No preprocessing or model settings will be tuned after generation."
+  ],
+  "processed_min_xyz": [
+    -0.451738499527094,
+    -0.18297864189724644,
+    -0.23264955790375685
+  ],
+  "processed_max_xyz": [
+    0.398818745807918,
+    0.18797374321580598,
+    0.16507763069331954
+  ],
+  "scale": 0.18822510540485382
+}

@@ -1,0 +1,18 @@
+{
+  "sparse_model": "colmap/phase2/sparse_2048_f8192_guided/sparse/0",
+  "names": [
+    "IMG_7279.jpeg",
+    "IMG_7280.jpeg",
+    "IMG_7281.jpeg",
+    "IMG_7282.jpeg"
+  ],
+  "resolution": 800,
+  "iterations": 3,
+  "num_samples": 5,
+  "cache_gib": 0.5,
+  "max_source_views": 3,
+  "geometric": true,
+  "evaluation_setting": "controlled partial: selected stereo images, but camera poses estimated with all 13 photographs",
+  "expected_storage_upper_gib": 1,
+  "undistorted_mask_mapping": "PINHOLE rays mapped through original SIMPLE_RADIAL calibration"
+}

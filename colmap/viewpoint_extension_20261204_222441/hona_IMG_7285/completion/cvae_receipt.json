@@ -1,0 +1,117 @@
+{
+  "model": "cvae",
+  "entrypoint": "team_completion.load_cvae_predictor",
+  "status": "completed",
+  "forward_calls": 1,
+  "seed": 2026,
+  "batch_size": 1,
+  "key_policy": "direct single-object seed 2026 for all backends; no fabricated PCN dataset ID; no best-of-K",
+  "preprocessing_changed": false,
+  "input_sha256": "1667068e65455761d917ed2a85a6a8bce007c64839eeaee8f3e15b793e66bb31",
+  "evaluation": "real-world qualitative MoGe single-image observation; no GT, CD or benchmark claims",
+  "source_script_sha256": "26bb61b41804f16e170a9351ef16a0ca08a91162c7544102a5134372027472ac",
+  "forbidden_data_accesses": [],
+  "valid_input_points": 2048,
+  "jax_environment": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "JAX_PLATFORMS": "cuda",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": "0.06",
+    "XLA_FLAGS": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false --xla_cpu_multi_thread_eigen=false"
+  },
+  "jax_version": "0.10.1",
+  "devices": [
+    "cuda:0"
+  ],
+  "checkpoint": {
+    "format": "pcn_cvae16k_inference_v1",
+    "id": "pcn_cvae16k_seed0_u050000",
+    "model": "pcn_cvae16k",
+    "version": "v1",
+    "training_seed": 0,
+    "selected_update": 50000,
+    "weights_sha256": "d06df63798d521881d856b2582bd5e42aa2aaec063e3c1445cb7f5751cb6ecd1",
+    "weights_bytes": 26942692,
+    "inference_parameters": 7254659,
+    "training_parameters": 8633603,
+    "source_run": "runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0",
+    "source_checkpoint": "runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0/checkpoints/update_00050000",
+    "source_model_sha256": "9fcbcf16fd31922153151260699f109b796a38af64e9cf948738e6cd8421de6f",
+    "source_receipt_sha256": "b8ec661c3326d17fc35abf1239aecf5407d3d699a05bc5b7dfb99ff5c639771f",
+    "source_config_sha256": "acd26d2f83f2f1b13ff12edbeb3af1785441361d79afbf1f94df6ccc103fdbb4",
+    "source_model_definition_sha256": "2e00165c6183b4480e52afdfe8e0d643575dbaf999556b8cca48acfcb40d211a",
+    "frozen_inference_graph_sha256": "8589eff7c9597e543be4ffe6d907ed0731b59886ece98d74010685cf372cebd0",
+    "architecture": {
+      "input_points": 2048,
+      "encoder_feature": 1024,
+      "latent": 64,
+      "coarse_points": 1024,
+      "folding_grid": [
+        4,
+        4
+      ],
+      "folding_grid_bounds": [
+        -0.05,
+        0.05
+      ],
+      "output_points": 16384,
+      "log_variance_bounds": [
+        -8,
+        6
+      ]
+    },
+    "coordinates": "as_released",
+    "dtype": "float32",
+    "inference": "conditional prior only",
+    "posterior_parameters_included": false,
+    "optimizer_included": false,
+    "training_RNG_included": false,
+    "selected_seed0_development_CD_L1": 0.009890419957162,
+    "three_training_seed_development_CD_L1_mean": 0.009884490178389748,
+    "three_training_seed_sample_SD": 2.0597468111935e-05,
+    "environment": {
+      "python": "3.11",
+      "jax": "0.10.1",
+      "flax": "0.12.7",
+      "numpy": "2.4.6"
+    },
+    "compiler_flags": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false"
+  },
+  "model_load_seconds": 5.363000817131251,
+  "inference_seconds": 1.2399296499788761,
+  "model_state_hashes_before": [
+    "b76b8f08525e9adce9a5fea68fd045f0110d69486beca4705bb9d55cef8f55c7"
+  ],
+  "model_state_hashes_after": [
+    "b76b8f08525e9adce9a5fea68fd045f0110d69486beca4705bb9d55cef8f55c7"
+  ],
+  "model_states_unchanged": true,
+  "backend": "JAX CUDA float32; no AMP",
+  "mask_handling": "Original float32 B1 partial and boolean mask passed unchanged",
+  "jax_device_memory_stats": {
+    "num_allocs": 319,
+    "bytes_in_use": 70032896,
+    "peak_bytes_in_use": 204250880,
+    "largest_alloc_size": 134217728,
+    "bytes_limit": 3052044219,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 266338304,
+    "peak_pool_bytes": 266338304
+  },
+  "output_points": 16384,
+  "output_dtype": "float32",
+  "output_sha256": "e78cf7d6194fc0c5198eedd1890dae005b99da338af698f6d79d674c2590feeb",
+  "output_min_xyz": [
+    -0.4215601086616516,
+    -0.15182287991046906,
+    -0.19143083691596985
+  ],
+  "output_max_xyz": [
+    0.4152970016002655,
+    0.14291054010391235,
+    0.1871728152036667
+  ],
+  "timing_note": "One cold inference call; compilation and output transfer included, no steady-state latency benchmark"
+}

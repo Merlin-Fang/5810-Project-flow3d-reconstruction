@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual and numeric inspection before any completion call",
+  "prepared_partial": "partial_v2",
+  "reviewed_figures": [
+    "moge/inspection/mask_overlay.png",
+    "partial_v2/partial_views/multiview.png"
+  ],
+  "observations": [
+    "The clean cloud retains recognizable grille/hood, cab and tall box front/side with wheel regions. A genuine front-quarter observation has broader visible front coverage than the earlier thin side shell.",
+    "No axis-specific scale or shape repair. The observed native width extent exceeds the centering width prior; this reflects retained monocular depth/orientation uncertainty, not a width fit.",
+    "Rear unsupported edge landmark was rejected before inference, replaced by supported [385,220] rear-body proxy plus an explicit 10% same-image rear projection estimate.",
+    "The near front tire touches the image boundary; contact and full-length endpoints are approximate. Some sparse underbody/depth-boundary fragments remain.",
+    "Native USPS full-length .8800203204 and width .2588295060 priors are identical to the side-view case; no favorable-output tuning."
+  ],
+  "scale": 0.12064110487699509,
+  "processed_min_xyz": [
+    -0.40766600012883214,
+    -0.21311230021836536,
+    -0.15737570204261608
+  ],
+  "processed_max_xyz": [
+    0.4431374029939651,
+    0.22402097442372204,
+    0.26392291725732586
+  ]
+}

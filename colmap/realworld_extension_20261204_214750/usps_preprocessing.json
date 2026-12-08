@@ -1,0 +1,42 @@
+{
+  "vehicle_id": "usps",
+  "display_name": "USPS truck",
+  "image": "colmap/ups_2048/IMG_7247.jpeg",
+  "landmarks_pixels_512": {
+    "rear_hub": [
+      336,
+      294
+    ],
+    "front_hub": [
+      80,
+      291
+    ],
+    "rear_contact": [
+      336,
+      317
+    ],
+    "front_contact": [
+      81,
+      314
+    ],
+    "rear_bumper": [
+      424,
+      254
+    ],
+    "front_bumper": [
+      51,
+      278
+    ],
+    "roof": [
+      260,
+      160
+    ]
+  },
+  "native_full_length": 0.8800203204154968,
+  "assumed_length_m": 8.5,
+  "assumed_width_m": 2.5,
+  "prior_rationale": "Working full-size box-truck width/overall-length ratio 2.5/8.5; an explicit visual class prior, not a measured make/model dimension. No height prior or independent axis scaling. Rear liftgate included in whole-length endpoints.",
+  "landmark_notes": "Front is image-left; hubs/contact points establish forward/up; cargo roof establishes vertical center; 3D visible-side sign is determined toward the camera. Rear liftgate has unstable edge depth (~10.76 versus 8.2\u20139.6 m supported body). Use the supported rear body at [424,254] and extrapolate rear endpoint by 7.5% of body length along -X, from the same-image projected extension (~29/373). This changes only the estimated whole-object similarity, not point aspect ratios.",
+  "partial_directory": "partial_v2",
+  "rear_extension_fraction_of_body_length": 0.075
+}

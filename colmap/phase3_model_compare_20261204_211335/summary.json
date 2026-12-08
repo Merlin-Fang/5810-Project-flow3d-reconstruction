@@ -1,0 +1,400 @@
+{
+  "status": "completed",
+  "evaluation": "real-world qualitative MoGe single-image observation; no GT, CD or benchmark claims",
+  "input": "colmap/phase2/partial_moge_7279_review_v2/model_input.npz",
+  "input_sha256": "058eb2fb5aef34a8ef72d89b8b14303e538a126e0077bfe99b4dc96e9d37b6c2",
+  "input_points": 2048,
+  "preprocessing_transform_unchanged": true,
+  "models": {
+    "kde": {
+      "entrypoint": "baselines.kde.ObservationGaussianKDE via team_completion.adapters.ObservationCompletionAdapter",
+      "output_points": 16384,
+      "inference_seconds": 0.004280265886336565,
+      "model_load_seconds": 0.0,
+      "worker_wall_seconds": 0.7604336608201265,
+      "peak_gpu_mib": null,
+      "peak_host_bytes": 120610816,
+      "output_sha256": "b4e12326da71e3ff419379ff7d34d512ad29171fda6d6f4bc3213008e56243ec",
+      "mask_handling": "Existing adapter passes only mask-True observations; no normalization/filtering",
+      "forward_calls": 1
+    },
+    "cvae": {
+      "entrypoint": "team_completion.load_cvae_predictor",
+      "output_points": 16384,
+      "inference_seconds": 1.2635546447709203,
+      "model_load_seconds": 4.8648876920342445,
+      "worker_wall_seconds": 7.599378467071801,
+      "peak_gpu_mib": 702.0,
+      "peak_host_bytes": 1270099968,
+      "output_sha256": "c1a2a10af9ffc77d43d4f30a8181eb5a5d07e4b147d624eaab56a2e499df8f79",
+      "mask_handling": "Original float32 B1 partial and boolean mask passed unchanged",
+      "forward_calls": 1
+    },
+    "fm_rfnet": {
+      "entrypoint": "experiments.cis5180_16k.api.load_completion",
+      "output_points": 16384,
+      "inference_seconds": 36.062970684841275,
+      "model_load_seconds": 25.490047115832567,
+      "worker_wall_seconds": 63.619897523894906,
+      "peak_gpu_mib": 850.0,
+      "peak_host_bytes": 2534473728,
+      "output_sha256": "42e600536d69dd806c8847e3cdb221ca3401ce73d567de7c6c77e10fc862495d",
+      "mask_handling": "Original float32 B1 partial and boolean mask passed unchanged",
+      "forward_calls": 1
+    }
+  },
+  "checkpoint_provenance": {
+    "kde": {
+      "entrypoint": "baselines.kde.ObservationGaussianKDE via team_completion.adapters.ObservationCompletionAdapter",
+      "version": "scott_observation_v1"
+    },
+    "cvae": {
+      "entrypoint": "team_completion.load_cvae_predictor",
+      "checkpoint": "<lab shared checkpoints>/cvae16k_seed0_u050000",
+      "identity": "pcn_cvae16k_seed0_u050000",
+      "weights_sha256": "d06df63798d521881d856b2582bd5e42aa2aaec063e3c1445cb7f5751cb6ecd1"
+    },
+    "fm_rfnet": {
+      "entrypoint": "experiments.cis5180_16k.api.load_completion",
+      "run": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0",
+      "checkpoints": {
+        "Stage1": {
+          "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000",
+          "updates": 50000,
+          "presentations": 1600000,
+          "model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+          "optimizer_sha256": "87101d4feee343a0fbfc5d01fd79e39491b0c34d5b568424bea5b782df637825",
+          "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+          "cursor": {
+            "pair_presentations": 1600000,
+            "epoch": 35,
+            "within_epoch_offset": 10440,
+            "pair_count": 45416,
+            "next_source_rows": [
+              44620,
+              29858,
+              43366,
+              26630,
+              20664,
+              8825,
+              1747,
+              35418,
+              43948,
+              15384,
+              38859,
+              30790,
+              37443,
+              13271,
+              2610,
+              41897,
+              39081,
+              9568,
+              21132,
+              39916,
+              3424,
+              26625,
+              27338,
+              5988,
+              10822,
+              19634,
+              35267,
+              290,
+              4251,
+              21202,
+              36426,
+              17921
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": null
+          },
+          "training_key": [
+            4029976474,
+            80935248
+          ],
+          "save_seconds": 0.6499877998139709
+        },
+        "Stage2": {
+          "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+          "updates": 120000,
+          "presentations": 480000,
+          "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+          "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+          "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+          "cursor": {
+            "pair_presentations": 480000,
+            "epoch": 5,
+            "within_epoch_offset": 25840,
+            "pair_count": 90832,
+            "next_source_rows": [
+              27090,
+              21713,
+              89707,
+              2904
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+          },
+          "training_key": [
+            363460685,
+            3245540450
+          ],
+          "save_seconds": 4.403088935185224
+        }
+      }
+    }
+  },
+  "seed": 2026,
+  "key_policy": "direct single-object seed 2026 for all backends; no fabricated PCN dataset ID; no best-of-K",
+  "inference_calls_per_model": 1,
+  "no_warmup_or_sample_selection": true,
+  "visualization": {
+    "panels": [
+      "Input partial",
+      "KDE",
+      "CVAE",
+      "FM + RFNet"
+    ],
+    "point_counts": [
+      2048,
+      16384,
+      16384,
+      16384
+    ],
+    "common_symmetric_native_limits": [
+      -0.7665082323551179,
+      0.7665082323551179
+    ],
+    "common_origin": [
+      0,
+      0,
+      0
+    ],
+    "display_axes": [
+      "X",
+      "Z",
+      "Y"
+    ],
+    "native_vertical_axis": "Y",
+    "elevation": 20,
+    "azimuth": -55,
+    "projection": "orthographic",
+    "camera_zoom": 1.7174680513999998,
+    "projected_panel_bounds_fraction": [
+      [
+        [
+          0.3413924206633327,
+          0.36037647853829724
+        ],
+        [
+          0.8208706065361029,
+          0.6868254207062121
+        ]
+      ],
+      [
+        [
+          0.22029348279295952,
+          0.2953251258947035
+        ],
+        [
+          0.9646663545191865,
+          0.751555344231576
+        ]
+      ],
+      [
+        [
+          0.21938416526108037,
+          0.34797171958967665
+        ],
+        [
+          0.7980957752892092,
+          0.6717244381910165
+        ]
+      ],
+      [
+        [
+          0.2176314570618829,
+          0.34604268648306036
+        ],
+        [
+          0.7962615519621669,
+          0.6779841966710692
+        ]
+      ]
+    ],
+    "all_projected_points_inside_panel": true,
+    "companion_camera_zoom": 1.6159656895622598,
+    "companion_projected_panel_bounds_fraction": [
+      [
+        [
+          0.35156477725077806,
+          0.3694268773053323
+        ],
+        [
+          0.8027058023384674,
+          0.6765826869911233
+        ]
+      ],
+      [
+        [
+          0.2376227866085443,
+          0.30822005960297505
+        ],
+        [
+          0.9380032216157512,
+          0.7374870720361381
+        ]
+      ],
+      [
+        [
+          0.2367672097427991,
+          0.3577552396105752
+        ],
+        [
+          0.7812769636182653,
+          0.6623741725425759
+        ]
+      ],
+      [
+        [
+          0.23511808659817393,
+          0.35594021236056006
+        ],
+        [
+          0.7795511428898511,
+          0.6682639792964574
+        ]
+      ],
+      [
+        [
+          0.2289078557257784,
+          0.4009697031557
+        ],
+        [
+          0.7997554253870258,
+          0.6289691304810735
+        ]
+      ],
+      [
+        [
+          0.07933136755086925,
+          0.3559084729541713
+        ],
+        [
+          0.9626089669999249,
+          0.6676890680435205
+        ]
+      ],
+      [
+        [
+          0.2425437984365728,
+          0.41292536436797495
+        ],
+        [
+          0.7858604561325198,
+          0.6172964012123001
+        ]
+      ],
+      [
+        [
+          0.231072961899432,
+          0.40383496009481346
+        ],
+        [
+          0.7890861250408685,
+          0.6211399205452942
+        ]
+      ],
+      [
+        [
+          0.2289078557257784,
+          0.5310360536201991
+        ],
+        [
+          0.7997554253870258,
+          0.6556422785878129
+        ]
+      ],
+      [
+        [
+          0.07933136755086925,
+          0.5272600770839329
+        ],
+        [
+          0.9626089669999249,
+          0.664094794498639
+        ]
+      ],
+      [
+        [
+          0.2425437984365728,
+          0.3865891618903885
+        ],
+        [
+          0.7858604561325198,
+          0.6383002422323014
+        ]
+      ],
+      [
+        [
+          0.231072961899432,
+          0.3855222468024861
+        ],
+        [
+          0.7890861250408685,
+          0.6421515245145826
+        ]
+      ]
+    ],
+    "marker_area": 0.85,
+    "color": "shared native-Y viridis scale [-0.2,0.35]",
+    "prediction_filtering": false,
+    "point_subsampling": false,
+    "model_specific_centering_or_scaling": false,
+    "all_points_inside_limits": true,
+    "main_figure_panels": 4,
+    "main_figure_rows": 1
+  },
+  "figure_pixel_sizes": {
+    "comparison_row.png": [
+      3200,
+      940
+    ],
+    "comparison_row_large.png": [
+      6400,
+      1880
+    ],
+    "comparison_three_views.png": [
+      3200,
+      2200
+    ]
+  },
+  "final_figure_directory": "figures",
+  "model_and_source_files_unchanged": true,
+  "preservation_checks": {
+    "colmap/phase2/partial_moge_7279_review_v2/model_input.npz": true,
+    "colmap/phase2/partial_moge_7279_review_v2/preprocessing_audit.json": true,
+    "baselines/kde.py": true,
+    "team_completion/cvae.py": true,
+    "team_completion/_cvae_graph.py": true,
+    "experiments/cis5180_16k/api.py": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/config.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/latest.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/coarse_seed0/manifest.json": true,
+    "<lab shared checkpoints>/cvae16k_seed0_u050000/weights.npz": true,
+    "<lab shared checkpoints>/cvae16k_seed0_u050000/manifest.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000/receipt.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000/receipt.json": true
+  },
+  "ply_array_roundtrips": "exact for all four point clouds",
+  "no_GT_access_during_inference": true,
+  "no_training": true,
+  "no_postprocessing_of_outputs": true,
+  "warnings": [
+    "Real-world qualitative single-image MoGe observation, not ground truth or a PCN benchmark",
+    "Phase 2 uniform similarity and width-prior hidden-side centering retained; no pose/scale tuning to generated results",
+    "One cold inference call per model includes JIT compilation; timings are not warm latency benchmarks",
+    "KDE samples the observed-point density and is not expected to infer hidden geometry"
+  ]
+}

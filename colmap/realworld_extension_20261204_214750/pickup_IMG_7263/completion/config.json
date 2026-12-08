@@ -1,0 +1,166 @@
+{
+  "output": "colmap/realworld_extension_20261204_214750/pickup_IMG_7263/completion",
+  "input": "colmap/realworld_extension_20261204_214750/pickup_IMG_7263/partial/model_input.npz",
+  "input_sha256": "13e034b012cb0f4b36da057bbb53d309be1b01e6fb480e8b94c1e9857f9184c4",
+  "input_valid_points": 2048,
+  "seed": 2026,
+  "key_policy": "direct single-object seed 2026 for all backends; no fabricated PCN dataset ID; no best-of-K",
+  "models": {
+    "kde": {
+      "entrypoint": "baselines.kde.ObservationGaussianKDE via team_completion.adapters.ObservationCompletionAdapter",
+      "version": "scott_observation_v1"
+    },
+    "cvae": {
+      "entrypoint": "team_completion.load_cvae_predictor",
+      "checkpoint": "<lab shared checkpoints>/cvae16k_seed0_u050000",
+      "identity": "pcn_cvae16k_seed0_u050000",
+      "weights_sha256": "d06df63798d521881d856b2582bd5e42aa2aaec063e3c1445cb7f5751cb6ecd1"
+    },
+    "fm_rfnet": {
+      "entrypoint": "experiments.cis5180_16k.api.load_completion",
+      "run": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0",
+      "checkpoints": {
+        "Stage1": {
+          "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000",
+          "updates": 50000,
+          "presentations": 1600000,
+          "model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+          "optimizer_sha256": "87101d4feee343a0fbfc5d01fd79e39491b0c34d5b568424bea5b782df637825",
+          "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+          "cursor": {
+            "pair_presentations": 1600000,
+            "epoch": 35,
+            "within_epoch_offset": 10440,
+            "pair_count": 45416,
+            "next_source_rows": [
+              44620,
+              29858,
+              43366,
+              26630,
+              20664,
+              8825,
+              1747,
+              35418,
+              43948,
+              15384,
+              38859,
+              30790,
+              37443,
+              13271,
+              2610,
+              41897,
+              39081,
+              9568,
+              21132,
+              39916,
+              3424,
+              26625,
+              27338,
+              5988,
+              10822,
+              19634,
+              35267,
+              290,
+              4251,
+              21202,
+              36426,
+              17921
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": null
+          },
+          "training_key": [
+            4029976474,
+            80935248
+          ],
+          "save_seconds": 0.6499877998139709
+        },
+        "Stage2": {
+          "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+          "updates": 120000,
+          "presentations": 480000,
+          "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+          "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+          "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+          "cursor": {
+            "pair_presentations": 480000,
+            "epoch": 5,
+            "within_epoch_offset": 25840,
+            "pair_count": 90832,
+            "next_source_rows": [
+              27090,
+              21713,
+              89707,
+              2904
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+          },
+          "training_key": [
+            363460685,
+            3245540450
+          ],
+          "save_seconds": 4.403088935185224
+        }
+      }
+    }
+  },
+  "environment": {
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": "0.06",
+    "JAX_PLATFORMS": "cuda",
+    "XLA_FLAGS": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false --xla_cpu_multi_thread_eigen=false",
+    "PYTHONNOUSERSITE": "1"
+  },
+  "evaluation": "real-world qualitative MoGe single-image observation; no GT, CD or benchmark claims",
+  "inference_calls_per_model": 1,
+  "batch_size": 1,
+  "preservation": {
+    "colmap/phase2/partial_moge_7279_review_v2/model_input.npz": "058eb2fb5aef34a8ef72d89b8b14303e538a126e0077bfe99b4dc96e9d37b6c2",
+    "colmap/phase2/partial_moge_7279_review_v2/preprocessing_audit.json": "fb99736aa8fb1a6b7b2484c65aca0433764cfaabcc98dd6d406c024fc5cf459c",
+    "baselines/kde.py": "76029fdc95d7401966e58eed84930cd24d9cd96a330c3d7382766f8d5b37861b",
+    "team_completion/cvae.py": "9593a515a4bb0c508d7d2d5c3e2033db598325e21e22e0309e8ef9016b0cd18d",
+    "team_completion/_cvae_graph.py": "8589eff7c9597e543be4ffe6d907ed0731b59886ece98d74010685cf372cebd0",
+    "experiments/cis5180_16k/api.py": "7e4c39b978751533f840cd9239b3290dd3dbc3ff78aaf3c52e1f9225cb6b9c7c",
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/config.json": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/latest.json": "3721c6fd4deb0391428eebc125537b56b1ad0043019f6a751e439049191d3202",
+    "runs/CIS5180_final_20261118_020617_812125/coarse_seed0/manifest.json": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471",
+    "<lab shared checkpoints>/cvae16k_seed0_u050000/weights.npz": "d06df63798d521881d856b2582bd5e42aa2aaec063e3c1445cb7f5751cb6ecd1",
+    "<lab shared checkpoints>/cvae16k_seed0_u050000/manifest.json": "6799bdb450be4b4416f2f1d6f7ae1de4a8e497ab2911f9cc539c1e2b8e4f3d0a",
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000/receipt.json": "3541316fd5e93acfa309c06bfc2274d272c6f33e5cf228e23f487ad15b73705c",
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000/receipt.json": "3721c6fd4deb0391428eebc125537b56b1ad0043019f6a751e439049191d3202",
+    "colmap/realworld_extension_20261204_214750/pickup_IMG_7263/partial/model_input.npz": "13e034b012cb0f4b36da057bbb53d309be1b01e6fb480e8b94c1e9857f9184c4",
+    "colmap/realworld_extension_20261204_214750/pickup_IMG_7263/partial/preprocessing_audit.json": "1cd756172aa05c0dd3ab98bc83aa5a912b7429b99efbc8791af5e6c613199656"
+  },
+  "vehicle": "pickup_IMG_7263",
+  "inherited_configuration": "colmap/phase3_model_compare_20261204_211335/config.json",
+  "inherited_configuration_sha256": "b6f722a8998c52899fcdee8320563ca780a45f7a065ab8d5acbc0dbfeacb61bb",
+  "preprocessing_review": {
+    "passed": true,
+    "reviewer": "Codex visual and numeric preprocessing inspection before any completion call",
+    "prepared_partial": "partial",
+    "reviewed_figures": [
+      "moge/inspection/mask_overlay.png",
+      "partial/partial_views/multiview.png"
+    ],
+    "observations": [
+      "Recognizable visible-side pickup shell, cab, bed and wheels.",
+      "Wooden-pole stripe is excluded rather than filled; front hub pose landmark uses the mean of two visible rim samples.",
+      "Minor sparse bed/underbody fragments and monocular surface bias remain; single-image hidden surfaces are absent.",
+      "One uniform proper similarity with independent pickup landmarks and an explicit 2.05/5.9 width/length prior; no height or axis-specific deformation."
+    ],
+    "processed_min_xyz": [
+      -0.4481093554053004,
+      -0.14598541527855027,
+      0.05487864327626735
+    ],
+    "processed_max_xyz": [
+      0.45156157920340384,
+      0.147425942545957,
+      0.1850366831922664
+    ],
+    "scale": 0.1563492715358734
+  }
+}

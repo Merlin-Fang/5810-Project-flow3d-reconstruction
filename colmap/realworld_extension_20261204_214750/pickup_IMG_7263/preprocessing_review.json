@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual and numeric preprocessing inspection before any completion call",
+  "prepared_partial": "partial",
+  "reviewed_figures": [
+    "moge/inspection/mask_overlay.png",
+    "partial/partial_views/multiview.png"
+  ],
+  "observations": [
+    "Recognizable visible-side pickup shell, cab, bed and wheels.",
+    "Wooden-pole stripe is excluded rather than filled; front hub pose landmark uses the mean of two visible rim samples.",
+    "Minor sparse bed/underbody fragments and monocular surface bias remain; single-image hidden surfaces are absent.",
+    "One uniform proper similarity with independent pickup landmarks and an explicit 2.05/5.9 width/length prior; no height or axis-specific deformation."
+  ],
+  "processed_min_xyz": [
+    -0.4481093554053004,
+    -0.14598541527855027,
+    0.05487864327626735
+  ],
+  "processed_max_xyz": [
+    0.45156157920340384,
+    0.147425942545957,
+    0.1850366831922664
+  ],
+  "scale": 0.1563492715358734
+}

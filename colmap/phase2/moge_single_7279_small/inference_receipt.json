@@ -1,0 +1,23 @@
+{
+  "inference_seconds": 0.8250262262299657,
+  "foreground_pixels": 45928,
+  "torch_peak_allocated_bytes": 582929920,
+  "torch_peak_reserved_bytes": 652214272,
+  "intrinsics_normalized": [
+    [
+      0.6727360486984253,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.8969813585281372,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

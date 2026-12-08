@@ -1,0 +1,6 @@
+# Already available in the existing read-only helper environment; no install was run.
+numpy==2.4.6
+Pillow==12.3.0
+matplotlib==3.10.9
+psutil==7.2.2
+nvidia-ml-py==13.610.43

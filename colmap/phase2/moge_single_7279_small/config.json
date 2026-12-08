@@ -1,0 +1,24 @@
+{
+  "image": "IMG_7279.jpeg",
+  "original_size": [
+    2048,
+    1536
+  ],
+  "input_size": [
+    512,
+    384
+  ],
+  "num_tokens": 1200,
+  "checkpoint": "colmap/phase2/checkpoints/moge2_vits/model.pt",
+  "checkpoint_sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc",
+  "source_revision": "925b8ed835a7a9cdb7578ba15c658a0afc969030",
+  "model": "Ruicheng/moge-2-vits-normal",
+  "inference_mode": true,
+  "precision": "official FP16 autocast; FP32 output geometry",
+  "torch_version": "2.8.0+cu128",
+  "torch_cuda_version": "12.8",
+  "allocator_limit_bytes": 3221225472,
+  "coordinate_system": "OpenCV camera: X right, Y down, Z forward; model-estimated metric scale, not measured ground truth",
+  "evaluation_setting": "genuine single-image observation: geometry, camera intrinsics and mask prediction use only this photograph",
+  "foreground_mask": "manually reviewed Phase 1 silhouette, resized with nearest-neighbor and eroded by two pixels; intersect model valid mask"
+}

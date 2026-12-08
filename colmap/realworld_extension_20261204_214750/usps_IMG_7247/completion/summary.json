@@ -1,0 +1,694 @@
+{
+  "status": "completed",
+  "vehicle": "usps_IMG_7247",
+  "source_image": "colmap/ups_2048/IMG_7247.jpeg",
+  "source_sha256": "d8d73af7815be95be549f657a4a49e2cea7bfdb0ba475b5c45f663dd9c072bde",
+  "moge": {
+    "image": "IMG_7247.jpeg",
+    "source": "colmap/ups_2048/IMG_7247.jpeg",
+    "source_sha256": "d8d73af7815be95be549f657a4a49e2cea7bfdb0ba475b5c45f663dd9c072bde",
+    "mask_config": "colmap/realworld_extension_20261204_214750/ups_mask.json",
+    "mask_config_sha256": "57bc82af438f812e676a614cd194903663def45ad931f031f661426c7c16b863",
+    "original_size": [
+      2048,
+      1536
+    ],
+    "input_size": [
+      512,
+      384
+    ],
+    "num_tokens": 1200,
+    "checkpoint": "colmap/phase2/checkpoints/moge2_vits/model.pt",
+    "checkpoint_sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc",
+    "source_revision": "925b8ed835a7a9cdb7578ba15c658a0afc969030",
+    "model": "Ruicheng/moge-2-vits-normal",
+    "inference_mode": true,
+    "precision": "official FP16 autocast; FP32 output geometry",
+    "torch_version": "2.8.0+cu128",
+    "torch_cuda_version": "12.8",
+    "allocator_limit_bytes": 3221225472,
+    "coordinate_system": "OpenCV camera: X right, Y down, Z forward; model-estimated metric scale, not measured ground truth",
+    "evaluation_setting": "genuine single-image observation: geometry, camera intrinsics and mask prediction use only this photograph",
+    "foreground_mask": "manual vehicle silhouette and optional background holes, resized with nearest-neighbor and eroded by two pixels; intersect model valid mask"
+  },
+  "foreground": {
+    "raw_foreground_points": 46337,
+    "clean_foreground_points": 36934,
+    "removed_points": 9403,
+    "filter": "8-neighbor mean distance <= median + 3 robust sigma; no synthesized/duplicated points",
+    "clean_min_xyz": [
+      -4.582991600036621,
+      -0.724027156829834,
+      8.138973236083984
+    ],
+    "clean_max_xyz": [
+      3.724249839782715,
+      2.6385068893432617,
+      9.644432067871094
+    ],
+    "vehicle_depth_quantiles": [
+      8.289642333984375,
+      8.450697898864746,
+      8.763391494750977,
+      9.286907196044922,
+      11.508815307617187
+    ],
+    "evaluation_setting": "genuine single-image observation; predicted camera-space surface, not measured ground truth",
+    "quality_gate": "Manual multi-angle inspection required; point count is not sufficient"
+  },
+  "prepared_input": "colmap/realworld_extension_20261204_214750/usps_IMG_7247/partial_v2",
+  "preprocessing": {
+    "status": "candidate prepared for review; no completion inference",
+    "source": "colmap/realworld_extension_20261204_214750/usps_IMG_7247/moge",
+    "evaluation_setting": "genuine single-image geometry; alignment uses only same-image landmarks and explicit training distribution size priors",
+    "front_sign_evidence": "First four training car targets visually show hood/front at +X; pcn_orientation_audit/training_axes.png",
+    "target_convention": "+X forward, +Y up, right-handed +Z",
+    "visible_side_native_z_sign": -1.0,
+    "landmarks_pixels": {
+      "rear_hub": [
+        336,
+        294
+      ],
+      "front_hub": [
+        80,
+        291
+      ],
+      "rear_contact": [
+        336,
+        317
+      ],
+      "front_contact": [
+        81,
+        314
+      ],
+      "rear_bumper": [
+        424,
+        254
+      ],
+      "front_bumper": [
+        51,
+        278
+      ],
+      "roof": [
+        260,
+        160
+      ]
+    },
+    "landmark_camera_xyz": {
+      "rear_hub": [
+        1.699883222579956,
+        2.164508581161499,
+        8.549997329711914
+      ],
+      "front_hub": [
+        -3.8518013954162598,
+        2.1837849617004395,
+        8.88612174987793
+      ],
+      "rear_contact": [
+        1.66218900680542,
+        2.591362953186035,
+        8.3650484085083
+      ],
+      "front_contact": [
+        -3.852379322052002,
+        2.704392671585083,
+        8.938738822937012
+      ],
+      "rear_bumper": [
+        3.429468870162964,
+        1.2720580101013184,
+        8.241098403930664
+      ],
+      "front_bumper": [
+        -4.67199182510376,
+        1.978446125984192,
+        9.260040283203125
+      ],
+      "roof": [
+        0.0987854152917862,
+        -0.6973850131034851,
+        8.888373374938965
+      ]
+    },
+    "rear_endpoint_camera_xyz": [
+      4.039645195007324,
+      1.2699394226074219,
+      8.204155921936035
+    ],
+    "rear_extension_fraction_of_body_length": 0.075,
+    "rotation": [
+      [
+        -0.9981661438941956,
+        0.0034658005461096764,
+        0.06043355539441109
+      ],
+      [
+        0.005063723307102919,
+        -0.9900795817375183,
+        0.14041627943515778
+      ],
+      [
+        0.06032068654894829,
+        0.14046481251716614,
+        0.9882464408874512
+      ]
+    ],
+    "scale": 0.10043683648109436,
+    "whole_vehicle_center_camera": [
+      -0.23411470651626587,
+      1.1671384572982788,
+      10.113649368286133
+    ],
+    "transform": [
+      [
+        -0.1002526506781578,
+        0.0003480940358713269,
+        0.006069755181670189,
+        -0.08526426553726196
+      ],
+      [
+        0.000508584373164922,
+        -0.09944046288728714,
+        0.014102966524660587,
+        -0.026452600955963135
+      ],
+      [
+        0.006058419123291969,
+        0.014107841067016125,
+        0.09925634413957596,
+        -1.0188913345336914
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "inverse_transform": [
+      [
+        -9.93824867810833,
+        0.050416994730878,
+        0.6005833454623756,
+        -0.23411464726568773
+      ],
+      [
+        0.03450726047015255,
+        -9.857733941320046,
+        1.3985387268062253,
+        1.1671385236925422
+      ],
+      [
+        0.6017071595255186,
+        1.3980556874523025,
+        9.839482410489707,
+        10.113649692584486
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "uniform_scale_singular_values": [
+      0.10043683593909584,
+      0.10043683309902904,
+      0.1004368312169332
+    ],
+    "centering": "visible bumper midpoint longitudinally; contact/roof midpoint vertically; visible wheel-hub side shifted inward by half the explicit whole-vehicle width prior",
+    "priors": {
+      "full_length": 0.8800203204154968,
+      "full_width": 0.2588295060045579,
+      "source": "Working full-size box-truck width/overall-length ratio 2.5/8.5; an explicit visual class prior, not a measured make/model dimension. No height prior or independent axis scaling. Rear liftgate included in whole-length endpoints.",
+      "vehicle_spec": {
+        "vehicle_id": "usps",
+        "display_name": "USPS truck",
+        "image": "colmap/ups_2048/IMG_7247.jpeg",
+        "landmarks_pixels_512": {
+          "rear_hub": [
+            336,
+            294
+          ],
+          "front_hub": [
+            80,
+            291
+          ],
+          "rear_contact": [
+            336,
+            317
+          ],
+          "front_contact": [
+            81,
+            314
+          ],
+          "rear_bumper": [
+            424,
+            254
+          ],
+          "front_bumper": [
+            51,
+            278
+          ],
+          "roof": [
+            260,
+            160
+          ]
+        },
+        "native_full_length": 0.8800203204154968,
+        "assumed_length_m": 8.5,
+        "assumed_width_m": 2.5,
+        "prior_rationale": "Working full-size box-truck width/overall-length ratio 2.5/8.5; an explicit visual class prior, not a measured make/model dimension. No height prior or independent axis scaling. Rear liftgate included in whole-length endpoints.",
+        "landmark_notes": "Front is image-left; hubs/contact points establish forward/up; cargo roof establishes vertical center; 3D visible-side sign is determined toward the camera. Rear liftgate has unstable edge depth (~10.76 versus 8.2\u20139.6 m supported body). Use the supported rear body at [424,254] and extrapolate rear endpoint by 7.5% of body length along -X, from the same-image projected extension (~29/373). This changes only the estimated whole-object similarity, not point aspect ratios.",
+        "partial_directory": "partial_v2",
+        "rear_extension_fraction_of_body_length": 0.075
+      }
+    },
+    "limitations": [
+      "Monocular depth, scale and orientation are estimated, not measured",
+      "Hidden-side center uses an explicit approximate width prior; vehicle proportions can differ from training cars",
+      "Bumper, roof and wheel landmarks are manual and approximate; they do not prove metric calibration",
+      "Native training data were not renormalized; this is a separately audited proposed real-data similarity"
+    ],
+    "sampling": "deterministic exact FPS, lexicographic XYZ start, 2048 unique indices; real observations only; zero-pad and mask if fewer",
+    "source_clean_points": 36934,
+    "input_points": 2048,
+    "partial_shape": [
+      1,
+      2048,
+      3
+    ],
+    "mask_shape": [
+      1,
+      2048
+    ],
+    "inverse_roundtrip_max_abs_error": 1.5165127331684403e-07,
+    "processed_min_xyz": [
+      -0.4075624212642999,
+      -0.16573794342321696,
+      -0.1696390361908815
+    ],
+    "processed_max_xyz": [
+      0.4301792581630177,
+      0.17000837551660503,
+      -0.02787269516456936
+    ]
+  },
+  "preprocessing_review": {
+    "passed": true,
+    "reviewer": "Codex visual and numeric preprocessing inspection before any completion call",
+    "prepared_partial": "partial_v2",
+    "reviewed_figures": [
+      "moge/inspection/mask_overlay.png",
+      "partial_v2/full_views/multiview.png",
+      "partial_v2/partial_views/multiview.png"
+    ],
+    "observations": [
+      "Cargo rectangle, cab and wheel regions remain recognizable; a thin one-sided visible shell is expected from this side photograph.",
+      "The cleaner removes sparse silhouette/depth-boundary points; some thin underbody/road-adjacent fragments and monocular depth warping remain.",
+      "Initial unreliable liftgate depth was replaced with a supported rear-body landmark and an explicit same-photo extension prior before inference.",
+      "One proper rotation and one uniform scale; no axis-specific deformation; +X forward, +Y up; observed side is negative native Z.",
+      "USPS is intentionally out of distribution; no passenger-car width or height constraint is imposed."
+    ],
+    "processed_min_xyz": [
+      -0.4075624212642999,
+      -0.16573794342321696,
+      -0.1696390361908815
+    ],
+    "processed_max_xyz": [
+      0.4301792581630177,
+      0.17000837551660503,
+      -0.02787269516456936
+    ],
+    "scale": 0.10043683648109436
+  },
+  "models": {
+    "kde": {
+      "points": 16384,
+      "inference_seconds": 0.0040827300399541855,
+      "load_seconds": 0.0,
+      "worker_seconds": 0.7575645097531378,
+      "peak_gpu_mib": null,
+      "peak_host_bytes": 120651776,
+      "forward_calls": 1,
+      "output_sha256": "492680847238e426c2d95ca3cc531881e2e923748ae64965a7d5247ae4c8e4c3"
+    },
+    "cvae": {
+      "points": 16384,
+      "inference_seconds": 1.2396818683482707,
+      "load_seconds": 4.842744038905948,
+      "worker_seconds": 7.5105511751025915,
+      "peak_gpu_mib": 702.0,
+      "peak_host_bytes": 1269698560,
+      "forward_calls": 1,
+      "output_sha256": "50e8416c304374cb3dacd2ef5d2afb38e175c54967534ba3f522dda8d6febfb3"
+    },
+    "fm_rfnet": {
+      "points": 16384,
+      "inference_seconds": 36.035794948227704,
+      "load_seconds": 25.484737202059478,
+      "worker_seconds": 63.665610005147755,
+      "peak_gpu_mib": 850.0,
+      "peak_host_bytes": 2541641728,
+      "forward_calls": 1,
+      "output_sha256": "c6a2700294bf5de3add1db86717400b68da3e849f956ca064eb693ff4cb014d4"
+    }
+  },
+  "model_config": {
+    "kde": {
+      "entrypoint": "baselines.kde.ObservationGaussianKDE via team_completion.adapters.ObservationCompletionAdapter",
+      "version": "scott_observation_v1"
+    },
+    "cvae": {
+      "entrypoint": "team_completion.load_cvae_predictor",
+      "checkpoint": "<lab shared checkpoints>/cvae16k_seed0_u050000",
+      "identity": "pcn_cvae16k_seed0_u050000",
+      "weights_sha256": "d06df63798d521881d856b2582bd5e42aa2aaec063e3c1445cb7f5751cb6ecd1"
+    },
+    "fm_rfnet": {
+      "entrypoint": "experiments.cis5180_16k.api.load_completion",
+      "run": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0",
+      "checkpoints": {
+        "Stage1": {
+          "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000",
+          "updates": 50000,
+          "presentations": 1600000,
+          "model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+          "optimizer_sha256": "87101d4feee343a0fbfc5d01fd79e39491b0c34d5b568424bea5b782df637825",
+          "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+          "cursor": {
+            "pair_presentations": 1600000,
+            "epoch": 35,
+            "within_epoch_offset": 10440,
+            "pair_count": 45416,
+            "next_source_rows": [
+              44620,
+              29858,
+              43366,
+              26630,
+              20664,
+              8825,
+              1747,
+              35418,
+              43948,
+              15384,
+              38859,
+              30790,
+              37443,
+              13271,
+              2610,
+              41897,
+              39081,
+              9568,
+              21132,
+              39916,
+              3424,
+              26625,
+              27338,
+              5988,
+              10822,
+              19634,
+              35267,
+              290,
+              4251,
+              21202,
+              36426,
+              17921
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": null
+          },
+          "training_key": [
+            4029976474,
+            80935248
+          ],
+          "save_seconds": 0.6499877998139709
+        },
+        "Stage2": {
+          "path": "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+          "updates": 120000,
+          "presentations": 480000,
+          "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+          "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+          "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+          "cursor": {
+            "pair_presentations": 480000,
+            "epoch": 5,
+            "within_epoch_offset": 25840,
+            "pair_count": 90832,
+            "next_source_rows": [
+              27090,
+              21713,
+              89707,
+              2904
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+          },
+          "training_key": [
+            363460685,
+            3245540450
+          ],
+          "save_seconds": 4.403088935185224
+        }
+      }
+    }
+  },
+  "seed": 2026,
+  "input_sha256": "f95c43f0e56b128e6dd62a60f47d581bbd01ad33e30bb2bd731329a8e13d9001",
+  "input_points": 2048,
+  "input_unique_observations": true,
+  "uniform_similarity_verified": true,
+  "exact_source_pixel_correspondence_verified": true,
+  "ply_array_roundtrips": "exact for all four clouds",
+  "checkpoints_and_inputs_unchanged": true,
+  "preservation_checks": {
+    "colmap/phase2/partial_moge_7279_review_v2/model_input.npz": true,
+    "colmap/phase2/partial_moge_7279_review_v2/preprocessing_audit.json": true,
+    "baselines/kde.py": true,
+    "team_completion/cvae.py": true,
+    "team_completion/_cvae_graph.py": true,
+    "experiments/cis5180_16k/api.py": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/config.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/latest.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/coarse_seed0/manifest.json": true,
+    "<lab shared checkpoints>/cvae16k_seed0_u050000/weights.npz": true,
+    "<lab shared checkpoints>/cvae16k_seed0_u050000/manifest.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000/receipt.json": true,
+    "runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000/receipt.json": true,
+    "colmap/realworld_extension_20261204_214750/usps_IMG_7247/partial_v2/model_input.npz": true,
+    "colmap/realworld_extension_20261204_214750/usps_IMG_7247/partial_v2/preprocessing_audit.json": true
+  },
+  "inference_calls_per_model": 1,
+  "visualization": {
+    "panels": [
+      "Input partial",
+      "KDE",
+      "CVAE",
+      "FM + RFNet"
+    ],
+    "point_counts": [
+      2048,
+      16384,
+      16384,
+      16384
+    ],
+    "common_symmetric_native_limits": [
+      -0.6850556027889252,
+      0.6850556027889252
+    ],
+    "common_origin": [
+      0,
+      0,
+      0
+    ],
+    "display_axes": [
+      "X",
+      "Z",
+      "Y"
+    ],
+    "native_vertical_axis": "Y",
+    "elevation": 20,
+    "azimuth": -55,
+    "projection": "orthographic",
+    "camera_zoom": 1.7174680513999998,
+    "projected_panel_bounds_fraction": [
+      [
+        [
+          0.1971819889672645,
+          0.31690265579572713
+        ],
+        [
+          0.7267498109653778,
+          0.6549260588835
+        ]
+      ],
+      [
+        [
+          0.04746273861664954,
+          0.2673633600468016
+        ],
+        [
+          0.8456050101236001,
+          0.7182331391036321
+        ]
+      ],
+      [
+        [
+          0.18386517623788448,
+          0.3186498680474178
+        ],
+        [
+          0.826106769596979,
+          0.7228681580850358
+        ]
+      ],
+      [
+        [
+          0.1869983880021774,
+          0.31793462782848897
+        ],
+        [
+          0.8313580842946203,
+          0.741645186873501
+        ]
+      ]
+    ],
+    "all_projected_points_inside_panel": true,
+    "companion_camera_zoom": 1.6659440098579998,
+    "companion_projected_panel_bounds_fraction": [
+      [
+        [
+          0.20667193470365194,
+          0.3228009815272606
+        ],
+        [
+          0.720352722041822,
+          0.6506836825224003
+        ]
+      ],
+      [
+        [
+          0.06144426186355556,
+          0.27474786465080286
+        ],
+        [
+          0.8356422652252978,
+          0.7120915503359285
+        ]
+      ],
+      [
+        [
+          0.1937546263561533,
+          0.32449577741140057
+        ],
+        [
+          0.8167289719144751,
+          0.71658751874789
+        ]
+      ],
+      [
+        [
+          0.1967938417675173,
+          0.3238019943990398
+        ],
+        [
+          0.8218227471711874,
+          0.7348012366727013
+        ]
+      ],
+      [
+        [
+          0.21878712177264503,
+          0.3936884816736366
+        ],
+        [
+          0.824595136128879,
+          0.6364389369638511
+        ]
+      ],
+      [
+        [
+          0.05052850991927534,
+          0.3465817659521281
+        ],
+        [
+          0.964758879603482,
+          0.6907555143954076
+        ]
+      ],
+      [
+        [
+          0.19195581052124322,
+          0.3867763737632079
+        ],
+        [
+          0.8382602381467116,
+          0.6511247875404755
+        ]
+      ],
+      [
+        [
+          0.19580917485376506,
+          0.378705297549209
+        ],
+        [
+          0.8370223487071976,
+          0.6591947107559017
+        ]
+      ],
+      [
+        [
+          0.21878712177264503,
+          0.3909081710874916
+        ],
+        [
+          0.824595136128879,
+          0.4933575373359809
+        ]
+      ],
+      [
+        [
+          0.05052850991927534,
+          0.3818001504562461
+        ],
+        [
+          0.964758879603482,
+          0.5037519575318511
+        ]
+      ],
+      [
+        [
+          0.19195581052124322,
+          0.3972276700586448
+        ],
+        [
+          0.8382602381467116,
+          0.6256976238124881
+        ]
+      ],
+      [
+        [
+          0.19580917485376506,
+          0.39003071762233543
+        ],
+        [
+          0.8370223487071976,
+          0.6374003761381211
+        ]
+      ]
+    ],
+    "marker_area": 0.85,
+    "color": "shared native-Y viridis scale [-0.2,0.35]",
+    "prediction_filtering": false,
+    "point_subsampling": false,
+    "model_specific_centering_or_scaling": false,
+    "all_points_inside_limits": true,
+    "main_figure_panels": 4,
+    "main_figure_rows": 1
+  },
+  "evaluation": "Qualitative single-image generalization; no ground truth or quantitative accuracy claim"
+}

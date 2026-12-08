@@ -1,0 +1,25 @@
+{
+  "raw_foreground_points": 53519,
+  "clean_foreground_points": 43796,
+  "removed_points": 9723,
+  "filter": "8-neighbor mean distance <= median + 3 robust sigma; no synthesized/duplicated points",
+  "clean_min_xyz": [
+    -2.737968683242798,
+    -0.6282541155815125,
+    3.99088191986084
+  ],
+  "clean_max_xyz": [
+    3.009036064147949,
+    1.2416725158691406,
+    4.814313888549805
+  ],
+  "vehicle_depth_quantiles": [
+    4.006889343261719,
+    4.043166255950927,
+    4.11541748046875,
+    4.239884376525879,
+    4.7469612407684325
+  ],
+  "evaluation_setting": "genuine single-image observation; predicted camera-space surface, not measured ground truth",
+  "quality_gate": "Manual multi-angle inspection required; point count is not sufficient"
+}

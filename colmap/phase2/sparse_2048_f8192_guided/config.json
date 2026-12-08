@@ -1,0 +1,117 @@
+{
+  "images": "colmap/HONA_2048",
+  "colmap": "colmap/envs/colmap-cuda/bin/colmap",
+  "output": "colmap/phase2/sparse_2048_f8192_guided",
+  "gpu": "<lab GPU UUID>",
+  "gpu_authorized": true,
+  "names": null,
+  "resolution": 2048,
+  "features": 8192,
+  "seconds": 900,
+  "rois": "colmap/setup/vehicle_rois.json",
+  "camera_model": "SIMPLE_RADIAL",
+  "single_camera": true,
+  "first_octave": 0,
+  "threads": 2,
+  "gpu_cli_index": 0,
+  "guided_matching": true,
+  "max_num_matches": 8192,
+  "camera_assumption": "Same phone/lens and dimensions; approximate focal initialization, refined intrinsics",
+  "image_manifest": [
+    {
+      "name": "IMG_7279.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "b99c145e2620e59d3de553bfdd4d1cee30b765b069b270ddb883971ab351c66c",
+      "size_bytes": 908878
+    },
+    {
+      "name": "IMG_7280.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "e7139604973cf57c958adf31be09ca9d8e70556546a22ad9ae9ce740dc74c39a",
+      "size_bytes": 833160
+    },
+    {
+      "name": "IMG_7281.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "1ce15ef440bec7957979f8e441bf44d864d4903435161a0589256e73f29bc681",
+      "size_bytes": 862774
+    },
+    {
+      "name": "IMG_7282.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "de8a3140a2f44b8955e4ac11410b18211685bdc5041ba6d5306213c536aa682e",
+      "size_bytes": 941908
+    },
+    {
+      "name": "IMG_7283.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "8595729f4e54de3bfe88df2d104cfc617737b7bf4b4b48561ff3d7ba55667f3c",
+      "size_bytes": 891380
+    },
+    {
+      "name": "IMG_7284.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "281f8d0873411d4cd7094211084728a560db9a770a7f9d52f59651b959967f48",
+      "size_bytes": 857891
+    },
+    {
+      "name": "IMG_7285.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "df1b865704fb0e881a2764a0cc4d624ba1160b1b8f75223dbeeafc4a01d3dc41",
+      "size_bytes": 938631
+    },
+    {
+      "name": "IMG_7286.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "557c8d92c74f29996cc50a4700617738b9574a481787ad51ecffef29ce213cb6",
+      "size_bytes": 910974
+    },
+    {
+      "name": "IMG_7287.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "0e7028bd60b67779951fe6f1366780a33370615d55d4b3963d1726507d75bf16",
+      "size_bytes": 1036814
+    },
+    {
+      "name": "IMG_7288.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "8844dfedc9762d368663f39b3830e49064f726a7963b26989521630cd6fcdff1",
+      "size_bytes": 1042544
+    },
+    {
+      "name": "IMG_7289.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "aeddca6c8e5d3a72c63273c9b35df5fc0570b1f00717495107751a5e628c6548",
+      "size_bytes": 946813
+    },
+    {
+      "name": "IMG_7290.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "c3064747008d658b7f7aea137bbf233a50a23c74cdab1707b4a8b5b4cb2ad0aa",
+      "size_bytes": 932261
+    },
+    {
+      "name": "IMG_7291.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "a286d0c1562d3e3284f6dc739b7e54a7f75b31ef2dab920f7ef77272c4e10cad",
+      "size_bytes": 1004147
+    }
+  ],
+  "tool_sha256": {
+    "sparse.py": "604cd0d53d90cdea4673706535dc08633f41cb52c216de3a23856b17550ab525",
+    "safety.py": "d6589828aa10a1bfb4f58ac2628f78a4a09bc863c77ffb872145ecb011775a27"
+  }
+}

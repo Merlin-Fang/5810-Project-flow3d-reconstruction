@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual and numeric preprocessing inspection before any completion call",
+  "prepared_partial": "partial_v2",
+  "reviewed_figures": [
+    "moge/inspection/mask_overlay.png",
+    "partial_v2/full_views/multiview.png",
+    "partial_v2/partial_views/multiview.png"
+  ],
+  "observations": [
+    "Cargo rectangle, cab and wheel regions remain recognizable; a thin one-sided visible shell is expected from this side photograph.",
+    "The cleaner removes sparse silhouette/depth-boundary points; some thin underbody/road-adjacent fragments and monocular depth warping remain.",
+    "Initial unreliable liftgate depth was replaced with a supported rear-body landmark and an explicit same-photo extension prior before inference.",
+    "One proper rotation and one uniform scale; no axis-specific deformation; +X forward, +Y up; observed side is negative native Z.",
+    "USPS is intentionally out of distribution; no passenger-car width or height constraint is imposed."
+  ],
+  "processed_min_xyz": [
+    -0.4075624212642999,
+    -0.16573794342321696,
+    -0.1696390361908815
+  ],
+  "processed_max_xyz": [
+    0.4301792581630177,
+    0.17000837551660503,
+    -0.02787269516456936
+  ],
+  "scale": 0.10043683648109436
+}
