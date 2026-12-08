@@ -1,4 +1,4 @@
-"""A dependency-light boundary for a teammate's existing KDE implementation."""
+"""A dependency-light boundary for observation-only KDE."""
 import numpy as np
 
 

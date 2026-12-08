@@ -1,5 +1,7 @@
 """Fixed-seed evaluation on official validation pairs; no training RNG changes."""
 
+import hashlib
+import json
 import jax
 import numpy as np
 from flax import nnx
@@ -21,13 +23,22 @@ def validation_ids(dataset, count):
     return tuple(dataset.val_ids[i] for i in indices)
 
 
+def evaluation_key(config, object_id, index, *, seed=None):
+    seed = config.eval_seed if seed is None else seed
+    if config.get("eval_seed_protocol") == "object_hash_v1":
+        payload = json.dumps([int(seed), "val", object_id, 0], separators=(",", ":"))
+        seed = int.from_bytes(hashlib.sha256(payload.encode()).digest()[:4], "little")
+        return jax.random.key(seed)
+    return jax.random.fold_in(jax.random.key(seed), index)
+
+
 def evaluate_validation(model, config, dataset, object_ids):
     records, first_prediction = [], None
     for index, object_id in enumerate(object_ids):
         batch = dataset.batch("val", [(object_id, 0)])
         observations, mask, _ = batch_to_model_arrays(batch, width=config.input_pad_width)
         conditioning = encode(model, jax.device_put(observations), jax.device_put(mask))[0]
-        key = jax.random.fold_in(jax.random.key(config.eval_seed), index)
+        key = evaluation_key(config, object_id, index)
         prediction = np.asarray(jax.device_get(sample(model, config, conditioning, key, 16384)))
         if prediction.shape != (16384, 3) or not np.isfinite(prediction).all():
             raise FloatingPointError("ODE sampling produced invalid points")

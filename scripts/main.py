@@ -21,7 +21,7 @@ def prepare_config(config, dataset):
         if name not in config:
             config[name] = value
     refinement = config.model_name == "refinement_fm"
-    if config.model_name not in {"ca_enc_fm", "cross_attn", "refinement_fm"} or config.in_dim != 3:
+    if config.model_name not in {"ca_enc_fm", "cross_attn", "refinement_fm", "set_pool_fm", "slice_attn_fm", "patch_fm"} or config.in_dim != 3:
         raise ValueError("this trainer supports the 3D ca_enc_fm model")
     if (config.n_target_points != 16384 or config.n_gt_points != 16384
             or config.input_protocol != "released_partial_pcd"
@@ -34,6 +34,11 @@ def prepare_config(config, dataset):
             raise ValueError("refinement augmentations require joint C/Q/target transforms; disable them")
         from src.flow3d.refinement.stage_one import inspect_stage_one
         inspect_stage_one(config, dataset)
+    if config.model_name == 'patch_fm':
+        from models.patch_anchor import resolve_geometry
+        resolve_geometry(config)
+        if (config.patch.n_anchors,config.patch.patches_per_cloud,config.patch.points_per_patch)!=(64,8,256):
+            raise ValueError('formal E2 requires 64 inference anchors, K=8, M=256')
     for name in ("batch_size", "num_epochs", "num_integration_steps", "log_every_steps"):
         if config[name] < 1:
             raise ValueError(f"{name} must be positive")
@@ -64,7 +69,9 @@ def main(argv=None):
     parser.add_argument("--config", default="car_fm_pipeline_test",
                         choices=("car_fm_pipeline_test", "car_fm_capacity_baseline",
                                  "car_fm_more_tokens", "car_fm_wider", "car_fm_refinement",
-                                 "car_fm_small", "car_fm_main", "debug_car"))
+                                 "car_fm_small", "car_fm_main", "debug_car",
+                                 "car_fm_e1_set_pool", "car_fm_e1_slice_attention",
+                                 "car_fm_e2_standard", "car_fm_e2_anchor"))
     parser.add_argument("--gpu", type=int, help="physical NVIDIA GPU index, e.g. --gpu 1; set before JAX imports")
     parser.add_argument("--run-name")
     parser.add_argument("--runs-dir", type=Path, default=ROOT / "runs")
@@ -109,6 +116,14 @@ def main(argv=None):
     if config.use_wandb:
         from importlib import metadata as import_metadata
         versions["wandb"] = import_metadata.version("wandb")
+    if config.model_name in {"set_pool_fm", "slice_attn_fm", "patch_fm"}:
+        if tuple(config.get("data_splits", ())) != ("train", "val"):
+            raise ValueError("E1 must explicitly load train/validation only")
+        from data_processing.dataset import protect_official_test_split
+        protect_official_test_split(config.data_root)
+        if config.model_name=='patch_fm' and not args.check:
+            expected=2 if config.source_distribution=='standard' else 3
+            if args.gpu!=expected:raise ValueError(f'formal {config.experiment_id} requires physical --gpu {expected}')
     dataset = PointCloudDataset.build(config)
     config = prepare_config(config, dataset)
     if args.check:

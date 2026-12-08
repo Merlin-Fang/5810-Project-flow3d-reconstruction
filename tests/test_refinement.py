@@ -44,7 +44,7 @@ def state_arrays(model):
 
 class RefinementTests(unittest.TestCase):
     def test_all_model_configs_use_fifty_steps_and_wandb(self):
-        for name in ("base", "cross_attn", "car_fm_pipeline_test", "car_fm_small",
+        for name in ("base", "car_fm_capacity_baseline", "car_fm_pipeline_test", "car_fm_small",
                      "car_fm_main", "car_fm_more_tokens", "car_fm_wider", "debug_car", "car_fm_refinement"):
             config = importlib.import_module(f"configs.{name}").get_config()
             self.assertEqual(config.num_integration_steps, 50, name)

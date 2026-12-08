@@ -41,6 +41,7 @@ class MetricsLog:
                 self.wandb.define_metric("step", hidden=True)
                 self.wandb.define_metric("train/*", step_metric="step")
                 self.wandb.define_metric("val/*", step_metric="step")
+                self.wandb.define_metric("validation/*", step_metric="step")
             except BaseException:
                 self.stream.close()
                 raise
@@ -68,11 +69,13 @@ class MetricsLog:
             return
         if event == "train":
             values = {f"train/{name}": record.get(name)
-                      for name in ("loss", "learning_rate", "gradient_norm")}
+                      for name in ("loss", "learning_rate", "gradient_norm",'step_seconds',
+                                   'cloud_examples_processed','patches_processed','target_points_processed')}
         elif event in {"validation", "final_validation"}:
             metrics = record["metrics"]
             values = {
                 "val/chamfer_l1": metrics.get("chamfer_l1"),
+                "val/chamfer_l2": metrics.get("chamfer_l2", metrics.get("refined_chamfer_l2")),
                 "val/prediction_to_target": metrics.get(
                     "refined_prediction_to_target", metrics.get("prediction_to_target")),
                 "val/target_to_prediction": metrics.get(
@@ -80,6 +83,9 @@ class MetricsLog:
                 "val/stage_one_chamfer_l1": metrics.get("stage_one_chamfer_l1"),
                 "val/chamfer_delta": metrics.get("chamfer_delta"),
             }
+            # Keep both historical namespaces readable; local metric names are unchanged.
+            values.update({name.replace("val/", "validation/", 1): value
+                           for name, value in list(values.items())})
         else:
             return  # Planning and resume details remain in the local log.
         payload = {name: value for name, value in values.items()
