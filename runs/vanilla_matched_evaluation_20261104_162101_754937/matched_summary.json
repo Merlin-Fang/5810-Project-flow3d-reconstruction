@@ -1,0 +1,32 @@
+{
+  "capacity": {
+    "chamfer_l1": 0.012795349548196049,
+    "chamfer_l2": 0.00030919452281995464,
+    "prediction_to_target": 0.0162385966562608,
+    "target_to_prediction": 0.009352102440131295
+  },
+  "wider": {
+    "chamfer_l1": 0.012551010443482818,
+    "chamfer_l2": 0.00029766097212293905,
+    "prediction_to_target": 0.015862965551817976,
+    "target_to_prediction": 0.009239055335147666
+  },
+  "E1.2": {
+    "chamfer_l1": 0.014691891337668121,
+    "chamfer_l2": 0.00040599856423676855,
+    "prediction_to_target": 0.018860272053298724,
+    "target_to_prediction": 0.010523510622037515
+  },
+  "E2.1": {
+    "chamfer_l1": 0.013930248546947,
+    "chamfer_l2": 0.00034807776141427925,
+    "prediction_to_target": 0.017466209360229096,
+    "target_to_prediction": 0.010394287733664903
+  },
+  "E2.2": {
+    "chamfer_l1": 0.01626174047921328,
+    "chamfer_l2": 0.0005002848636590381,
+    "prediction_to_target": 0.022284814050001153,
+    "target_to_prediction": 0.010238666908425407
+  }
+}

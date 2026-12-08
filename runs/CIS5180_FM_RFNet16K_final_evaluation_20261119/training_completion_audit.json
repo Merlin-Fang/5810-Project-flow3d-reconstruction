@@ -1,0 +1,299 @@
+{
+  "status": "PASS",
+  "models": {
+    "fm": {
+      "completed_updates": 60000,
+      "presentations": 1920000,
+      "consecutive_finite_records": 60000,
+      "complete_checkpoints": 62,
+      "final": {
+        "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00060000",
+        "updates": 60000,
+        "presentations": 1920000,
+        "model_sha256": "6bd4fae802715e5f80fa03c330ba7a9030b7b4412e0ce550de63a9428295ed88",
+        "optimizer_sha256": "eeece989d1a4a019df6c640cf6393520d7236830858c0ef3e08066f3b6eaf02a",
+        "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+        "cursor": {
+          "pair_presentations": 1920000,
+          "epoch": 42,
+          "within_epoch_offset": 12528,
+          "pair_count": 45416,
+          "next_source_rows": [
+            32190,
+            13984,
+            30646,
+            26520,
+            38926,
+            233,
+            8316,
+            19806,
+            37710,
+            26573,
+            16420,
+            24143,
+            39751,
+            17754,
+            3601,
+            20263,
+            29516,
+            11293,
+            30271,
+            20604,
+            17546,
+            37650,
+            20569,
+            3333,
+            9751,
+            8962,
+            23039,
+            16623,
+            37980,
+            39433,
+            33063,
+            3785
+          ],
+          "seed": 0,
+          "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+          "source_cache_sha256": null
+        },
+        "training_key": [
+          3563580459,
+          1174133585
+        ],
+        "save_seconds": 0.6298359660431743
+      },
+      "best": {
+        "checkpoint": {
+          "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000",
+          "updates": 50000,
+          "presentations": 1600000,
+          "model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+          "optimizer_sha256": "87101d4feee343a0fbfc5d01fd79e39491b0c34d5b568424bea5b782df637825",
+          "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+          "cursor": {
+            "pair_presentations": 1600000,
+            "epoch": 35,
+            "within_epoch_offset": 10440,
+            "pair_count": 45416,
+            "next_source_rows": [
+              44620,
+              29858,
+              43366,
+              26630,
+              20664,
+              8825,
+              1747,
+              35418,
+              43948,
+              15384,
+              38859,
+              30790,
+              37443,
+              13271,
+              2610,
+              41897,
+              39081,
+              9568,
+              21132,
+              39916,
+              3424,
+              26625,
+              27338,
+              5988,
+              10822,
+              19634,
+              35267,
+              290,
+              4251,
+              21202,
+              36426,
+              17921
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": null
+          },
+          "training_key": [
+            4029976474,
+            80935248
+          ],
+          "save_seconds": 0.6499877998139709
+        },
+        "validation": {
+          "model": "fm",
+          "updates": 50000,
+          "seed": 2026,
+          "n_objects": 100,
+          "reference_points": 2048,
+          "output_points": 2048,
+          "mean_CD_L1": 0.02446168084025713,
+          "mean_CD_L2": 0.0008744839881297083,
+          "prediction_to_target": 0.02313505999414935,
+          "target_to_prediction": 0.02578830168636491,
+          "coverage_GT_within_001": 0.1100927734375,
+          "coverage_GT_within_002": 0.467890625,
+          "coordinate_min": -0.5045074224472046,
+          "coordinate_max": 0.5046479105949402,
+          "metric": "canonical half-symmetric unsquared CD-L1 / squared CD-L2, native units",
+          "prior_only_primary": true,
+          "no_best_of_K": true,
+          "wall_seconds": 8.389616076136008,
+          "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/validation/update_00050000_seed_2026",
+          "trend": {
+            "classification": "still_changing",
+            "criterion": "Last3 scheduled100car fixed-seed scores; relative range<=1% plateau, last>bestprevious*1.02 deterioration; descriptive only, no early stopping",
+            "relative_recent_range": 0.12501534195110356
+          }
+        },
+        "selection": "Lowest scheduled full100car seed2026 canonicalCD-L1; earliest checkpoint wins exact ties"
+      },
+      "config_sha256": "0ea02e4762ba558f97d1d31ba4f97f515622594ac20bcb73eaec78249f0810dc",
+      "initialization": {
+        "seed": 0,
+        "pretrained": false,
+        "model_sha256": "7299eea4553a8ab3742e75a8a30480cf9a292bdce3e9fc4426930c44a63b3e0e",
+        "optimizer_sha256": "812e306650711f031fea1697ea406b99d640eb5f91038368c79ef03499fadb06",
+        "parameters": {
+          "encoder": 447744,
+          "velocity_decoder_registered": 779459,
+          "velocity_decoder_active": 547267,
+          "dormant": 232192,
+          "total_registered": 1227203,
+          "total_trainable": 995011,
+          "inference_active": 995011
+        }
+      },
+      "recorded_step_wall_seconds": 9601.191230402794,
+      "incomplete_checkpoints": []
+    },
+    "rfnet": {
+      "completed_updates": 120000,
+      "presentations": 480000,
+      "consecutive_finite_records": 120000,
+      "complete_checkpoints": 121,
+      "final": {
+        "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+        "updates": 120000,
+        "presentations": 480000,
+        "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+        "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+        "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+        "cursor": {
+          "pair_presentations": 480000,
+          "epoch": 5,
+          "within_epoch_offset": 25840,
+          "pair_count": 90832,
+          "next_source_rows": [
+            27090,
+            21713,
+            89707,
+            2904
+          ],
+          "seed": 0,
+          "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+          "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+        },
+        "training_key": [
+          363460685,
+          3245540450
+        ],
+        "save_seconds": 4.403088935185224
+      },
+      "best": {
+        "checkpoint": {
+          "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+          "updates": 120000,
+          "presentations": 480000,
+          "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+          "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+          "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+          "cursor": {
+            "pair_presentations": 480000,
+            "epoch": 5,
+            "within_epoch_offset": 25840,
+            "pair_count": 90832,
+            "next_source_rows": [
+              27090,
+              21713,
+              89707,
+              2904
+            ],
+            "seed": 0,
+            "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+            "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+          },
+          "training_key": [
+            363460685,
+            3245540450
+          ],
+          "save_seconds": 4.403088935185224
+        },
+        "validation": {
+          "model": "rfnet",
+          "updates": 120000,
+          "seed": 2026,
+          "n_objects": 100,
+          "reference_points": 16384,
+          "output_points": 16384,
+          "mean_CD_L1": 0.008699673370121633,
+          "mean_CD_L2": 0.00012493020465826352,
+          "prediction_to_target": 0.008498722906976355,
+          "target_to_prediction": 0.00890062383326691,
+          "coverage_GT_within_001": 0.6795672607421875,
+          "coverage_GT_within_002": 0.9492779541015625,
+          "coordinate_min": -0.4773252308368683,
+          "coordinate_max": 0.4751274883747101,
+          "metric": "canonical half-symmetric unsquared CD-L1 / squared CD-L2, native units",
+          "prior_only_primary": true,
+          "no_best_of_K": true,
+          "wall_seconds": 20.209471930051222,
+          "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/validation/update_00120000_seed_2026",
+          "trend": {
+            "classification": "plateauing",
+            "criterion": "Last3 scheduled100car fixed-seed scores; relative range<=1% plateau, last>bestprevious*1.02 deterioration; descriptive only, no early stopping",
+            "relative_recent_range": 0.007169296530539145
+          }
+        },
+        "selection": "Lowest scheduled full100car seed2026 canonicalCD-L1; earliest checkpoint wins exact ties"
+      },
+      "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+      "initialization": {
+        "seed": 0,
+        "pretrained": false,
+        "model_sha256": "cc89409d6010c39ff0e52678b28d70ec15cb66eee864a767e5a38f1b902b39c6",
+        "optimizer_sha256": "21582e73e20aa09697698c77b81c073a38529458185799164d13c2569d40c77c",
+        "parameters": {
+          "total_trainable": 8995223,
+          "inference_active": 8995223,
+          "dormant": 0
+        }
+      },
+      "recorded_step_wall_seconds": 53144.88211543113,
+      "incomplete_checkpoints": []
+    }
+  },
+  "cache": {
+    "trials": 2,
+    "predictions": 90832,
+    "all_chunk_hashes_verified": true,
+    "stage1_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_fm_seed0/checkpoints/update_00050000",
+    "stage1_model_sha256": "5cae56f0e1263ac36ce372b7277c3fd55265949e807d6b242d27cea80af43c1e",
+    "oracle": false
+  },
+  "recovered_earlier_failures": [
+    {
+      "UTC": "2026-11-18T16:13:22Z",
+      "stage": "train",
+      "model": "fm",
+      "seed": 0,
+      "error": "TypeError('Object of type ndarray is not JSON serializable')",
+      "traceback": "Traceback (most recent call last):\n  File \"/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/experiments/cis5180_final/worker.py\", line 222, in main\n    if args.stage=='train':train(root,route,args.model,args.seed)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/experiments/cis5180_final/worker.py\", line 161, in train\n    summary=evaluate_model(model,data,config,run,route,coarse_val=coarse_val);summary=record_validation(run,summary,latest)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/experiments/cis5180_final/worker.py\", line 104, in record_validation\n    atomic(best,dict(checkpoint=receipt,validation=summary,selection='Lowest scheduled full100car seed2026 canonicalCD-L1; earliest checkpoint wins exact ties'))\n  File \"/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/experiments/cis5180_final/common.py\", line 12, in atomic\n    with tmp.open('w') as f:json.dump(value,f,indent=2,allow_nan=False);f.write('\\n');f.flush();os.fsync(f.fileno())\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/merlinf/miniconda3/envs/flax-nnx/lib/python3.11/json/__init__.py\", line 179, in dump\n    for chunk in iterable:\n  File \"/scratch/merlinf/miniconda3/envs/flax-nnx/lib/python3.11/json/encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"/scratch/merlinf/miniconda3/envs/flax-nnx/lib/python3.11/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/scratch/merlinf/miniconda3/envs/flax-nnx/lib/python3.11/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/scratch/merlinf/miniconda3/envs/flax-nnx/lib/python3.11/json/encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"/scratch/merlinf/miniconda3/envs/flax-nnx/lib/python3.11/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type ndarray is not JSON serializable\n",
+      "recoverable": false
+    }
+  ],
+  "unrecovered_failures": false,
+  "historical_FM_checkpoint_sha256": "ca7452112898766adc4a6a6898dd17968861475b0d0fdd1222625ad948c72ee5",
+  "historical_FM_prediction_sha256": "d8e71876a7968aeb1d74cbd3a56a306df84d56acbc2d6f84206d56615533a2e5",
+  "all100_partial_and_GT_bytes_match_historical": true,
+  "wall_seconds": 10.73210854199715
+}

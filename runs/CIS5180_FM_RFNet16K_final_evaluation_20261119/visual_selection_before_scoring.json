@@ -1,0 +1,38 @@
+{
+  "source": "runs/CIS5180_CVAE16K_three_seed_evaluation_20261118_164430/figures.py",
+  "source_sha256": "a74bdd4a74741ebf028aff573bcd006d08d984f8dae13912eb0553ea8fcb2718",
+  "exact_source_expression": "[selections[j] for j in [0,2,3,5]]",
+  "representative_four": [
+    {
+      "object_id": "02958343/f8396813f9b4a1db40171a0815622f3f",
+      "index": 99,
+      "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+      "mean_across_seed_CD_L1": 0.00832434164279299
+    },
+    {
+      "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+      "index": 93,
+      "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+      "mean_across_seed_CD_L1": 0.015239194705946072
+    },
+    {
+      "object_id": "02958343/da1219003ad3d14abecf71e2e014ff6f",
+      "index": 79,
+      "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+      "mean_across_seed_CD_L1": 0.010704073661865413
+    },
+    {
+      "object_id": "02958343/dfce5b313bebfba3ef8e28849949a11a",
+      "index": 85,
+      "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+      "mean_across_seed_CD_L1": 0.009204510986148865
+    }
+  ],
+  "score_selected_rules": [
+    "lowest newFM CD-L1",
+    "median newFM CD-L1",
+    "highest newFM CD-L1",
+    "minimum newFM-minus-CVAE delta",
+    "maximum newFM-minus-CVAE delta"
+  ]
+}

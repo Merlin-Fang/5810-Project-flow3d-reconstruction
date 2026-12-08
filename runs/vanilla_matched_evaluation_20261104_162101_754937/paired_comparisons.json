@@ -1,0 +1,242 @@
+{
+  "capacity_minus_wider": {
+    "mean_delta": 0.0002443391047132284,
+    "median_delta": 0.00021571872815357666,
+    "improved_objects": 21,
+    "regressed_objects": 79,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.00016022960480093477,
+      0.00032933577745430606
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "capacity_minus_E1.2": {
+    "mean_delta": -0.0018965417894720716,
+    "median_delta": -0.0015839578931497733,
+    "improved_objects": 91,
+    "regressed_objects": 9,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.002227652741313699,
+      -0.0015765602176971943
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "capacity_minus_E2.1": {
+    "mean_delta": -0.0011348989987509522,
+    "median_delta": -0.001162798276722504,
+    "improved_objects": 94,
+    "regressed_objects": 6,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0012652234701666114,
+      -0.0010014223871952074
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "capacity_minus_E2.2": {
+    "mean_delta": -0.003466390931017233,
+    "median_delta": -0.0035376921879749345,
+    "improved_objects": 99,
+    "regressed_objects": 1,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0036715616234660815,
+      -0.0032582419881769216
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "wider_minus_capacity": {
+    "mean_delta": -0.0002443391047132284,
+    "median_delta": -0.00021571872815357666,
+    "improved_objects": 79,
+    "regressed_objects": 21,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0003299261655820106,
+      -0.0001586218742386269
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "wider_minus_E1.2": {
+    "mean_delta": -0.0021408808941852995,
+    "median_delta": -0.0017129607395139652,
+    "improved_objects": 96,
+    "regressed_objects": 4,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0024699764209340836,
+      -0.0018317713020991498
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "wider_minus_E2.1": {
+    "mean_delta": -0.0013792381034641804,
+    "median_delta": -0.001400332621390614,
+    "improved_objects": 96,
+    "regressed_objects": 4,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0015317807070636229,
+      -0.0012212316452470911
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "wider_minus_E2.2": {
+    "mean_delta": -0.003710730035730462,
+    "median_delta": -0.0036793102791257692,
+    "improved_objects": 99,
+    "regressed_objects": 1,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.00392999755281239,
+      -0.0034903778831879406
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E1.2_minus_capacity": {
+    "mean_delta": 0.0018965417894720716,
+    "median_delta": 0.0015839578931497733,
+    "improved_objects": 9,
+    "regressed_objects": 91,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0015790233187330863,
+      0.002234249294679143
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E1.2_minus_wider": {
+    "mean_delta": 0.0021408808941852995,
+    "median_delta": 0.0017129607395139652,
+    "improved_objects": 4,
+    "regressed_objects": 96,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0018256922576554,
+      0.0024802350217312764
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E1.2_minus_E2.1": {
+    "mean_delta": 0.0007616427907211191,
+    "median_delta": 0.00037180439347251574,
+    "improved_objects": 40,
+    "regressed_objects": 60,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.00042477637943271314,
+      0.0011200490828929736
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E1.2_minus_E2.2": {
+    "mean_delta": -0.0015698491415451618,
+    "median_delta": -0.002026518261904268,
+    "improved_objects": 85,
+    "regressed_objects": 15,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0019277437336524396,
+      -0.001183887887316651
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.1_minus_capacity": {
+    "mean_delta": 0.0011348989987509522,
+    "median_delta": 0.001162798276722504,
+    "improved_objects": 6,
+    "regressed_objects": 94,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0010003535973982021,
+      0.0012671049410630656
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.1_minus_wider": {
+    "mean_delta": 0.0013792381034641804,
+    "median_delta": 0.001400332621390614,
+    "improved_objects": 4,
+    "regressed_objects": 96,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0012223807443003968,
+      0.0015371034649213785
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.1_minus_E1.2": {
+    "mean_delta": -0.0007616427907211191,
+    "median_delta": -0.00037180439347251574,
+    "improved_objects": 60,
+    "regressed_objects": 40,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.0011145953436469834,
+      -0.00041530565100969763
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.1_minus_E2.2": {
+    "mean_delta": -0.0023314919322662813,
+    "median_delta": -0.002429958302576523,
+    "improved_objects": 99,
+    "regressed_objects": 1,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      -0.002523959854374008,
+      -0.00213898200414755
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.2_minus_capacity": {
+    "mean_delta": 0.003466390931017233,
+    "median_delta": 0.0035376921879749345,
+    "improved_objects": 1,
+    "regressed_objects": 99,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0032523373101225267,
+      0.0036764565337158344
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.2_minus_wider": {
+    "mean_delta": 0.003710730035730462,
+    "median_delta": 0.0036793102791257692,
+    "improved_objects": 1,
+    "regressed_objects": 99,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.003488406562559964,
+      0.0039317365184518465
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.2_minus_E1.2": {
+    "mean_delta": 0.0015698491415451618,
+    "median_delta": 0.002026518261904268,
+    "improved_objects": 15,
+    "regressed_objects": 85,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0011933591795087808,
+      0.0019264664241354385
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  },
+  "E2.2_minus_E2.1": {
+    "mean_delta": 0.0023314919322662813,
+    "median_delta": 0.002429958302576523,
+    "improved_objects": 1,
+    "regressed_objects": 99,
+    "tied_objects": 0,
+    "bootstrap_mean_delta_95pct": [
+      0.0021413864006329243,
+      0.0025196131269728463
+    ],
+    "bootstrap_unit": "validation object; 10000 draws, one model seed, descriptive not training-run uncertainty"
+  }
+}

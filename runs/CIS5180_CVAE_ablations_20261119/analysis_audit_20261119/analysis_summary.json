@@ -1,0 +1,1336 @@
+{
+  "E1": [
+    {
+      "seed": 0,
+      "checkpoint": {
+        "seed": 0,
+        "run": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0",
+        "checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0/checkpoints/update_00050000",
+        "update": 50000,
+        "model_sha256": "9fcbcf16fd31922153151260699f109b796a38af64e9cf948738e6cd8421de6f",
+        "receipt_sha256": "b8ec661c3326d17fc35abf1239aecf5407d3d699a05bc5b7dfb99ff5c639771f",
+        "baseline_CD_L1": 0.009890419957162
+      },
+      "A": {
+        "chamfer_l1": 0.009890419957162,
+        "chamfer_l2": 0.00018561141236899138,
+        "prediction_to_target": 0.010516596021974104,
+        "target_to_prediction": 0.009264243892349897,
+        "coverage_002": 0.9384088134765625,
+        "coverage_004": 0.9855914306640625,
+        "missing_coverage_002": 0.9142892599055478,
+        "missing_coverage_004": 0.9773368377894296,
+        "lower_coverage_002": 0.9703657887591032,
+        "lower_coverage_004": 0.9991407213285677,
+        "median_CD_L1": 0.009175836353337984,
+        "per_car_SD_CD_L1": 0.001818416738462024
+      },
+      "B": {
+        "chamfer_l1": 0.009474345775100732,
+        "chamfer_l2": 0.00016277001684763309,
+        "prediction_to_target": 0.010450362620610228,
+        "target_to_prediction": 0.008498328929591238,
+        "coverage_002": 0.9577020263671875,
+        "coverage_004": 0.99615234375,
+        "missing_coverage_002": 0.9420822149676849,
+        "missing_coverage_004": 0.9942843432135091,
+        "lower_coverage_002": 0.9813496990482679,
+        "lower_coverage_004": 0.99970458984375,
+        "median_CD_L1": 0.008887421075742991,
+        "per_car_SD_CD_L1": 0.0017121379298716602
+      },
+      "C_car_expectation": {
+        "chamfer_l1": 0.009902004666589996,
+        "chamfer_l2": 0.00018660497293451485,
+        "prediction_to_target": 0.010536679176396266,
+        "target_to_prediction": 0.009267330156783727,
+        "coverage_002": 0.9387876892089844,
+        "coverage_004": 0.9856769943237305,
+        "missing_coverage_002": 0.9155457843792151,
+        "missing_coverage_004": 0.9783555499465324,
+        "lower_coverage_002": 0.9677807898284336,
+        "lower_coverage_004": 0.9984520059745197,
+        "median_CD_L1": 0.0095132965395043,
+        "per_car_SD_CD_L1": 0.0016793136543389263
+      },
+      "cohort_draw_CD_L1_means": [
+        0.009844874119886476,
+        0.0099587774104553,
+        0.009757987963706256,
+        0.009965618550873521,
+        0.010003683532565238,
+        0.00989012201144589,
+        0.009997238748374531,
+        0.009853622050773869,
+        0.00981536206842549,
+        0.009854834344848237,
+        0.009894994951595003,
+        0.009972830823709925,
+        0.00995884260866804,
+        0.009931268617871162,
+        0.009723957355201256,
+        0.010008059507039768
+      ],
+      "SD_of16_cohort_draw_means": 8.755860605257987e-05,
+      "mean_within_car_draw_CD_L1_SD": 0.000866195771821663,
+      "geometric_variation": {
+        "mean_CD_L1": 0.009902004666589996,
+        "SD_CD_L1": 0.000866195771821663,
+        "length_SD": 0.006241326724645685,
+        "width_SD": 0.00259055850197422,
+        "height_SD": 0.003816115975318878,
+        "coverage_002_SD": 0.04076516825272787,
+        "coverage_004_SD": 0.01803965396751918,
+        "missing_coverage_002_SD": 0.05911107797454766,
+        "missing_coverage_004_SD": 0.027342381945104476,
+        "draw0_to_draw1_CD_L1": 0.005468807650292163
+      },
+      "B_minus_A": {
+        "mean": -0.00041607418206126846,
+        "median": -0.00021280253077739925,
+        "fraction_negative": 0.68,
+        "fraction_positive": 0.32,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0006169814259153686,
+          -0.00021876108103297762
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "B_minus_MC_expectation": {
+        "mean": -0.00042765889148926596,
+        "median": -0.0003620329744204063,
+        "fraction_negative": 0.9,
+        "fraction_positive": 0.1,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0005141269117583863,
+          -0.0003428115245257138
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "MC_expectation_minus_A": {
+        "mean": 1.1584709427997367e-05,
+        "median": 6.844418765449608e-05,
+        "fraction_negative": 0.45,
+        "fraction_positive": 0.55,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.00018740690051975706,
+          0.00020746803842919834
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      }
+    },
+    {
+      "seed": 1,
+      "checkpoint": {
+        "seed": 1,
+        "run": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed1",
+        "checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed1/checkpoints/update_00060000",
+        "update": 60000,
+        "model_sha256": "3a6735ad5e213875f147d56e3b234253d4e1f1ac120853999f3a605e0f49e700",
+        "receipt_sha256": "c574a81d99717afb187bae2499e985a037ee25499372c9722eda5cfbffbcdb36",
+        "baseline_CD_L1": 0.0099014723184919
+      },
+      "A": {
+        "chamfer_l1": 0.0099014723184919,
+        "chamfer_l2": 0.00018763909313452312,
+        "prediction_to_target": 0.010327919448725062,
+        "target_to_prediction": 0.009475025188258736,
+        "coverage_002": 0.929991455078125,
+        "coverage_004": 0.9830133056640625,
+        "missing_coverage_002": 0.9038312079530977,
+        "missing_coverage_004": 0.9746010224130741,
+        "lower_coverage_002": 0.9611728440529326,
+        "lower_coverage_004": 0.9981300025861813,
+        "median_CD_L1": 0.009374850098416352,
+        "per_car_SD_CD_L1": 0.0019810761132422823
+      },
+      "B": {
+        "chamfer_l1": 0.009397774087866994,
+        "chamfer_l2": 0.00015943942849004237,
+        "prediction_to_target": 0.010242466703509359,
+        "target_to_prediction": 0.008553081472224633,
+        "coverage_002": 0.9528656005859375,
+        "coverage_004": 0.9954132080078125,
+        "missing_coverage_002": 0.9347721625469453,
+        "missing_coverage_004": 0.9930395016135255,
+        "lower_coverage_002": 0.9793509059076854,
+        "lower_coverage_004": 0.999580078125,
+        "median_CD_L1": 0.008870350269102833,
+        "per_car_SD_CD_L1": 0.00164933681121744
+      },
+      "C_car_expectation": {
+        "chamfer_l1": 0.009851874960303689,
+        "chamfer_l2": 0.00018502596905001643,
+        "prediction_to_target": 0.010335337811986776,
+        "target_to_prediction": 0.009368412108620605,
+        "coverage_002": 0.9333214569091797,
+        "coverage_004": 0.9845780181884766,
+        "missing_coverage_002": 0.9076000147805359,
+        "missing_coverage_004": 0.9765645340486757,
+        "lower_coverage_002": 0.9629328598266315,
+        "lower_coverage_004": 0.9981841993412972,
+        "median_CD_L1": 0.009490023311568327,
+        "per_car_SD_CD_L1": 0.001573851566138236
+      },
+      "cohort_draw_CD_L1_means": [
+        0.010061873942883827,
+        0.009890553291203882,
+        0.00977293872594772,
+        0.009829828824541482,
+        0.009916174835626228,
+        0.009929522321290445,
+        0.009723722625677783,
+        0.009778287425666088,
+        0.009737071923805673,
+        0.009836280752255044,
+        0.009839588828992682,
+        0.009719907487467597,
+        0.009791145151028158,
+        0.009948419423779746,
+        0.009919255521125568,
+        0.009935428283567124
+      ],
+      "SD_of16_cohort_draw_means": 9.655181693847038e-05,
+      "mean_within_car_draw_CD_L1_SD": 0.0009261415758429198,
+      "geometric_variation": {
+        "mean_CD_L1": 0.009851874960303689,
+        "SD_CD_L1": 0.0009261415758429198,
+        "length_SD": 0.006454927689660619,
+        "width_SD": 0.002763711852653991,
+        "height_SD": 0.0046286271063317366,
+        "coverage_002_SD": 0.04321306751688792,
+        "coverage_004_SD": 0.019695700703024475,
+        "missing_coverage_002_SD": 0.06284552922534437,
+        "missing_coverage_004_SD": 0.03009443003832184,
+        "draw0_to_draw1_CD_L1": 0.005860172948085402
+      },
+      "B_minus_A": {
+        "mean": -0.0005036982306249041,
+        "median": -0.0001934896268659973,
+        "fraction_negative": 0.68,
+        "fraction_positive": 0.32,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0007472312408874989,
+          -0.00027749632320699
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "B_minus_MC_expectation": {
+        "mean": -0.00045410087243669475,
+        "median": -0.00037574822171999086,
+        "fraction_negative": 0.91,
+        "fraction_positive": 0.09,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0005319388611220388,
+          -0.0003790251945168299
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "MC_expectation_minus_A": {
+        "mean": -4.959735818820915e-05,
+        "median": 0.00012768752252550163,
+        "fraction_negative": 0.41,
+        "fraction_positive": 0.59,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.000293414676175827,
+          0.00017820675600074582
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      }
+    },
+    {
+      "seed": 2,
+      "checkpoint": {
+        "seed": 2,
+        "run": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed2",
+        "checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed2/checkpoints/update_00060000",
+        "update": 60000,
+        "model_sha256": "46ba39f97581a73af8e1b0afe78f0468c4dafc68816e316f28eefd967dc5700b",
+        "receipt_sha256": "a040de0ae4c003109a37ee2f0656e5d35ee9d46bfb1460add7bd696c2ed8df3d",
+        "baseline_CD_L1": 0.00986157825951534
+      },
+      "A": {
+        "chamfer_l1": 0.00986157825951534,
+        "chamfer_l2": 0.0001887089280817714,
+        "prediction_to_target": 0.010539060577799955,
+        "target_to_prediction": 0.009184095941230732,
+        "coverage_002": 0.93907958984375,
+        "coverage_004": 0.986480712890625,
+        "missing_coverage_002": 0.9157180777123847,
+        "missing_coverage_004": 0.9791473506874624,
+        "lower_coverage_002": 0.9743129320253245,
+        "lower_coverage_004": 0.99900390625,
+        "median_CD_L1": 0.009330526291688663,
+        "per_car_SD_CD_L1": 0.0018791229321641846
+      },
+      "B": {
+        "chamfer_l1": 0.009437836671332316,
+        "chamfer_l2": 0.00016258274664174004,
+        "prediction_to_target": 0.010458720214575492,
+        "target_to_prediction": 0.008416953128089138,
+        "coverage_002": 0.9605487060546875,
+        "coverage_004": 0.9968414306640625,
+        "missing_coverage_002": 0.9466341636297421,
+        "missing_coverage_004": 0.9953699476142945,
+        "lower_coverage_002": 0.9810206159262377,
+        "lower_coverage_004": 0.99953369140625,
+        "median_CD_L1": 0.008931486843498905,
+        "per_car_SD_CD_L1": 0.0017081717167664818
+      },
+      "C_car_expectation": {
+        "chamfer_l1": 0.009792521020694916,
+        "chamfer_l2": 0.0001817521685459688,
+        "prediction_to_target": 0.010440013509619034,
+        "target_to_prediction": 0.009145028531770794,
+        "coverage_002": 0.9411131668090821,
+        "coverage_004": 0.986776123046875,
+        "missing_coverage_002": 0.9195068273630871,
+        "missing_coverage_004": 0.9800700165416569,
+        "lower_coverage_002": 0.9728725473512304,
+        "lower_coverage_004": 0.9986846015552063,
+        "median_CD_L1": 0.009336545371166936,
+        "per_car_SD_CD_L1": 0.0016064939401771847
+      },
+      "cohort_draw_CD_L1_means": [
+        0.009698038875114364,
+        0.009805638988686808,
+        0.009621378263640871,
+        0.009653546885348023,
+        0.009778907364399235,
+        0.009864808589292503,
+        0.009817675740382982,
+        0.009778072345213008,
+        0.009816243783020453,
+        0.00979980146514905,
+        0.009767376127962501,
+        0.009941158766530076,
+        0.009764104437141194,
+        0.00988234688001294,
+        0.009875663766871639,
+        0.009815574052352977
+      ],
+      "SD_of16_cohort_draw_means": 8.311298496114757e-05,
+      "mean_within_car_draw_CD_L1_SD": 0.0008105360384977451,
+      "geometric_variation": {
+        "mean_CD_L1": 0.009792521020694916,
+        "SD_CD_L1": 0.0008105360384977451,
+        "length_SD": 0.006241233642588742,
+        "width_SD": 0.0036587379387322404,
+        "height_SD": 0.004443023419145384,
+        "coverage_002_SD": 0.040076538377694364,
+        "coverage_004_SD": 0.017823035117665056,
+        "missing_coverage_002_SD": 0.05747995516645441,
+        "missing_coverage_004_SD": 0.026863227151373806,
+        "draw0_to_draw1_CD_L1": 0.0056223078449830054
+      },
+      "B_minus_A": {
+        "mean": -0.0004237415881830283,
+        "median": -0.0001974477066113544,
+        "fraction_negative": 0.69,
+        "fraction_positive": 0.31,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0006073391591685926,
+          -0.00025013153764265675
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "B_minus_MC_expectation": {
+        "mean": -0.0003546843493625998,
+        "median": -0.00028392598755708556,
+        "fraction_negative": 0.9,
+        "fraction_positive": 0.1,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.00043147162471128444,
+          -0.0002775949404021062
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "MC_expectation_minus_A": {
+        "mean": -6.905723882042851e-05,
+        "median": 0.00010781747090789478,
+        "fraction_negative": 0.44,
+        "fraction_positive": 0.56,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.00024419788514820525,
+          9.734919194533981e-05
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      }
+    }
+  ],
+  "E2": [
+    {
+      "seed": 0,
+      "selected_update": 60000,
+      "checkpoint": {
+        "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_CVAE_ablations_20261119/E2_deterministic_pcn/CIS5180_det_pcn_seed0/checkpoints/update_00060000",
+        "updates": 60000,
+        "presentations": 240000,
+        "model_sha256": "f88486249bc56b540cd5da31ca617cfa06046a8199975309a5cc66749fb7a60c",
+        "optimizer_sha256": "e3f6981e31748caaf457b8c2ea7a004d7bcc4ea99b66b16f3957d2e400aee531",
+        "config_sha256": "91f0f3f4cd59bccb4cb68346db7ad5f663ee38ca810a9c84717117aa90f547d3",
+        "cursor": {
+          "pair_presentations": 240000,
+          "epoch": 5,
+          "within_epoch_offset": 12920,
+          "pair_count": 45416,
+          "next_source_rows": [
+            35405,
+            36880,
+            32008,
+            42628
+          ],
+          "seed": 0,
+          "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+          "source_cache_sha256": null
+        },
+        "training_key": [
+          1483175741,
+          1083805273
+        ],
+        "save_seconds": 0.29282715101726353
+      },
+      "metrics": {
+        "chamfer_l1": 0.00895940511123286,
+        "chamfer_l2": 0.00013611435588889816,
+        "prediction_to_target": 0.009506002496583704,
+        "target_to_prediction": 0.008412807725882016,
+        "coverage_002": 0.9589990234375,
+        "coverage_004": 0.99810302734375,
+        "missing_coverage_002": 0.9449677746035138,
+        "missing_coverage_004": 0.9972382431889096,
+        "lower_coverage_002": 0.984983833185338,
+        "lower_coverage_004": 0.99982421875,
+        "median_CD_L1": 0.008490787359415653,
+        "per_car_SD_CD_L1": 0.0014989686122373496
+      },
+      "DET_minus_CVAE": {
+        "mean": -0.0009310148459291406,
+        "median": -0.0006383040035785274,
+        "fraction_negative": 0.88,
+        "fraction_positive": 0.12,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0011348582697619841,
+          -0.0007390414139435491
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "DET_minus_prior_mean": {
+        "mean": -0.000514940663867872,
+        "median": -0.0003362193958905456,
+        "fraction_negative": 0.88,
+        "fraction_positive": 0.12,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0006512276203717512,
+          -0.00039102175659028074
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "original_inference_seconds": 0.002644851126242429,
+      "replay_dispatch_including_input_slice_seconds": 0.002946638176217675,
+      "parameters": {
+        "encoder": 821504,
+        "condition_adapter": 65600,
+        "coarse_decoder": 5313536,
+        "folding_decoder": 824323,
+        "total_trainable": 7024963,
+        "inference_active": 7024963,
+        "dormant": 0
+      }
+    },
+    {
+      "seed": 1,
+      "selected_update": 60000,
+      "checkpoint": {
+        "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_CVAE_ablations_20261119/E2_deterministic_pcn/CIS5180_det_pcn_seed1/checkpoints/update_00060000",
+        "updates": 60000,
+        "presentations": 240000,
+        "model_sha256": "020868ed3fb4cda9585bf02488eca7e1dd8654876eef0725cc46b0bc6264ab53",
+        "optimizer_sha256": "246e8d50f5a99238e642c39018004e00bb073ca89f8f79281c4281de23a4a700",
+        "config_sha256": "0d3281c498df88c3113ba1bb8d3570a77bb171eab795616e3983aa75034cb140",
+        "cursor": {
+          "pair_presentations": 240000,
+          "epoch": 5,
+          "within_epoch_offset": 12920,
+          "pair_count": 45416,
+          "next_source_rows": [
+            35830,
+            6892,
+            24427,
+            20323
+          ],
+          "seed": 1,
+          "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+          "source_cache_sha256": null
+        },
+        "training_key": [
+          1740750903,
+          2367470992
+        ],
+        "save_seconds": 0.3134136889129877
+      },
+      "metrics": {
+        "chamfer_l1": 0.008967630453928267,
+        "chamfer_l2": 0.0001360115610427479,
+        "prediction_to_target": 0.009460010537128572,
+        "target_to_prediction": 0.008475250370727962,
+        "coverage_002": 0.956607666015625,
+        "coverage_004": 0.9975030517578125,
+        "missing_coverage_002": 0.9407181629960673,
+        "missing_coverage_004": 0.9964611500758653,
+        "lower_coverage_002": 0.9814789358100364,
+        "lower_coverage_004": 0.999453125,
+        "median_CD_L1": 0.008532816015082786,
+        "per_car_SD_CD_L1": 0.0015447933471495717
+      },
+      "DET_minus_CVAE": {
+        "mean": -0.0009338418645636331,
+        "median": -0.0005168661857008093,
+        "fraction_negative": 0.82,
+        "fraction_positive": 0.18,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0011832917762152268,
+          -0.0007042355720120972
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "DET_minus_prior_mean": {
+        "mean": -0.0004301436339387291,
+        "median": -0.00030638696527579036,
+        "fraction_negative": 0.81,
+        "fraction_positive": 0.19,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0005430559684691098,
+          -0.0003246110387473026
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "original_inference_seconds": 0.002678809117060155,
+      "replay_dispatch_including_input_slice_seconds": 0.0029831233760342,
+      "parameters": {
+        "encoder": 821504,
+        "condition_adapter": 65600,
+        "coarse_decoder": 5313536,
+        "folding_decoder": 824323,
+        "total_trainable": 7024963,
+        "inference_active": 7024963,
+        "dormant": 0
+      }
+    },
+    {
+      "seed": 2,
+      "selected_update": 60000,
+      "checkpoint": {
+        "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_CVAE_ablations_20261119/E2_deterministic_pcn/CIS5180_det_pcn_seed2/checkpoints/update_00060000",
+        "updates": 60000,
+        "presentations": 240000,
+        "model_sha256": "f5c23d86c7f3db08bd96f48643bd93134e7ed78991cada432deced0d8639c979",
+        "optimizer_sha256": "39d793f1a794f1ba2cfc72335f13c1e5c1faa21bc2d6173772d4dc0b63b189b4",
+        "config_sha256": "29992eaa1de63d0270d192cc23e1794dd556e2f8fa64164f3367e477ce4b18a9",
+        "cursor": {
+          "pair_presentations": 240000,
+          "epoch": 5,
+          "within_epoch_offset": 12920,
+          "pair_count": 45416,
+          "next_source_rows": [
+            24102,
+            42494,
+            28387,
+            27480
+          ],
+          "seed": 2,
+          "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+          "source_cache_sha256": null
+        },
+        "training_key": [
+          228552249,
+          3889553183
+        ],
+        "save_seconds": 0.31757458089850843
+      },
+      "metrics": {
+        "chamfer_l1": 0.008947909826286862,
+        "chamfer_l2": 0.00013445856373184813,
+        "prediction_to_target": 0.009492389505341732,
+        "target_to_prediction": 0.008403430147231989,
+        "coverage_002": 0.96044677734375,
+        "coverage_004": 0.9979388427734375,
+        "missing_coverage_002": 0.9468317508588641,
+        "missing_coverage_004": 0.9972021879812435,
+        "lower_coverage_002": 0.9825763464519696,
+        "lower_coverage_004": 0.9997412708243406,
+        "median_CD_L1": 0.008552665066134434,
+        "per_car_SD_CD_L1": 0.0014545288040596293
+      },
+      "DET_minus_CVAE": {
+        "mean": -0.0009136684332284809,
+        "median": -0.0005749066055525396,
+        "fraction_negative": 0.88,
+        "fraction_positive": 0.12,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0011408893032471756,
+          -0.0007022398508943277
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "DET_minus_prior_mean": {
+        "mean": -0.0004899268450454527,
+        "median": -0.0002775283811346013,
+        "fraction_negative": 0.83,
+        "fraction_positive": 0.17,
+        "ties": 0,
+        "bootstrap_CI95": [
+          -0.0006306949671015708,
+          -0.00036048493069227943
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "original_inference_seconds": 0.002641574116423726,
+      "replay_dispatch_including_input_slice_seconds": 0.00294248940423131,
+      "parameters": {
+        "encoder": 821504,
+        "condition_adapter": 65600,
+        "coarse_decoder": 5313536,
+        "folding_decoder": 824323,
+        "total_trainable": 7024963,
+        "inference_active": 7024963,
+        "dormant": 0
+      }
+    }
+  ],
+  "E3": [
+    {
+      "seed": 0,
+      "normal": {
+        "chamfer_l1": 0.009890419957162,
+        "chamfer_l2": 0.00018561141236899138,
+        "prediction_to_target": 0.010516596021974104,
+        "target_to_prediction": 0.009264243892349897,
+        "coverage_002": 0.9384088134765625,
+        "coverage_004": 0.9855914306640625,
+        "missing_coverage_002": 0.9142892599055478,
+        "missing_coverage_004": 0.9773368377894296,
+        "lower_coverage_002": 0.9703657887591032,
+        "lower_coverage_004": 0.9991407213285677,
+        "median_CD_L1": 0.009175836353337984,
+        "per_car_SD_CD_L1": 0.001818416738462024
+      },
+      "shuffled": {
+        "chamfer_l1": 0.018317812432803234,
+        "chamfer_l2": 0.0006733539497736019,
+        "prediction_to_target": 0.019394967860802283,
+        "target_to_prediction": 0.01724065700480419,
+        "coverage_002": 0.736461181640625,
+        "coverage_004": 0.9068096923828125,
+        "missing_coverage_002": 0.7650446001315988,
+        "missing_coverage_004": 0.92075364051051,
+        "lower_coverage_002": 0.7660181574567462,
+        "lower_coverage_004": 0.9168565513210296,
+        "median_CD_L1": 0.01619233352675326,
+        "per_car_SD_CD_L1": 0.00735933076907131
+      },
+      "fixed_epsilon": {
+        "chamfer_l1": 0.010512846202295223,
+        "chamfer_l2": 0.0002170686880477477,
+        "prediction_to_target": 0.010298214701288564,
+        "target_to_prediction": 0.01072747770330188,
+        "coverage_002": 0.894100341796875,
+        "coverage_004": 0.966619873046875,
+        "missing_coverage_002": 0.8492747040907587,
+        "missing_coverage_004": 0.9487758183446531,
+        "lower_coverage_002": 0.9673657898031042,
+        "lower_coverage_004": 0.9998572749839884,
+        "median_CD_L1": 0.01030044866691102,
+        "per_car_SD_CD_L1": 0.002113989812015972
+      },
+      "shuffled_minus_normal": {
+        "mean": 0.008427392475641232,
+        "median": 0.00622455904539017,
+        "fraction_negative": 0.01,
+        "fraction_positive": 0.99,
+        "ties": 0,
+        "bootstrap_CI95": [
+          0.007132901584359785,
+          0.009845987533252927
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "worse_cars": 99,
+      "normal_proportions": {
+        "Pearson": [
+          0.6785125135752307,
+          0.9618679796675962,
+          0.9093615085195863
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7754403638708048,
+          0.9765322301910218,
+          0.902627405424965
+        ]
+      },
+      "fixed_epsilon_proportions": {
+        "Pearson": [
+          0.6919115583432205,
+          0.9635975981480411,
+          0.9086037790858008
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7435967485072114,
+          0.9883504773042655,
+          0.8891679839543969
+        ]
+      },
+      "shuffled_vs_original_GT": {
+        "Pearson": [
+          -0.10162341079440282,
+          -0.01440417236186692,
+          -0.14952803788897712
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7803854685415501,
+          1.0016231039169181,
+          0.917283644935395
+        ]
+      },
+      "shuffled_vs_donor_GT": {
+        "Pearson": [
+          0.6497348950073948,
+          0.9609845134526505,
+          0.9106070004920165
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7803854685415501,
+          1.001623007963692,
+          0.917283727796218
+        ]
+      },
+      "mean_fixed_epsilon_between_car_CD_L1": 0.014614951731572123,
+      "mean_GT_between_car_CD_L1": 0.020526823291284507,
+      "mean_feature_responses": {
+        "condition_feature_RMS": 0.02196847661398351,
+        "prior_mu_RMS": 0.04048932821024209,
+        "prior_std_RMS": 0.008241823394200765
+      }
+    },
+    {
+      "seed": 1,
+      "normal": {
+        "chamfer_l1": 0.0099014723184919,
+        "chamfer_l2": 0.00018763909313452312,
+        "prediction_to_target": 0.010327919448725062,
+        "target_to_prediction": 0.009475025188258736,
+        "coverage_002": 0.929991455078125,
+        "coverage_004": 0.9830133056640625,
+        "missing_coverage_002": 0.9038312079530977,
+        "missing_coverage_004": 0.9746010224130741,
+        "lower_coverage_002": 0.9611728440529326,
+        "lower_coverage_004": 0.9981300025861813,
+        "median_CD_L1": 0.009374850098416352,
+        "per_car_SD_CD_L1": 0.0019810761132422823
+      },
+      "shuffled": {
+        "chamfer_l1": 0.018363526638375288,
+        "chamfer_l2": 0.0006788454407392119,
+        "prediction_to_target": 0.019585095471424983,
+        "target_to_prediction": 0.017141957805325594,
+        "coverage_002": 0.7388922119140625,
+        "coverage_004": 0.909345703125,
+        "missing_coverage_002": 0.7633249343816355,
+        "missing_coverage_004": 0.9208447223386719,
+        "lower_coverage_002": 0.7585090634887532,
+        "lower_coverage_004": 0.9173157980040344,
+        "median_CD_L1": 0.015812384428106147,
+        "per_car_SD_CD_L1": 0.007884740599586553
+      },
+      "fixed_epsilon": {
+        "chamfer_l1": 0.009627664922067625,
+        "chamfer_l2": 0.00017395002713161857,
+        "prediction_to_target": 0.010946207571352007,
+        "target_to_prediction": 0.008309122272783243,
+        "coverage_002": 0.96983642578125,
+        "coverage_004": 0.9980902099609374,
+        "missing_coverage_002": 0.9607004898204421,
+        "missing_coverage_004": 0.9973332235443028,
+        "lower_coverage_002": 0.9630375840910597,
+        "lower_coverage_004": 0.9988992402977245,
+        "median_CD_L1": 0.009066379944908068,
+        "per_car_SD_CD_L1": 0.0017335940687374701
+      },
+      "shuffled_minus_normal": {
+        "mean": 0.008462054319883389,
+        "median": 0.0060889455734593435,
+        "fraction_negative": 0.03,
+        "fraction_positive": 0.97,
+        "ties": 0,
+        "bootstrap_CI95": [
+          0.00706651291384941,
+          0.009972292526288886
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "worse_cars": 97,
+      "normal_proportions": {
+        "Pearson": [
+          0.6742296406292142,
+          0.9675361441421096,
+          0.9153383969928756
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7857952198503892,
+          0.9990759511391334,
+          0.9125504534511255
+        ]
+      },
+      "fixed_epsilon_proportions": {
+        "Pearson": [
+          0.6793213245128009,
+          0.969915695737719,
+          0.9227973480865209
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7794024789476579,
+          1.003076878826304,
+          0.9206095340869614
+        ]
+      },
+      "shuffled_vs_original_GT": {
+        "Pearson": [
+          -0.1280538793290667,
+          -0.01132337465120327,
+          -0.14847836461282185
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.759752663338139,
+          1.0071890555159044,
+          0.9143554995741666
+        ]
+      },
+      "shuffled_vs_donor_GT": {
+        "Pearson": [
+          0.6813711610756195,
+          0.9668697066136321,
+          0.9183659123370791
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.759752663338139,
+          1.0071889590294727,
+          0.914355582170482
+        ]
+      },
+      "mean_fixed_epsilon_between_car_CD_L1": 0.013844035657417254,
+      "mean_GT_between_car_CD_L1": 0.020526823291284507,
+      "mean_feature_responses": {
+        "condition_feature_RMS": 0.021036164937540888,
+        "prior_mu_RMS": 0.04508027133531869,
+        "prior_std_RMS": 0.006928210940386635
+      }
+    },
+    {
+      "seed": 2,
+      "normal": {
+        "chamfer_l1": 0.00986157825951534,
+        "chamfer_l2": 0.0001887089280817714,
+        "prediction_to_target": 0.010539060577799955,
+        "target_to_prediction": 0.009184095941230732,
+        "coverage_002": 0.93907958984375,
+        "coverage_004": 0.986480712890625,
+        "missing_coverage_002": 0.9157180777123847,
+        "missing_coverage_004": 0.9791473506874624,
+        "lower_coverage_002": 0.9743129320253245,
+        "lower_coverage_004": 0.99900390625,
+        "median_CD_L1": 0.009330526291688663,
+        "per_car_SD_CD_L1": 0.0018791229321641846
+      },
+      "shuffled": {
+        "chamfer_l1": 0.01816436382091736,
+        "chamfer_l2": 0.0006621834253870977,
+        "prediction_to_target": 0.01952442633400328,
+        "target_to_prediction": 0.016804301307831435,
+        "coverage_002": 0.74633056640625,
+        "coverage_004": 0.9159326171875,
+        "missing_coverage_002": 0.7754152424955199,
+        "missing_coverage_004": 0.9330784020927299,
+        "lower_coverage_002": 0.7636431511256593,
+        "lower_coverage_004": 0.9176483735389431,
+        "median_CD_L1": 0.01576876712071615,
+        "per_car_SD_CD_L1": 0.0074351627840443645
+      },
+      "fixed_epsilon": {
+        "chamfer_l1": 0.009605182539129993,
+        "chamfer_l2": 0.00017521588473279432,
+        "prediction_to_target": 0.01102504483410812,
+        "target_to_prediction": 0.008185320244151865,
+        "coverage_002": 0.9731219482421875,
+        "coverage_004": 0.9981109619140625,
+        "missing_coverage_002": 0.9656536173753923,
+        "missing_coverage_004": 0.9973358312295778,
+        "lower_coverage_002": 0.98762634350588,
+        "lower_coverage_004": 0.99984130859375,
+        "median_CD_L1": 0.008993548988237288,
+        "per_car_SD_CD_L1": 0.0018611465492605753
+      },
+      "shuffled_minus_normal": {
+        "mean": 0.008302785561402019,
+        "median": 0.006284522878853238,
+        "fraction_negative": 0.01,
+        "fraction_positive": 0.99,
+        "ties": 0,
+        "bootstrap_CI95": [
+          0.007007965993442261,
+          0.009716024865361715
+        ],
+        "n_objects": 100,
+        "bootstrap_draws": 20000,
+        "bootstrap_seed": 518019,
+        "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+      },
+      "worse_cars": 99,
+      "normal_proportions": {
+        "Pearson": [
+          0.6861385629238113,
+          0.9617303050129623,
+          0.9184144091067418
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.742010619092303,
+          0.9792447569787555,
+          0.9308929852152363
+        ]
+      },
+      "fixed_epsilon_proportions": {
+        "Pearson": [
+          0.6960098490373524,
+          0.9675985820895036,
+          0.9190823960358812
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7158856731081085,
+          0.9848276039410456,
+          0.9014657090067824
+        ]
+      },
+      "shuffled_vs_original_GT": {
+        "Pearson": [
+          -0.11576999555378996,
+          -0.005322619027526455,
+          -0.15898480789759878
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7463154675245173,
+          1.012755428079926,
+          0.9229444474992413
+        ]
+      },
+      "shuffled_vs_donor_GT": {
+        "Pearson": [
+          0.7068902926073469,
+          0.9649430911169011,
+          0.9261639528066462
+        ],
+        "predicted_to_GT_SD_ratio": [
+          0.7463154675245173,
+          1.0127553310602484,
+          0.9229445308714206
+        ]
+      },
+      "mean_fixed_epsilon_between_car_CD_L1": 0.013674793068062886,
+      "mean_GT_between_car_CD_L1": 0.020526823291284507,
+      "mean_feature_responses": {
+        "condition_feature_RMS": 0.019930992927402257,
+        "prior_mu_RMS": 0.040540542341768744,
+        "prior_std_RMS": 0.006912693126359955
+      }
+    }
+  ],
+  "families": {
+    "DET": {
+      "chamfer_l1": {
+        "mean": 0.008958315130482663,
+        "training_seed_sample_SD": 9.905394094612596e-06
+      },
+      "chamfer_l2": {
+        "mean": 0.00013552816022116475,
+        "training_seed_sample_SD": 9.277225784508851e-07
+      },
+      "prediction_to_target": {
+        "mean": 0.00948613417968467,
+        "training_seed_sample_SD": 2.3625450428247074e-05
+      },
+      "target_to_prediction": {
+        "mean": 0.008430496081280657,
+        "training_seed_sample_SD": 3.904093445710989e-05
+      },
+      "coverage_002": {
+        "mean": 0.9586844889322915,
+        "training_seed_sample_SD": 0.0019387864538569946
+      },
+      "coverage_004": {
+        "mean": 0.9978483072916667,
+        "training_seed_sample_SD": 0.0003100648013316973
+      },
+      "missing_coverage_002": {
+        "mean": 0.9441725628194817,
+        "training_seed_sample_SD": 0.0031334103585600992
+      },
+      "missing_coverage_004": {
+        "mean": 0.9969671937486728,
+        "training_seed_sample_SD": 0.0004386173088141086
+      },
+      "lower_coverage_002": {
+        "mean": 0.983013038482448,
+        "training_seed_sample_SD": 0.0017927914965108179
+      },
+      "lower_coverage_004": {
+        "mean": 0.9996728715247802,
+        "training_seed_sample_SD": 0.00019477292152023356
+      },
+      "median_CD_L1": {
+        "mean": 0.00852542281354429,
+        "training_seed_sample_SD": 3.159441752802966e-05
+      },
+      "per_car_SD_CD_L1": {
+        "mean": 0.0014994302544821838,
+        "training_seed_sample_SD": 4.513404225172702e-05
+      }
+    },
+    "CVAE_A": {
+      "chamfer_l1": {
+        "mean": 0.009884490178389748,
+        "training_seed_sample_SD": 2.0597468111935e-05
+      },
+      "chamfer_l2": {
+        "mean": 0.00018731981119509528,
+        "training_seed_sample_SD": 1.5732471564771277e-06
+      },
+      "prediction_to_target": {
+        "mean": 0.010461192016166375,
+        "training_seed_sample_SD": 0.00011596269655114284
+      },
+      "target_to_prediction": {
+        "mean": 0.009307788340613122,
+        "training_seed_sample_SD": 0.00015027323755406984
+      },
+      "coverage_002": {
+        "mean": 0.9358266194661459,
+        "training_seed_sample_SD": 0.005064518023476087
+      },
+      "coverage_004": {
+        "mean": 0.9850284830729167,
+        "training_seed_sample_SD": 0.0018009471706541204
+      },
+      "missing_coverage_002": {
+        "mean": 0.9112795151903433,
+        "training_seed_sample_SD": 0.006489864452096705
+      },
+      "missing_coverage_004": {
+        "mean": 0.9770284036299888,
+        "training_seed_sample_SD": 0.002288804036534819
+      },
+      "lower_coverage_002": {
+        "mean": 0.96861718827912,
+        "training_seed_sample_SD": 0.006742305296372881
+      },
+      "lower_coverage_004": {
+        "mean": 0.9987582100549163,
+        "training_seed_sample_SD": 0.0005483275109473363
+      },
+      "median_CD_L1": {
+        "mean": 0.009293737581147666,
+        "training_seed_sample_SD": 0.00010448289142238263
+      },
+      "per_car_SD_CD_L1": {
+        "mean": 0.0018928719279561635,
+        "training_seed_sample_SD": 8.219668007250677e-05
+      }
+    },
+    "CVAE_prior_mean": {
+      "chamfer_l1": {
+        "mean": 0.009436652178100012,
+        "training_seed_sample_SD": 3.8299583413117845e-05
+      },
+      "chamfer_l2": {
+        "mean": 0.00016159739732647183,
+        "training_seed_sample_SD": 1.8712000579185374e-06
+      },
+      "prediction_to_target": {
+        "mean": 0.010383849846231695,
+        "training_seed_sample_SD": 0.0001225126815017734
+      },
+      "target_to_prediction": {
+        "mean": 0.008489454509968337,
+        "training_seed_sample_SD": 6.849670073806823e-05
+      },
+      "coverage_002": {
+        "mean": 0.9570387776692707,
+        "training_seed_sample_SD": 0.0038842568835557173
+      },
+      "coverage_004": {
+        "mean": 0.9961356608072917,
+        "training_seed_sample_SD": 0.000714257467156971
+      },
+      "missing_coverage_002": {
+        "mean": 0.941162847048124,
+        "training_seed_sample_SD": 0.005984203827637069
+      },
+      "missing_coverage_004": {
+        "mean": 0.9942312641471096,
+        "training_seed_sample_SD": 0.0011661293586444318
+      },
+      "lower_coverage_002": {
+        "mean": 0.9805737402940636,
+        "training_seed_sample_SD": 0.0010717121244453282
+      },
+      "lower_coverage_004": {
+        "mean": 0.9996061197916667,
+        "training_seed_sample_SD": 8.83753092614898e-05
+      },
+      "median_CD_L1": {
+        "mean": 0.008896419396114909,
+        "training_seed_sample_SD": 3.154595868504205e-05
+      },
+      "per_car_SD_CD_L1": {
+        "mean": 0.0016898821526185274,
+        "training_seed_sample_SD": 3.516925139375259e-05
+      }
+    },
+    "CVAE_MC_expected": {
+      "chamfer_l1": {
+        "mean": 0.009848800215862867,
+        "training_seed_sample_SD": 5.4806548145746685e-05
+      },
+      "chamfer_l2": {
+        "mean": 0.00018446103684350003,
+        "training_seed_sample_SD": 2.47523512152736e-06
+      },
+      "prediction_to_target": {
+        "mean": 0.010437343499334025,
+        "training_seed_sample_SD": 0.00010069723418128346
+      },
+      "target_to_prediction": {
+        "mean": 0.009260256932391709,
+        "training_seed_sample_SD": 0.00011185963739896892
+      },
+      "coverage_002": {
+        "mean": 0.9377407709757487,
+        "training_seed_sample_SD": 0.003999964266261671
+      },
+      "coverage_004": {
+        "mean": 0.9856770451863607,
+        "training_seed_sample_SD": 0.0010990524300819157
+      },
+      "missing_coverage_002": {
+        "mean": 0.9142175421742794,
+        "training_seed_sample_SD": 0.006063515233363351
+      },
+      "missing_coverage_004": {
+        "mean": 0.9783300335122883,
+        "training_seed_sample_SD": 0.0017528805416975363
+      },
+      "lower_coverage_002": {
+        "mean": 0.9678620656687652,
+        "training_seed_sample_SD": 0.004970342175678974
+      },
+      "lower_coverage_004": {
+        "mean": 0.9984402689570078,
+        "training_seed_sample_SD": 0.0002504074921130447
+      },
+      "median_CD_L1": {
+        "mean": 0.00944662174074652,
+        "training_seed_sample_SD": 9.603653544097683e-05
+      },
+      "per_car_SD_CD_L1": {
+        "mean": 0.0016198863868847823,
+        "training_seed_sample_SD": 5.399149223279936e-05
+      }
+    }
+  },
+  "single_seed_models": {
+    "FM_RFNet": {
+      "chamfer_l1": 0.0086996010225542,
+      "chamfer_l2": 0.00012492820404933402,
+      "prediction_to_target": 0.008498716348738286,
+      "target_to_prediction": 0.008900485696370109,
+      "coverage_002": 0.9492803955078125,
+      "coverage_004": 0.9975311279296875,
+      "missing_coverage_002": 0.9251231256337283,
+      "missing_coverage_004": 0.9961326954129,
+      "lower_coverage_002": 0.9768101864393618,
+      "lower_coverage_004": 0.99968017578125,
+      "median_CD_L1": 0.008658059214022271,
+      "per_car_SD_CD_L1": 0.0011324791931835128
+    },
+    "Vanilla_FM": {
+      "chamfer_l1": 0.012795349548196049,
+      "chamfer_l2": 0.00030919452281995464,
+      "prediction_to_target": 0.0162385966562608,
+      "target_to_prediction": 0.009352102440131295,
+      "coverage_002": 0.966470947265625,
+      "coverage_004": 0.9973114013671875,
+      "missing_coverage_002": 0.966317400453558,
+      "missing_coverage_004": 0.9974644620814349,
+      "lower_coverage_002": 0.9428837817485903,
+      "lower_coverage_004": 0.9943147241824906,
+      "median_CD_L1": 0.011880885762432722,
+      "per_car_SD_CD_L1": 0.0024598917613861387
+    }
+  },
+  "paired": {
+    "DET_minus_CVAE_3checkpoint_car_means": {
+      "mean": -0.0009261750479070846,
+      "median": -0.0008294377427351968,
+      "fraction_negative": 0.96,
+      "fraction_positive": 0.04,
+      "ties": 0,
+      "bootstrap_CI95": [
+        -0.0010627835988616303,
+        -0.0007959638866217351
+      ],
+      "n_objects": 100,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 518019,
+      "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+    },
+    "DET_minus_prior_mean_3checkpoint_car_means": {
+      "mean": -0.00047833704761735137,
+      "median": -0.0003112201544373354,
+      "fraction_negative": 0.87,
+      "fraction_positive": 0.13,
+      "ties": 0,
+      "bootstrap_CI95": [
+        -0.000602642640187219,
+        -0.00036323118574352185
+      ],
+      "n_objects": 100,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 518019,
+      "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+    },
+    "FM_minus_DETseed0": {
+      "mean": -0.0002598040886786621,
+      "median": -0.00012932450569814926,
+      "fraction_negative": 0.61,
+      "fraction_positive": 0.39,
+      "ties": 0,
+      "bootstrap_CI95": [
+        -0.00042794359720376747,
+        -0.00012073628981034203
+      ],
+      "n_objects": 100,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 518019,
+      "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+    },
+    "FM_minus_DET_3checkpoint_car_mean": {
+      "mean": -0.0002587141079284648,
+      "median": -9.817916257823852e-05,
+      "fraction_negative": 0.56,
+      "fraction_positive": 0.44,
+      "ties": 0,
+      "bootstrap_CI95": [
+        -0.0004201167647572285,
+        -0.00012376771467358626
+      ],
+      "n_objects": 100,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 518019,
+      "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+    },
+    "FM_minus_CVAE_3checkpoint_car_mean": {
+      "mean": -0.0011848891558355497,
+      "median": -0.0009800668367161754,
+      "fraction_negative": 0.95,
+      "fraction_positive": 0.05,
+      "ties": 0,
+      "bootstrap_CI95": [
+        -0.0013899208962358386,
+        -0.000996039403757929
+      ],
+      "n_objects": 100,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 518019,
+      "uncertainty_unit": "Paired car IDs, conditional on these exact checkpoints and inference draws; NOT uncertainty across newly trained models."
+    }
+  },
+  "effects": {
+    "DET_minus_CVAE": -0.0009261750479070859,
+    "DET_percent_lower_than_CVAE": 9.36998298538414,
+    "DET_percent_lower_than_prior_mean": 5.0689273970216275,
+    "prior_mean_percent_lower_than_CVAE_A": 4.530714201819275,
+    "prior_mean_percent_lower_than_MC_expected": 4.1847537642101145,
+    "FM_percent_lower_than_DET": 2.887977305555267,
+    "FM_percent_lower_than_CVAE": 11.987357308787129
+  },
+  "statistics": {
+    "training_seeds": 3,
+    "cohort_objects": 100,
+    "bootstrap": "20000 paired-car resamples, seeded518019, percentile95%, fixed trained checkpoints; no training-family CI claimed",
+    "metrics": "CD-L1 half sum of mean Euclidean NN distances; CD-L2 half sum of mean squared NN distances; full16K prediction/full16K GT; no best-of-K",
+    "coverage": "GT fraction with NN distance < threshold; missing: GT distance from partial >.03; lower: GT Y <= per-car 25th percentile",
+    "shape_proxies": "Native central90% spans X(length), Z(width), Y(height); not semantic CAD dimensions"
+  }
+}

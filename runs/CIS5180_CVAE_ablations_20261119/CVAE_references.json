@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 0,
+    "run": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0",
+    "checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0/checkpoints/update_00050000",
+    "update": 50000,
+    "model_sha256": "9fcbcf16fd31922153151260699f109b796a38af64e9cf948738e6cd8421de6f",
+    "receipt_sha256": "b8ec661c3326d17fc35abf1239aecf5407d3d699a05bc5b7dfb99ff5c639771f",
+    "baseline_CD_L1": 0.009890419957162
+  },
+  {
+    "seed": 1,
+    "run": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed1",
+    "checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed1/checkpoints/update_00060000",
+    "update": 60000,
+    "model_sha256": "3a6735ad5e213875f147d56e3b234253d4e1f1ac120853999f3a605e0f49e700",
+    "receipt_sha256": "c574a81d99717afb187bae2499e985a037ee25499372c9722eda5cfbffbcdb36",
+    "baseline_CD_L1": 0.0099014723184919
+  },
+  {
+    "seed": 2,
+    "run": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed2",
+    "checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed2/checkpoints/update_00060000",
+    "update": 60000,
+    "model_sha256": "46ba39f97581a73af8e1b0afe78f0468c4dafc68816e316f28eefd967dc5700b",
+    "receipt_sha256": "a040de0ae4c003109a37ee2f0656e5d35ee9d46bfb1460add7bd696c2ed8df3d",
+    "baseline_CD_L1": 0.00986157825951534
+  }
+]

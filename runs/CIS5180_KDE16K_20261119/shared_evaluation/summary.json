@@ -1,0 +1,20 @@
+{
+  "schema": "pcn_completion_evaluation_v1",
+  "groups": [
+    {
+      "model": "kde",
+      "model_version": "scott_observation_v1",
+      "training_seed": null,
+      "inference_seed": 2026,
+      "checkpoint_id": null,
+      "checkpoint_sha256": null,
+      "n_objects": 100,
+      "full_development_cohort": true,
+      "chamfer_l1": 0.02762599814272536,
+      "chamfer_l2": 0.0017518681249454437,
+      "prediction_to_target": 0.02695113549721251,
+      "target_to_prediction": 0.028300860788238208
+    }
+  ],
+  "protocol": "16384 predictions vs fullGT16384; canonical half-symmetric CD-L1/L2; equal car weights; native coordinates; no alignment or oracle selection"
+}

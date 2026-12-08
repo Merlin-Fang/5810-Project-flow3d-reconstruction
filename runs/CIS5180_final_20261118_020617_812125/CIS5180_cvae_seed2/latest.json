@@ -1,0 +1,28 @@
+{
+  "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed2/checkpoints/update_00060000",
+  "updates": 60000,
+  "presentations": 240000,
+  "model_sha256": "46ba39f97581a73af8e1b0afe78f0468c4dafc68816e316f28eefd967dc5700b",
+  "optimizer_sha256": "c710da6035bbc4c5ec416f99ce97f17d746238c5e2bb9b0fbd354fd0ec6c31ce",
+  "config_sha256": "642e47f6f0f98a5d260773c0e8df3051b7a4316794c79b80a53dc3bd73a3454f",
+  "cursor": {
+    "pair_presentations": 240000,
+    "epoch": 5,
+    "within_epoch_offset": 12920,
+    "pair_count": 45416,
+    "next_source_rows": [
+      24102,
+      42494,
+      28387,
+      27480
+    ],
+    "seed": 2,
+    "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+    "source_cache_sha256": null
+  },
+  "training_key": [
+    228552249,
+    3889553183
+  ],
+  "save_seconds": 0.3928417661227286
+}

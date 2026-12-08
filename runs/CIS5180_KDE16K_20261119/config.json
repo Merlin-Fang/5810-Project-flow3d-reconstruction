@@ -1,0 +1,36 @@
+{
+  "model": "kde",
+  "model_version": "scott_observation_v1",
+  "training_seed": null,
+  "base_inference_seed": 2026,
+  "data_path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/data/pcn/processed/cars_official_v1",
+  "cohort_manifest": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/team_completion/data/pcn_cars_development_v1.json",
+  "cohort_sha256": "d8a616f3214568367f6c8a2a3c715854f7f1efaa12b686da636364170dcfb193",
+  "input_sha256": "247fe2aebfd5cc5f469829f4319a0c91f0d31528c1720bef79903bf51f221405",
+  "policy": {
+    "bandwidth": "scott",
+    "dimension": 3,
+    "factor": "n_valid**(-1/7)",
+    "weights": "uniform over original valid observation centers",
+    "near_singular_eigenvalue_ratio": 1e-10,
+    "ridge_relative_to_largest_covariance_eigenvalue": 1e-08,
+    "ridge_absolute_variance_floor": 1e-12,
+    "regularization": "Only if n<4, lambda_min<=1e-10*lambda_max, or ordinary Cholesky fails: C+lambda*I, lambda=max(1e-8*lambda_max,1e-12). No retries with larger ridge.",
+    "zero_spread_policy": "C=0 for a single/repeated point; same absolute variance floor, kernel SD<=1e-6 native units",
+    "no_GT": true,
+    "no_postprocessing": true
+  },
+  "source_sha256": {
+    "baselines/kde.py": "76029fdc95d7401966e58eed84930cd24d9cd96a330c3d7382766f8d5b37861b",
+    "experiments/kde_baseline/run.py": "8d7767a3c30ade40af0d198a36fd6b92f2158ad6f406af653cb444264bcd6828",
+    "team_completion/adapters.py": "54e3de9ffc1599c0b51e8075cfe2bc61139f82194aa53b10e56bea229359136d",
+    "team_completion/artifacts.py": "31a1f9df83cd1d8a75514898da699d02f2c40d59ab9fbfa01ddd54f3d9ac44d2",
+    "team_completion/evaluation.py": "172a54d300e81839f273d232dcbe68afd6dbd33a5ea0f0785770811ac670b053",
+    "src/flow3d/evaluation/metrics.py": "e025edd16f08369ac0a79c2049469273646a4c4a26cdce18d8fb2d97bfcf1729"
+  },
+  "object_seed_policy": "object_hash_v1: first4 SHA256 bytes of compact JSON[2026,\"val\",canonical_object_id,0], little-endian uint32; shared stable_object_seed",
+  "metric": "16384 prediction vs fullGT16384, canonical CD-L1/CD-L2, all100 cars, one draw, native coordinates; no best-of-K/GT alignment",
+  "bandwidth_selection": "Scott policy fixed from handoff before computing any validation metric; no tuning",
+  "method_reference": "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gaussian_kde.html",
+  "created_UTC": "2026-11-20T03:04:50Z"
+}

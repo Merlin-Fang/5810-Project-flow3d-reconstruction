@@ -1,0 +1,70 @@
+[
+  {
+    "object_id": "02958343/f8396813f9b4a1db40171a0815622f3f",
+    "index": 99,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.00832434164279299,
+    "role": "historical representative"
+  },
+  {
+    "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+    "index": 93,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.015239194705946072,
+    "role": "historical representative"
+  },
+  {
+    "object_id": "02958343/da1219003ad3d14abecf71e2e014ff6f",
+    "index": 79,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.010704073661865413,
+    "role": "historical representative"
+  },
+  {
+    "object_id": "02958343/dfce5b313bebfba3ef8e28849949a11a",
+    "index": 85,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.009204510986148865,
+    "role": "historical representative"
+  },
+  {
+    "index": 77,
+    "object_id": "02958343/d94a2d536ecaf4f9dcc7f4fef810f810",
+    "role": "score-selected best RF",
+    "reason": "score-selected best RF",
+    "RF_CD_L1": 0.006326000142379875,
+    "RF_minus_CVAE": -0.0009450829706150309
+  },
+  {
+    "index": 65,
+    "object_id": "02958343/bac6953b6866ec02300856337cd5b2e",
+    "role": "score-selected median RF",
+    "reason": "score-selected median RF",
+    "RF_CD_L1": 0.008665815953022595,
+    "RF_minus_CVAE": -0.002853759738965206
+  },
+  {
+    "index": 93,
+    "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+    "role": "score-selected worst RF",
+    "reason": "score-selected worst RF",
+    "RF_CD_L1": 0.013496869464815738,
+    "RF_minus_CVAE": -0.0023198552767944806
+  },
+  {
+    "index": 90,
+    "object_id": "02958343/e873a7d7af3a60fb1bfd326f1d3edab2",
+    "role": "score-selected largest RF improvement vs CVAE",
+    "reason": "score-selected largest RF improvement vs CVAE",
+    "RF_CD_L1": 0.010156702905563838,
+    "RF_minus_CVAE": -0.007101854345369326
+  },
+  {
+    "index": 59,
+    "object_id": "02958343/aa785b9c430ff6fcb34458e01fec0288",
+    "role": "score-selected largest RF deterioration vs CVAE",
+    "reason": "score-selected largest RF deterioration vs CVAE",
+    "RF_CD_L1": 0.00850454228014696,
+    "RF_minus_CVAE": 0.0006598073145217629
+  }
+]

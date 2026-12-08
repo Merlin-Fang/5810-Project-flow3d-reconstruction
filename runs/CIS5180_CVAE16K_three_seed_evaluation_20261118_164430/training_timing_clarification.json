@@ -1,0 +1,23 @@
+{
+  "note": "Exit/SUCCESS UTC timestamps have1second resolution and can differ by1second; single-process seeds have zero interruption gap.",
+  "seeds": [
+    {
+      "seed": 0,
+      "active_process_seconds": 3002.334298849106,
+      "start_to_success_seconds": 5701.079545021057,
+      "interruption_gap_seconds": 2698.7452461719513
+    },
+    {
+      "seed": 1,
+      "active_process_seconds": 3015.530779838562,
+      "start_to_success_seconds": 3014.5307800769806,
+      "interruption_gap_seconds": 0
+    },
+    {
+      "seed": 2,
+      "active_process_seconds": 3016.7868843078613,
+      "start_to_success_seconds": 3015.7868840694427,
+      "interruption_gap_seconds": 0
+    }
+  ]
+}

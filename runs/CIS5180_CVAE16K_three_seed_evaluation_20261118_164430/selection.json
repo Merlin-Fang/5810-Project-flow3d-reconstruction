@@ -1,0 +1,68 @@
+[
+  {
+    "object_id": "02958343/f8396813f9b4a1db40171a0815622f3f",
+    "index": 99,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.00832434164279299
+  },
+  {
+    "object_id": "02958343/f7a152f5bd03cf8dafe1d4530f4c6e24",
+    "index": 98,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.010134129824749746
+  },
+  {
+    "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+    "index": 93,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.015239194705946072
+  },
+  {
+    "object_id": "02958343/da1219003ad3d14abecf71e2e014ff6f",
+    "index": 79,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.010704073661865413
+  },
+  {
+    "object_id": "02958343/8590a6c8270375e34b5a812ecf553410",
+    "index": 46,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.008182985195507616
+  },
+  {
+    "object_id": "02958343/dfce5b313bebfba3ef8e28849949a11a",
+    "index": 85,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.009204510986148865
+  },
+  {
+    "object_id": "02958343/a77879318434261612725caceb9cca76",
+    "index": 58,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.009474168312445618
+  },
+  {
+    "object_id": "02958343/ad6cc6e829ff73c3f9d5944305b0eb4",
+    "index": 62,
+    "reason": "Prespecified unchanged8-object E6 cohort, selected before current scores; includes ordinary/wheel examples, tall large-wheel vehicle and elongated truck",
+    "mean_across_seed_CD_L1": 0.009768433409461064
+  },
+  {
+    "object_id": "02958343/42147d774e08199564c7d8ebbbb68f5",
+    "index": 23,
+    "reason": "Best mean per-carCD across3 trained seeds; explicitly score-selected",
+    "mean_across_seed_CD_L1": 0.007260690354223373
+  },
+  {
+    "object_id": "02958343/e873a7d7af3a60fb1bfd326f1d3edab2",
+    "index": 90,
+    "reason": "Worst mean per-carCD across3 trained seeds; explicitly score-selected",
+    "mean_across_seed_CD_L1": 0.016826898263341623
+  },
+  {
+    "object_id": "02958343/e8693713c4cd85624c90f2ddc14dc59b",
+    "index": 89,
+    "reason": "Median mean per-carCD across3 trained seeds; explicitly score-selected",
+    "mean_across_seed_CD_L1": 0.009402688279059762
+  }
+]

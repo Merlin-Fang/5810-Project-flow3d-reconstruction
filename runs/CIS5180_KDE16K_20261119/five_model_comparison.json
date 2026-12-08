@@ -1,0 +1,98 @@
+{
+  "models": [
+    {
+      "model": "KDE16K",
+      "n_training_seeds": 0,
+      "training_seed_sample_SD_CD_L1": null,
+      "chamfer_l1": 0.02762599814272536,
+      "chamfer_l2": 0.0017518681249454437,
+      "prediction_to_target": 0.02695113549721251,
+      "target_to_prediction": 0.028300860788238208,
+      "coverage_002": 0.6324005126953125,
+      "coverage_004": 0.7763861083984375,
+      "missing_coverage_002": 0.40025545219074443,
+      "lower_coverage_002": 0.43794926914566673,
+      "mean_CPU_fit_and_sampling_seconds": 0.002832503558602184
+    },
+    {
+      "model": "Historical Vanilla FM16K",
+      "n_training_seeds": 1,
+      "chamfer_l1": 0.012795349548196049,
+      "chamfer_l2": 0.00030919452281995464,
+      "prediction_to_target": 0.0162385966562608,
+      "target_to_prediction": 0.009352102440131295,
+      "coverage_002": 0.966470947265625,
+      "missing_coverage_002": 0.966317400453558,
+      "lower_coverage_002": 0.9428837817485903,
+      "training_seed_sample_SD_CD_L1": null,
+      "trainable_active_parameters": 880323,
+      "inference_active_parameters": 880323,
+      "published_B1_seconds": 0.060925450248178095,
+      "training_wall_minutes_per_seed": 48.81216666666667,
+      "pair_presentations_per_seed": 240000
+    },
+    {
+      "model": "PCN-CVAE16K (prior2026)",
+      "n_training_seeds": 3,
+      "chamfer_l1": 0.009884490178389748,
+      "chamfer_l2": 0.00018731981119509528,
+      "prediction_to_target": 0.010461192016166375,
+      "target_to_prediction": 0.009307788340613122,
+      "coverage_002": 0.9358266194661459,
+      "missing_coverage_002": 0.9112795151903433,
+      "lower_coverage_002": 0.96861718827912,
+      "training_seed_sample_SD_CD_L1": 2.0597468111935e-05,
+      "trainable_active_parameters": 8633603,
+      "inference_active_parameters": 7254659,
+      "published_B1_seconds": 0.0029811419057659805,
+      "training_wall_minutes_per_seed": 50.19251090553072,
+      "pair_presentations_per_seed": 240000
+    },
+    {
+      "model": "DET PCN16K",
+      "n_training_seeds": 3,
+      "chamfer_l1": 0.008958315130482663,
+      "chamfer_l2": 0.00013552816022116475,
+      "prediction_to_target": 0.00948613417968467,
+      "target_to_prediction": 0.008430496081280657,
+      "coverage_002": 0.9586844889322915,
+      "missing_coverage_002": 0.9441725628194817,
+      "lower_coverage_002": 0.983013038482448,
+      "training_seed_sample_SD_CD_L1": 9.905394094612596e-06,
+      "trainable_active_parameters": 7024963,
+      "inference_active_parameters": 7024963,
+      "published_B1_seconds": 0.00265507811990877,
+      "training_wall_minutes_per_seed": 30.995746542523715,
+      "pair_presentations_per_seed": 240000
+    },
+    {
+      "model": "FM2048 + RFNet16K",
+      "n_training_seeds": 1,
+      "chamfer_l1": 0.0086996010225542,
+      "chamfer_l2": 0.00012492820404933402,
+      "prediction_to_target": 0.008498716348738286,
+      "target_to_prediction": 0.008900485696370109,
+      "coverage_002": 0.9492803955078125,
+      "missing_coverage_002": 0.9251231256337283,
+      "lower_coverage_002": 0.9768101864393618,
+      "training_seed_sample_SD_CD_L1": null,
+      "trainable_active_parameters": 9990234,
+      "inference_active_parameters": 9990234,
+      "published_B1_seconds": 0.15512398274382577,
+      "training_wall_minutes_per_seed": 1200.0,
+      "pair_presentations_per_seed": 2400000
+    }
+  ],
+  "cohort": 100,
+  "output_points": 16384,
+  "reference_points": 16384,
+  "statistical_policy": "Neural n3: mean and sampleSD across independent training seeds; n1 no training-family SD; KDE no neural training,onefixed2026 draw. Do not treat inference draws/cars as independent trained models.",
+  "sources": {
+    "KDE": "runs/CIS5180_KDE16K_20261119/summary.json",
+    "neural_models": "runs/CIS5180_CVAE_ablations_20261119/analysis_audit_20261119/integrated_model_summary.json"
+  },
+  "source_sha256": {
+    "KDE": "3ae45d03f2ecd5241f1a4d0320ff13e6de973db159b3ab6e47bfb7e72b3b1a08",
+    "neural_models": "862578fbacdf47ac657f4ecda3c9e6e42063676e41ab8df17633f9efb096d453"
+  }
+}

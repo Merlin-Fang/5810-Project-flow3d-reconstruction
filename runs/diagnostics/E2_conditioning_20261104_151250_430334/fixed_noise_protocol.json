@@ -1,0 +1,10 @@
+{
+  "reference_object": "02958343/1166b049a7230db9f50f5d46dfed0533",
+  "seed": 2026,
+  "key": [
+    0,
+    3642097927
+  ],
+  "gaussian_flat_values_identical_across_models": true,
+  "euler_steps": 50
+}

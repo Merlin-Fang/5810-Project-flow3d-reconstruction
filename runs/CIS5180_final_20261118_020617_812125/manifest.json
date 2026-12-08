@@ -1,0 +1,69 @@
+{
+  "UTC": "2026-11-18T07:06:17Z",
+  "local_time": "2026-11-18T02:06:17.819836-05:00",
+  "root": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125",
+  "launch_source_hashes": {
+    "experiments/cis5180_final/__init__.py": "ede356b158f2b1b03c17da0f24fb20a927467088bf9a0b8364c094226561c7eb",
+    "experiments/cis5180_final/common.py": "845dc6db68c70be1f92a8e8566deb8fe3f6fec70723c79badb5c18fd3fe4bad2",
+    "experiments/cis5180_final/control.py": "45f4d2870523c5f4e684e76fbc772a6e4000b6206727a4a682c125708dfa94f0",
+    "experiments/cis5180_final/prepare.py": "820b357fcc2132e2cdb82ca0b54e235958ebee9a60c09e726ff2cc47b2f985c5",
+    "experiments/cis5180_final/worker.py": "743b55dd6e218f9bd69d7cda3c3cd53b7d33cf05c406e964dcc0f20852352edc"
+  },
+  "verified_kernel_sources": 43,
+  "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+  "training_pairs": 45416,
+  "validation_cars": 100,
+  "free_disk_GiB": 70.92870712280273,
+  "estimated_disk_reservation_GiB": 40,
+  "routes": {
+    "cvae": {
+      "GPU": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "updates_per_seed": 60000,
+      "batch": 4
+    },
+    "fm_rfnet": {
+      "GPU": 3,
+      "seeds": [
+        0
+      ],
+      "FM_updates": 60000,
+      "FM_batch": 32,
+      "cache_trials": 2,
+      "RFNet_updates": 120000,
+      "RFNet_batch": 4
+    }
+  },
+  "compiler_flags": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false",
+  "checkpoint_every": 1000,
+  "early_stopping": false,
+  "max_retries_per_stage": 2,
+  "hard_failures_not_retried": true,
+  "best_FM_rule": "Minimum scheduled full100car seed2026 CD-L1 vsFPS2048, eligible updates>=7500, earliest wins ties; select only after successful60000 budget completion",
+  "validation_reference": {
+    "cvae": "GT16384",
+    "fm": "FPS2048",
+    "rfnet": "GT16384"
+  },
+  "coverage_thresholds_native_units": [
+    0.01,
+    0.02
+  ],
+  "final_evaluation_noise_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "resume": "Immutable complete Orbax checkpoint receipts; full optimizer/RNG/cursor restored; uncommitted checkpoint/cache writes excluded",
+  "initial_ETA_hours": {
+    "cvae_three_seeds": 2.5,
+    "fm_seed0_training": 2.62,
+    "two_trial_cache": 1.62,
+    "RFNet_training": 15.0,
+    "fm_route_total_with_overhead": 20.0
+  }
+}

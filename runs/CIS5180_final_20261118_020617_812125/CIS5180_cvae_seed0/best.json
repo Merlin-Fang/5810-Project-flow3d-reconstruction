@@ -1,0 +1,104 @@
+{
+  "checkpoint": {
+    "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0/checkpoints/update_00050000",
+    "updates": 50000,
+    "presentations": 200000,
+    "model_sha256": "9fcbcf16fd31922153151260699f109b796a38af64e9cf948738e6cd8421de6f",
+    "optimizer_sha256": "fede31449714e58f5fcf70573202dddbda6cc858fb4dda9d7bf4f471aa17ba72",
+    "config_sha256": "acd26d2f83f2f1b13ff12edbeb3af1785441361d79afbf1f94df6ccc103fdbb4",
+    "cursor": {
+      "pair_presentations": 200000,
+      "epoch": 4,
+      "within_epoch_offset": 18336,
+      "pair_count": 45416,
+      "next_source_rows": [
+        26559,
+        4135,
+        41322,
+        24414
+      ],
+      "seed": 0,
+      "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+      "source_cache_sha256": null
+    },
+    "training_key": [
+      1413002484,
+      2416200996
+    ],
+    "save_seconds": 0.822452035965398
+  },
+  "validation": {
+    "model": "cvae",
+    "updates": 50000,
+    "seed": 2026,
+    "n_objects": 100,
+    "reference_points": 16384,
+    "output_points": 16384,
+    "mean_CD_L1": 0.009890419957162,
+    "mean_CD_L2": 0.00018561141236899138,
+    "prediction_to_target": 0.010516596021974104,
+    "target_to_prediction": 0.009264243892349897,
+    "coverage_GT_within_001": 0.717969970703125,
+    "coverage_GT_within_002": 0.9384088134765625,
+    "coordinate_min": -0.48286283016204834,
+    "coordinate_max": 0.47854098677635193,
+    "metric": "canonical half-symmetric unsquared CD-L1 / squared CD-L2, native units",
+    "prior_only_primary": true,
+    "no_best_of_K": true,
+    "wall_seconds": 12.587967972969636,
+    "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_cvae_seed0/validation/update_00050000_seed_2026",
+    "mean_posterior_CD_L1": 0.00876254118914322,
+    "mean_KL_nats": 2.9356740486621855,
+    "active_KL_dimensions": 22,
+    "active_posterior_mean_units": 2,
+    "latent_sensitivity_first8": [
+      {
+        "object_id": "02958343/1166b049a7230db9f50f5d46dfed0533",
+        "indexed_RMS": 0.004720664583146572,
+        "sample_pair_CD_L1": 0.004971758574611027
+      },
+      {
+        "object_id": "02958343/12b494b1f89c06cf57b12b3e181ee3fd",
+        "indexed_RMS": 0.001844208687543869,
+        "sample_pair_CD_L1": 0.0028557081300684454
+      },
+      {
+        "object_id": "02958343/1568c41e013b0900fc82e75321e09f82",
+        "indexed_RMS": 0.015528267249464989,
+        "sample_pair_CD_L1": 0.007319358074934541
+      },
+      {
+        "object_id": "02958343/164f9c44717d6cf1dc6ccb06c589ae6a",
+        "indexed_RMS": 0.0038370315451174974,
+        "sample_pair_CD_L1": 0.004509031066812934
+      },
+      {
+        "object_id": "02958343/167ec61fc29df46460593c98e3e63028",
+        "indexed_RMS": 0.003689323551952839,
+        "sample_pair_CD_L1": 0.005177890647178483
+      },
+      {
+        "object_id": "02958343/16b8c04d29bb4c36b11647ffa4306609",
+        "indexed_RMS": 0.006674573756754398,
+        "sample_pair_CD_L1": 0.004654260666226078
+      },
+      {
+        "object_id": "02958343/23c84c3c7a1307966a34aa94ca8a3355",
+        "indexed_RMS": 0.009963061660528183,
+        "sample_pair_CD_L1": 0.006167106910976708
+      },
+      {
+        "object_id": "02958343/245f95be9ba8d0a59eee05dc567338ff",
+        "indexed_RMS": 0.003926450852304697,
+        "sample_pair_CD_L1": 0.005101394068469359
+      }
+    ],
+    "latent_sensitivity_caveat": "Decoder response is not proof of useful geometric uncertainty or absence of collapse",
+    "trend": {
+      "classification": "still_changing",
+      "criterion": "Last3 scheduled100car fixed-seed scores; relative range<=1% plateau, last>bestprevious*1.02 deterioration; descriptive only, no early stopping",
+      "relative_recent_range": 0.03335223515664053
+    }
+  },
+  "selection": "Lowest scheduled full100car seed2026 canonicalCD-L1; earliest checkpoint wins exact ties"
+}

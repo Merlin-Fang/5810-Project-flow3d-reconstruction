@@ -1,0 +1,390 @@
+{
+  "columns": [
+    "Partial",
+    "GT16K",
+    "KDE16K",
+    "CVAE16K",
+    "FM2048 + RFNet16K"
+  ],
+  "objects": [
+    {
+      "figure": "five_column_comparison",
+      "index": 99,
+      "object_id": "02958343/f8396813f9b4a1db40171a0815622f3f",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.8474250435829163,
+          -0.20924493670463562,
+          -0.14719383418560028
+        ],
+        [
+          0.8532876968383789,
+          0.24690687656402588,
+          0.15736792981624603
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison",
+      "index": 93,
+      "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.4722100794315338,
+          -0.3313407599925995,
+          -0.4823549687862396
+        ],
+        [
+          0.5716288089752197,
+          0.3064633309841156,
+          0.46119365096092224
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison",
+      "index": 79,
+      "object_id": "02958343/da1219003ad3d14abecf71e2e014ff6f",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.6716572642326355,
+          -0.3517875671386719,
+          -0.3069325089454651
+        ],
+        [
+          0.7007797360420227,
+          0.34676072001457214,
+          0.23975956439971924
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison",
+      "index": 85,
+      "object_id": "02958343/dfce5b313bebfba3ef8e28849949a11a",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.793251633644104,
+          -0.2051556259393692,
+          -0.3250349760055542
+        ],
+        [
+          0.7750506401062012,
+          0.232489675283432,
+          0.36680153012275696
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison_part1",
+      "index": 99,
+      "object_id": "02958343/f8396813f9b4a1db40171a0815622f3f",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.8474250435829163,
+          -0.20924493670463562,
+          -0.14719383418560028
+        ],
+        [
+          0.8532876968383789,
+          0.24690687656402588,
+          0.15736792981624603
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison_part1",
+      "index": 93,
+      "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.4722100794315338,
+          -0.3313407599925995,
+          -0.4823549687862396
+        ],
+        [
+          0.5716288089752197,
+          0.3064633309841156,
+          0.46119365096092224
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison_part2",
+      "index": 79,
+      "object_id": "02958343/da1219003ad3d14abecf71e2e014ff6f",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.6716572642326355,
+          -0.3517875671386719,
+          -0.3069325089454651
+        ],
+        [
+          0.7007797360420227,
+          0.34676072001457214,
+          0.23975956439971924
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "five_column_comparison_part2",
+      "index": 85,
+      "object_id": "02958343/dfce5b313bebfba3ef8e28849949a11a",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.793251633644104,
+          -0.2051556259393692,
+          -0.3250349760055542
+        ],
+        [
+          0.7750506401062012,
+          0.232489675283432,
+          0.36680153012275696
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "individual/099_f8396813f9b4a1db40171a0815622f3f",
+      "index": 99,
+      "object_id": "02958343/f8396813f9b4a1db40171a0815622f3f",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.8474250435829163,
+          -0.20924493670463562,
+          -0.14719383418560028
+        ],
+        [
+          0.8532876968383789,
+          0.24690687656402588,
+          0.15736792981624603
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "individual/093_ed81be0e17b21870190e80dd9479ffb6",
+      "index": 93,
+      "object_id": "02958343/ed81be0e17b21870190e80dd9479ffb6",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.4722100794315338,
+          -0.3313407599925995,
+          -0.4823549687862396
+        ],
+        [
+          0.5716288089752197,
+          0.3064633309841156,
+          0.46119365096092224
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "individual/079_da1219003ad3d14abecf71e2e014ff6f",
+      "index": 79,
+      "object_id": "02958343/da1219003ad3d14abecf71e2e014ff6f",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.6716572642326355,
+          -0.3517875671386719,
+          -0.3069325089454651
+        ],
+        [
+          0.7007797360420227,
+          0.34676072001457214,
+          0.23975956439971924
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    },
+    {
+      "figure": "individual/085_dfce5b313bebfba3ef8e28849949a11a",
+      "index": 85,
+      "object_id": "02958343/dfce5b313bebfba3ef8e28849949a11a",
+      "role": "exact historical representative, unchanged selection",
+      "native_bounds": [
+        [
+          -0.793251633644104,
+          -0.2051556259393692,
+          -0.3250349760055542
+        ],
+        [
+          0.7750506401062012,
+          0.232489675283432,
+          0.36680153012275696
+        ]
+      ],
+      "cameras": [
+        [
+          20,
+          -55
+        ],
+        [
+          0,
+          -90
+        ]
+      ]
+    }
+  ],
+  "shared_bounds": "Union of all five displayed native clouds, margin4% >=.012; same equal physical axis scale/zoom1.2; no independent KDE crop/rescale",
+  "all_points_shown": true,
+  "coordinate_alignment": false,
+  "coordinate_clipping": false,
+  "height_color_scale": [
+    -0.2,
+    0.35
+  ],
+  "marker_area": 0.65,
+  "alpha": 0.95,
+  "axes": "plotX,Z,Y; nativeYup",
+  "cameras": [
+    [
+      20,
+      -55
+    ],
+    [
+      0,
+      -90
+    ]
+  ],
+  "source_renderer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_CVAE16K_three_seed_evaluation_20261118_164430/figures.py",
+  "source_sha256": "a74bdd4a74741ebf028aff573bcd006d08d984f8dae13912eb0553ea8fcb2718",
+  "original_final_renderer_sha256": "f87d82df9d393554554a55c0ed8768d414e09fea1586fafac0aeb236b04b4307",
+  "original_historical_ids": true,
+  "display_checkpoints": {
+    "CVAE": "seed0/update_00050000",
+    "FM": "seed0/update_00050000",
+    "RFNet": "seed0/update_00120000"
+  },
+  "FM_sampler": "Euler50",
+  "figures": [
+    "figures/five_column_comparison.png",
+    "figures/five_column_comparison_part1.png",
+    "figures/five_column_comparison_part2.png",
+    "figures/individual/099_f8396813f9b4a1db40171a0815622f3f.png",
+    "figures/individual/093_ed81be0e17b21870190e80dd9479ffb6.png",
+    "figures/individual/079_da1219003ad3d14abecf71e2e014ff6f.png",
+    "figures/individual/085_dfce5b313bebfba3ef8e28849949a11a.png",
+    "figures/aggregate_CD_L1.png"
+  ],
+  "no_neural_inference": true,
+  "all_PNGs_have_matching_PDF": true
+}

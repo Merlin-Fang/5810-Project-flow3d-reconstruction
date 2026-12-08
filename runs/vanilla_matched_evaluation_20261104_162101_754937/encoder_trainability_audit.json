@@ -1,0 +1,3672 @@
+[
+  {
+    "model": "capacity",
+    "best_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/car_fm_capacity_baseline_20261011_174741_628752/checkpoints/best/60000",
+    "compared_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/car_fm_capacity_baseline_20261011_174741_628752/checkpoints/rolling/45000",
+    "trainable_total_parameters": 880323,
+    "encoder_trainable_parameters": 447744,
+    "encoder_state_leaves": 52,
+    "encoder_changed_leaves_45k_to_60k": 52,
+    "encoder_l2_change_45k_to_60k": 0.9864083706518555,
+    "encoder_max_abs_change_45k_to_60k": 0.017375136725604534,
+    "encoder_optimizer_moment_arrays": 104,
+    "encoder_nonzero_moment_arrays": 104,
+    "encoder_optimizer_moment_l2": 0.010434452021142676,
+    "optimizer_saved_step": 60000,
+    "optimizer_restore_error": null,
+    "frozen_geometry_equals_common_checkpoint": null,
+    "encoder_moment_details": [
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00026499287923797965,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0036507733166217804,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 0.0003580361953936517,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.004292341880500317,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 0.0001423935464117676,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 0.0016195541247725487,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00018046540208160877,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.0020501138642430305,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0004604512650985271,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0003503589832689613,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00017703227058518678,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00018917226407211274,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 2.7289452191325836e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 0.0008322359062731266,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 8.193647227017209e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0011207254137843847,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 7.85558731877245e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.00108454586006701,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 4.536756023298949e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 0.0005650014500133693,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 7.43761338526383e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.0008187534403987229,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 9.544064232613891e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.000120346769108437,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.714958388125524e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.882321056560613e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 8.400234946748242e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 0.00013306816981639713,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.744045534403995e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.00046048485091887414,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 4.229538899380714e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.0004650054615922272,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 2.1277019186527468e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 0.0002667449589353055,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.6747522244695574e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.00040299116517417133,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.199151953798719e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.424119833856821e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.345005123061128e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.6638625058694743e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 5.426409188657999e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 0.0002925851149484515,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.005269948393106461,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          128
+        ],
+        "l2": 0.0007390413084067404,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0003976553271058947,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0004188322345726192,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0003982305061072111,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.004840583074837923,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0011370067950338125,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0033419260289520025,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 5.509168943262921e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 3.927850684704026e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.346406577340531e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 2.202433279308025e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 2.4977785528790264e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 3.138338797725737e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 2.842626756205391e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 3.8376097677428334e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.870592272889553e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 7.196615001703321e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.402022912268876e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.710562452852173e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.390606716559887e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.313721456763233e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.2403278049077926e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 6.202113240760809e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2660560599897508e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 2.3614605026978097e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.6147509995789733e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 2.4007258048186486e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 3.276372062543942e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 5.932298208222164e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.1368510577369761e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 1.7220726533651032e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.0783127158429124e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.022169892119564e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.1243040921633565e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 8.822573782651943e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 2.614455041349828e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.33772299903967e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.6388475848904136e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 4.0516830779324664e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 2.7760271859023078e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 4.4645503294304945e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 8.497567094423175e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 1.6692721871436333e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.58330867808354e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 4.23454089570896e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.541263282613727e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.852403812094508e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.1394811760823131e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.113349495402872e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 2.2249795339490674e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 9.756494137036498e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.288337368052453e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          128
+        ],
+        "l2": 7.454903538928193e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.922897692769766e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.565099800402095e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.996460975486116e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 8.11617610452231e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.361735475162277e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 3.228532250432181e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 5.713529692766284e-13,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.5446621759451773e-10,
+        "nonzero": true
+      }
+    ],
+    "historical_packages": {
+      "jax": "0.10.1",
+      "jaxlib": "0.10.1",
+      "flax": "0.12.7",
+      "optax": "0.2.8",
+      "orbax-checkpoint": "0.11.40",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "ml-collections": "1.1.0"
+    },
+    "archived_trainer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/car_fm_capacity_baseline_20261011_174741_628752/code/src/flow3d/training/trainer.py",
+    "status": "VERIFIED"
+  },
+  {
+    "model": "wider",
+    "best_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/car_fm_wider_20261011_192922_218282/checkpoints/best/60000",
+    "compared_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/car_fm_wider_20261011_192922_218282/checkpoints/rolling/45000",
+    "trainable_total_parameters": 1815875,
+    "encoder_trainable_parameters": 958144,
+    "encoder_state_leaves": 52,
+    "encoder_changed_leaves_45k_to_60k": 52,
+    "encoder_l2_change_45k_to_60k": 1.2890900502793654,
+    "encoder_max_abs_change_45k_to_60k": 0.020341455936431885,
+    "encoder_optimizer_moment_arrays": 104,
+    "encoder_nonzero_moment_arrays": 104,
+    "encoder_optimizer_moment_l2": 0.010356882366322508,
+    "optimizer_saved_step": 60000,
+    "optimizer_restore_error": null,
+    "frozen_geometry_equals_common_checkpoint": null,
+    "encoder_moment_details": [
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.00026085739955306053,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          192
+        ],
+        "l2": 0.003952451981604099,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          576
+        ],
+        "l2": 0.00029903737595304847,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          576
+        ],
+        "l2": 0.004626788664609194,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 0.00013359796139411628,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          384
+        ],
+        "l2": 0.0018398333340883255,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.00017541079432703555,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          384,
+          192
+        ],
+        "l2": 0.002410807879641652,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.0003263369435444474,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.0004076000477652997,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.0001840390032157302,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.00016826618229970336,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 6.901263259351254e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 0.0016741735162213445,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 7.337847637245432e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          192
+        ],
+        "l2": 0.0012255660258233547,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          576
+        ],
+        "l2": 8.307257667183876e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          576
+        ],
+        "l2": 0.0015662785153836012,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 4.210292172501795e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          384
+        ],
+        "l2": 0.000629760033916682,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 7.083872333168983e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          384,
+          192
+        ],
+        "l2": 0.0008907951996661723,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 8.61098596942611e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.00014088851457927376,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 5.2491035603452474e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 4.9237340135732666e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.6699561456334777e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 0.0004243527655489743,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.3019437978509814e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          192
+        ],
+        "l2": 0.00047890699352137744,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          576
+        ],
+        "l2": 3.3608535886742175e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          576
+        ],
+        "l2": 0.0004181051626801491,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.8179876860813238e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          384
+        ],
+        "l2": 0.0002639455196913332,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.298355295555666e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          384,
+          192
+        ],
+        "l2": 0.00037985798553563654,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.861812365357764e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.469385046628304e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 2.3393757146550342e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 2.2064243239583448e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.2745867934427224e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 0.0006993637653067708,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.00322352210059762,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          192
+        ],
+        "l2": 0.0007068603299558163,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.0003681927337311208,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 0.00034015244455076754,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00034301672712899745,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          128
+        ],
+        "l2": 0.005026082042604685,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0011637305142357945,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0036499586421996355,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.001122541310906e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 1.7515936633571982e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 8.37533491448994e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          192
+        ],
+        "l2": 1.6006781606847653e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          576
+        ],
+        "l2": 1.4967183403769013e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          576
+        ],
+        "l2": 2.2711562905897154e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.641597613399881e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          384
+        ],
+        "l2": 2.9581653393506713e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 4.066268388669414e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          384,
+          192
+        ],
+        "l2": 6.146828468445165e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 1.851268507380155e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 1.9541441531600867e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.222383426759734e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.881404708749869e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 3.116559454952039e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 6.634398346250237e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 6.678414710137304e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          192
+        ],
+        "l2": 1.4607968523705495e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          576
+        ],
+        "l2": 1.1685358458635164e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          576
+        ],
+        "l2": 3.0075932500039926e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.8244851185400535e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          384
+        ],
+        "l2": 3.6489147703377967e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 5.80036241260018e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          384,
+          192
+        ],
+        "l2": 1.1747349049073819e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.199310327772764e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 5.685101811536697e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.0060529621067644e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 4.056683433617536e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 4.859165958492895e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 6.130116503300087e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 1.3443356428055608e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          192
+        ],
+        "l2": 3.448676011430507e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          576
+        ],
+        "l2": 1.6228188792766218e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          576
+        ],
+        "l2": 2.6118920359863296e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 3.4800176629268265e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          384
+        ],
+        "l2": 7.709904714658933e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 1.3389999109492123e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          384,
+          192
+        ],
+        "l2": 2.2642623775936954e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.78403486323009e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 3.060448561242879e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 4.722469082452108e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 7.561342107997859e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.1865068927363609e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 4.906031563223223e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 2.0647614292101935e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          192
+        ],
+        "l2": 4.1875995293594315e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 1.6409521208515798e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          192
+        ],
+        "l2": 2.637787019921234e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.604110136417148e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          128
+        ],
+        "l2": 5.87403974350309e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.4846445891598705e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 3.576128165150294e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 5.0724639766297486e-11,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          192,
+          32
+        ],
+        "l2": 1.2178892339065328e-09,
+        "nonzero": true
+      }
+    ],
+    "historical_packages": {
+      "jax": "0.10.1",
+      "jaxlib": "0.10.1",
+      "flax": "0.12.7",
+      "optax": "0.2.8",
+      "orbax-checkpoint": "0.11.40",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "ml-collections": "1.1.0"
+    },
+    "archived_trainer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/car_fm_wider_20261011_192922_218282/code/src/flow3d/training/trainer.py",
+    "status": "VERIFIED"
+  },
+  {
+    "model": "E1.1",
+    "best_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E1.1_set_pool_20261103_234649_092615/checkpoints/best/45000",
+    "compared_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E1.1_set_pool_20261103_234649_092615/checkpoints/rolling/60000",
+    "trainable_total_parameters": 930115,
+    "encoder_trainable_parameters": 447744,
+    "encoder_state_leaves": 52,
+    "encoder_changed_leaves_45k_to_60k": 52,
+    "encoder_l2_change_45k_to_60k": 0.9083979991342006,
+    "encoder_max_abs_change_45k_to_60k": 0.015671133995056152,
+    "encoder_optimizer_moment_arrays": 104,
+    "encoder_nonzero_moment_arrays": 104,
+    "encoder_optimizer_moment_l2": 0.0029202138556746852,
+    "optimizer_saved_step": 45000,
+    "optimizer_restore_error": null,
+    "frozen_geometry_equals_common_checkpoint": null,
+    "encoder_moment_details": [
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.5241399018559605e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0006010882207192481,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 5.490761759574525e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.0009537093574181199,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 2.5384522814420052e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 0.00032869281130842865,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.589850191725418e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.0003775727527681738,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 8.039634121814743e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00010606248542899266,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.358071990078315e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.408300810609944e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 3.776866378757404e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 0.0004638780956156552,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2663963389059063e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.00020003969257231802,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.2391359632601961e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.0001479054772062227,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 6.398227014869917e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 7.401635230053216e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2429477465047967e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.00016082858201116323,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2274118489585817e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.144875477621099e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.5588988036324736e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.076242698327405e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.2886746958429285e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 4.376566266728332e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.226118330232566e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 8.336512837558985e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 5.7250481404480524e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 6.225796096259728e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 3.553087253749254e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 4.071029252372682e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.265370302571682e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 7.69826874602586e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.326752554741688e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.747081897628959e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.162744062341517e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.187619197182357e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 4.3542971184251655e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 4.770570376422256e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0007462998619303107,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          128
+        ],
+        "l2": 0.0001991145545616746,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00013415366993285716,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00012879369023721665,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00014202017337083817,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0015916313277557492,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0006773941568098962,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0017337113386020064,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 2.606665772120209e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 5.5796501641225404e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.52758232729866e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 3.2367140079259116e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 4.3849009756513624e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 6.840886044301442e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 5.128935054443673e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 9.657172483912291e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.8932574376058255e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 1.4587303098778648e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 8.475598889390312e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.3097846363052668e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.5045429790916387e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.8951464397787277e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.367086222003877e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.2532782420748845e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.3358681938413497e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 5.160705640605556e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.3895435913013898e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 2.933112952518968e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 3.4003397320070405e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 7.990835548810082e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2860480458343204e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 4.3418211248535954e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.800027571441376e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.5861488506251362e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.464131009296324e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.1598841886950595e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 8.870119807928567e-13,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.0084295204437765e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.168790230212437e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 7.305659188716618e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 2.7311491956893974e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 4.219447902187312e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 1.0354449936356147e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 2.4050261782093685e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.138582171935411e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 1.033054175536563e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.981870111413599e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.0914893695287446e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.3209824900606293e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.9004809665167386e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 4.8898149418441506e-11,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.0432201236199035e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.5288258509826846e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          128
+        ],
+        "l2": 3.1388992738357047e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.4711910978348897e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.6320788037992315e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.71447845534567e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 6.25734082859708e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.0614027057017665e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 2.6187169623881346e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 2.593398891091118e-16,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.0583512351550715e-14,
+        "nonzero": true
+      }
+    ],
+    "historical_packages": {
+      "jax": "0.10.1",
+      "jaxlib": "0.10.1",
+      "flax": "0.12.7",
+      "optax": "0.2.8",
+      "orbax-checkpoint": "0.11.40",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "ml-collections": "1.1.0"
+    },
+    "archived_trainer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E1.1_set_pool_20261103_234649_092615/code/src/flow3d/training/trainer.py",
+    "status": "VERIFIED"
+  },
+  {
+    "model": "E1.2",
+    "best_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E1.2_slice_attention_20261103_234649_112148/checkpoints/best/45000",
+    "compared_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E1.2_slice_attention_20261103_234649_112148/checkpoints/rolling/60000",
+    "trainable_total_parameters": 1016931,
+    "encoder_trainable_parameters": 447744,
+    "encoder_state_leaves": 52,
+    "encoder_changed_leaves_45k_to_60k": 52,
+    "encoder_l2_change_45k_to_60k": 0.9308341985696196,
+    "encoder_max_abs_change_45k_to_60k": 0.011079734191298485,
+    "encoder_optimizer_moment_arrays": 104,
+    "encoder_nonzero_moment_arrays": 104,
+    "encoder_optimizer_moment_l2": 0.004166943482812411,
+    "optimizer_saved_step": 45000,
+    "optimizer_restore_error": null,
+    "frozen_geometry_equals_common_checkpoint": null,
+    "encoder_moment_details": [
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 8.954903023550287e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.001135627506300807,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 0.00013227226736489683,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.0015342877013608813,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 4.387305671116337e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 0.00046884838957339525,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.622589014819823e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.0006883314345031977,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0001217486642417498,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00014871502935420722,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.715616473229602e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.670474638463929e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 5.699542725778883e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 0.0008064184803515673,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.6108455131179653e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0003914670378435403,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 2.8049989850842394e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.0003063235490117222,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 1.511029859102564e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 0.00016704807057976723,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.4634775400045328e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.00028347258921712637,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.376800668775104e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.0125434932415374e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.7645519619691186e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2667509508901276e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.065962464963377e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 3.013922651007306e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.2247414815647062e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.00014515382645186037,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.223452727572294e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 0.00011630942753981799,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 6.3785314523556735e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 7.07863291609101e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.218917441292433e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 0.00014145078603178263,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.3485559975379147e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 9.517138096271083e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.996389402047498e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.720178589603165e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 4.223257121793722e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 3.704807750182226e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0012486702762544155,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          128
+        ],
+        "l2": 0.00024038352421484888,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.00022364448523148894,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0002166922204196453,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0002099550620187074,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.0023250519298017025,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 0.0007778434664942324,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 0.002026862697675824,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.5615650994504904e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.365113035944887e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.690027566311983e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 9.386571946379263e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 1.6866225394096546e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 2.656889819263597e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 1.0941310968348716e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 2.101338338889036e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.4477540055679583e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 2.6438544864504365e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.961175968290263e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.445075040213851e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.4370408741324354e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.13701811194278e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 4.596532932055197e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=0), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 3.199005050191772e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.973465695887967e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 1.108914773340075e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 3.3671023746961737e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 7.748481323233136e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 9.725030780671773e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 2.3306128582589736e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.7389612800021723e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 8.37578753021262e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 5.340054620717183e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.355173276517689e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 1.4605281428714534e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.498023204429046e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 7.680146124101894e-13,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=1), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 8.155456865388544e-11,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.825253140441134e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 1.6722550455483542e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          384
+        ],
+        "l2": 5.636344169168694e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='attn'), DictKey(key='qkv'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          384
+        ],
+        "l2": 1.0814251716340095e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          256
+        ],
+        "l2": 1.9916458759983158e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          256
+        ],
+        "l2": 4.700295264115084e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 6.761254889298129e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='ffn2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          256,
+          128
+        ],
+        "l2": 2.2788542608509488e-08,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 7.275742230916649e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm1'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 9.92247284337111e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.662547127219028e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='norm2'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 8.768954451454647e-10,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 1.2387615889661308e-12,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='blocks'), DictKey(key=2), DictKey(key='slice_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.970354768232596e-09,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.503273183014244e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='input_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          3,
+          128
+        ],
+        "l2": 5.48084187812492e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 2.468690070145385e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.341714259226137e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 4.739903829431569e-07,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out1'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 1.1173943676112685e-05,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          128
+        ],
+        "l2": 3.3974770303757396e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='out2'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          128
+        ],
+        "l2": 2.184619233958074e-06,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+        "shape": [
+          32
+        ],
+        "l2": 5.732595108448569e-16,
+        "nonzero": true
+      },
+      {
+        "path": "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='encoder'), DictKey(key='token_proj'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+        "shape": [
+          128,
+          32
+        ],
+        "l2": 1.3920642253934662e-13,
+        "nonzero": true
+      }
+    ],
+    "historical_packages": {
+      "jax": "0.10.1",
+      "jaxlib": "0.10.1",
+      "flax": "0.12.7",
+      "optax": "0.2.8",
+      "orbax-checkpoint": "0.11.40",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "ml-collections": "1.1.0"
+    },
+    "archived_trainer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E1.2_slice_attention_20261103_234649_112148/code/src/flow3d/training/trainer.py",
+    "status": "VERIFIED"
+  },
+  {
+    "model": "E2.1",
+    "best_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E2.1_standard_patch_20261104_102130_848746/checkpoints/best/60000",
+    "compared_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E2.1_standard_patch_20261104_102130_848746/checkpoints/rolling/45000",
+    "trainable_total_parameters": 700883,
+    "encoder_trainable_parameters": 0,
+    "encoder_state_leaves": 52,
+    "encoder_changed_leaves_45k_to_60k": 0,
+    "encoder_l2_change_45k_to_60k": 0.0,
+    "encoder_max_abs_change_45k_to_60k": 0.0,
+    "encoder_optimizer_moment_arrays": 0,
+    "encoder_nonzero_moment_arrays": 0,
+    "encoder_optimizer_moment_l2": 0.0,
+    "optimizer_saved_step": 60000,
+    "optimizer_restore_error": null,
+    "frozen_geometry_equals_common_checkpoint": true,
+    "encoder_moment_details": [],
+    "historical_packages": {
+      "jax": "0.10.1",
+      "jaxlib": "0.10.1",
+      "flax": "0.12.7",
+      "optax": "0.2.8",
+      "orbax-checkpoint": "0.11.40",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "ml-collections": "1.1.0"
+    },
+    "archived_trainer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E2.1_standard_patch_20261104_102130_848746/code/src/flow3d/training/trainer.py",
+    "status": "VERIFIED"
+  },
+  {
+    "model": "E2.2",
+    "best_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E2.2_anchor_patch_20261104_102130_869500/checkpoints/best/60000",
+    "compared_checkpoint": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E2.2_anchor_patch_20261104_102130_869500/checkpoints/rolling/45000",
+    "trainable_total_parameters": 700883,
+    "encoder_trainable_parameters": 0,
+    "encoder_state_leaves": 52,
+    "encoder_changed_leaves_45k_to_60k": 0,
+    "encoder_l2_change_45k_to_60k": 0.0,
+    "encoder_max_abs_change_45k_to_60k": 0.0,
+    "encoder_optimizer_moment_arrays": 0,
+    "encoder_nonzero_moment_arrays": 0,
+    "encoder_optimizer_moment_l2": 0.0,
+    "optimizer_saved_step": 60000,
+    "optimizer_restore_error": null,
+    "frozen_geometry_equals_common_checkpoint": true,
+    "encoder_moment_details": [],
+    "historical_packages": {
+      "jax": "0.10.1",
+      "jaxlib": "0.10.1",
+      "flax": "0.12.7",
+      "optax": "0.2.8",
+      "orbax-checkpoint": "0.11.40",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "ml-collections": "1.1.0"
+    },
+    "archived_trainer": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/E2.2_anchor_patch_20261104_102130_869500/code/src/flow3d/training/trainer.py",
+    "status": "VERIFIED"
+  }
+]

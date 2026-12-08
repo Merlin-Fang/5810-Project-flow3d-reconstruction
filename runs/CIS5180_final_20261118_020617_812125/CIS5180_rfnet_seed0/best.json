@@ -1,0 +1,57 @@
+{
+  "checkpoint": {
+    "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/checkpoints/update_00120000",
+    "updates": 120000,
+    "presentations": 480000,
+    "model_sha256": "845aace6252774e331ebe7efd17e9609a979c01c160a51e7acb5e8fde50de2c9",
+    "optimizer_sha256": "8dac93fb4ee8430d4ce685344f3bbd63e66084e22e017cd6de654989b96eae0b",
+    "config_sha256": "685916e9bbd5d6aa8b6d5fbec028ab2732665c912534fca107a5601b392d52de",
+    "cursor": {
+      "pair_presentations": 480000,
+      "epoch": 5,
+      "within_epoch_offset": 25840,
+      "pair_count": 90832,
+      "next_source_rows": [
+        27090,
+        21713,
+        89707,
+        2904
+      ],
+      "seed": 0,
+      "data_fingerprint": "18f4b8f5821fc261a25bf7b947860a2e0a5aecc324bf2da6ae851c063a61b583",
+      "source_cache_sha256": "4e666239cd8c99d9458a27116845685ab54f4df835769cbc2c602f0c8eb26471"
+    },
+    "training_key": [
+      363460685,
+      3245540450
+    ],
+    "save_seconds": 4.403088935185224
+  },
+  "validation": {
+    "model": "rfnet",
+    "updates": 120000,
+    "seed": 2026,
+    "n_objects": 100,
+    "reference_points": 16384,
+    "output_points": 16384,
+    "mean_CD_L1": 0.008699673370121633,
+    "mean_CD_L2": 0.00012493020465826352,
+    "prediction_to_target": 0.008498722906976355,
+    "target_to_prediction": 0.00890062383326691,
+    "coverage_GT_within_001": 0.6795672607421875,
+    "coverage_GT_within_002": 0.9492779541015625,
+    "coordinate_min": -0.4773252308368683,
+    "coordinate_max": 0.4751274883747101,
+    "metric": "canonical half-symmetric unsquared CD-L1 / squared CD-L2, native units",
+    "prior_only_primary": true,
+    "no_best_of_K": true,
+    "wall_seconds": 20.209471930051222,
+    "path": "/scratch/merlinf/repos/5810-Project-flow3d-reconstruction/runs/CIS5180_final_20261118_020617_812125/CIS5180_rfnet_seed0/validation/update_00120000_seed_2026",
+    "trend": {
+      "classification": "plateauing",
+      "criterion": "Last3 scheduled100car fixed-seed scores; relative range<=1% plateau, last>bestprevious*1.02 deterioration; descriptive only, no early stopping",
+      "relative_recent_range": 0.007169296530539145
+    }
+  },
+  "selection": "Lowest scheduled full100car seed2026 canonicalCD-L1; earliest checkpoint wins exact ties"
+}

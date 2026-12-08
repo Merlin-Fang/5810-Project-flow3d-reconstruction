@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "E2_seeds": [
+    {
+      "training_seed": 0,
+      "status": "COMPLETE",
+      "completed_updates": 60000,
+      "presentations": 240000,
+      "training_pairs": 45416,
+      "checkpoints": 61,
+      "selected_update": 60000,
+      "initial_model_sha256": "a12d19cca65843755343db46e19024a50821e489defa95f41872345b8588be05",
+      "selected_model_sha256": "f88486249bc56b540cd5da31ca617cfa06046a8199975309a5cc66749fb7a60c",
+      "initialized_parameters": {
+        "encoder": 821504,
+        "condition_adapter": 65600,
+        "coarse_decoder": 5313536,
+        "folding_decoder": 824323,
+        "total_trainable": 7024963,
+        "inference_active": 7024963,
+        "dormant": 0
+      },
+      "config_sha256": "91f0f3f4cd59bccb4cb68346db7ad5f663ee38ca810a9c84717117aa90f547d3",
+      "resumptions": 0,
+      "finite_records": 60000,
+      "worker_wall_seconds": 1808.585433271015,
+      "loop_seconds": 1723.1168947413098,
+      "mean_update_seconds_excluding_first10": 0.028711869680919783,
+      "completion_UTC": "2026-11-19T07:14:42Z"
+    },
+    {
+      "training_seed": 1,
+      "status": "COMPLETE",
+      "completed_updates": 60000,
+      "presentations": 240000,
+      "training_pairs": 45416,
+      "checkpoints": 61,
+      "selected_update": 60000,
+      "initial_model_sha256": "420ca025bffaab684515b86a80088d9a2ffb447ee952386b627160784d423db4",
+      "selected_model_sha256": "020868ed3fb4cda9585bf02488eca7e1dd8654876eef0725cc46b0bc6264ab53",
+      "initialized_parameters": {
+        "encoder": 821504,
+        "condition_adapter": 65600,
+        "coarse_decoder": 5313536,
+        "folding_decoder": 824323,
+        "total_trainable": 7024963,
+        "inference_active": 7024963,
+        "dormant": 0
+      },
+      "config_sha256": "0d3281c498df88c3113ba1bb8d3570a77bb171eab795616e3983aa75034cb140",
+      "resumptions": 0,
+      "finite_records": 60000,
+      "worker_wall_seconds": 1811.4473788901232,
+      "loop_seconds": 1725.210987571394,
+      "mean_update_seconds_excluding_first10": 0.02874696579661514,
+      "completion_UTC": "2026-11-19T07:14:44Z"
+    },
+    {
+      "training_seed": 2,
+      "status": "COMPLETE",
+      "completed_updates": 60000,
+      "presentations": 240000,
+      "training_pairs": 45416,
+      "checkpoints": 61,
+      "selected_update": 60000,
+      "initial_model_sha256": "a4ec78acc5049df1e8ffea76072deff5fd30cbcef9c7c5f9b122caded3749cc5",
+      "selected_model_sha256": "f5c23d86c7f3db08bd96f48643bd93134e7ed78991cada432deced0d8639c979",
+      "initialized_parameters": {
+        "encoder": 821504,
+        "condition_adapter": 65600,
+        "coarse_decoder": 5313536,
+        "folding_decoder": 824323,
+        "total_trainable": 7024963,
+        "inference_active": 7024963,
+        "dormant": 0
+      },
+      "config_sha256": "29992eaa1de63d0270d192cc23e1794dd556e2f8fa64164f3367e477ce4b18a9",
+      "resumptions": 0,
+      "finite_records": 60000,
+      "worker_wall_seconds": 1959.201565493131,
+      "loop_seconds": 1874.3405720370356,
+      "mean_update_seconds_excluding_first10": 0.031232933745773673,
+      "completion_UTC": "2026-11-19T07:29:10Z"
+    }
+  ],
+  "E1": {
+    "status": "COMPLETE",
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "records_per_seed": 1800
+  },
+  "E3": {
+    "status": "COMPLETE",
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "records_per_seed": 300
+  },
+  "source_and_config_hashes_match_frozen_manifest": true,
+  "protocol_sha256": "ff573ddfbc0362a57c4d3b59ce1793081d478031f938992e709869d7ca937475",
+  "no_overnight_crashes_or_resumes": true,
+  "preparation_notes": [
+    {
+      "log": "runs/CIS5180_CVAE_ablations_20261119/evaluation_preflight.log",
+      "diagnosis": "Pre-launch smoke harness import path/cohort-index check corrected before final passing preflight; not a training failure."
+    },
+    {
+      "log": "runs/CIS5180_CVAE_ablations_20261119/evaluation_preflight_retry.log",
+      "diagnosis": "Pre-launch smoke harness import path/cohort-index check corrected before final passing preflight; not a training failure."
+    }
+  ],
+  "alternate_view_status": "Authorized skip: only released view0 exists",
+  "statistical_label_note": "Original MC_expected per_car_SD/median pool1600 car-draw rows. This audit reports cohort-draw SD and mean within-car draw SD separately.",
+  "no_training_started": true
+}

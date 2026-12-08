@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "dataset_path": "data/pcn/processed/cars_official_v1",
+  "target_cache": "runs/CIS5180_16K_readiness_20261117/data_fps2048",
+  "input_points": 2048,
+  "chamfer": {
+    "kind": "l1",
+    "query_tile": 512,
+    "reference_tile": 2048
+  },
+  "reproducibility": "same GPU model and software stack: exact fresh-process next update; independent seeds; deterministic ops plus validated scatter determinism expander",
+  "xla_flags": "--xla_gpu_deterministic_ops=true --xla_gpu_enable_scatter_determinism_expander=true --xla_gpu_enable_triton_gemm=false",
+  "cvae": {
+    "batch_size": 4,
+    "horizon": 60000,
+    "warmup": 100,
+    "learning_rate": 0.0001,
+    "end_learning_rate": 1e-05,
+    "latent": 64,
+    "kl_weight": 0.0001,
+    "kl_warmup": 6000,
+    "dense_weight": 1.0,
+    "monitor_every": 10000
+  },
+  "fm": {
+    "batch_size": 32,
+    "horizon": 60000,
+    "warmup": 500,
+    "learning_rate": 0.0001,
+    "end_learning_rate": 1e-05,
+    "output_points": 2048,
+    "euler_steps": 50,
+    "encoder_LR_ratio": 1.0,
+    "monitor_every": 10000
+  },
+  "rfnet": {
+    "batch_size": 4,
+    "horizon": 120000,
+    "warmup": 100,
+    "learning_rate": 0.0002,
+    "end_learning_rate": 2e-05,
+    "output_points": 16384,
+    "output_scale": 0.001,
+    "upsample_factor": 8,
+    "minimum_full_stage1_updates": 7500,
+    "monitor_every": 10000
+  }
+}
