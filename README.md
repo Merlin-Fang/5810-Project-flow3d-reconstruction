@@ -26,7 +26,7 @@ The common development-validation cohort consists of 100 cars, each evaluated us
 
 ![PCN-CVAE prior, training posterior, and coarse-to-dense folding decoder](assets/cvae_architecture.svg)
 
-**Deterministic PCN.** The control keeps the masked encoder and coarse-to-dense folding architecture. It replaces the sampled latent with a learned 64-dimensional feature of the observation. The decoder uses the same coarse and dense reconstruction losses. This comparison isolates what the stochastic latent contributes beyond the PCN-style geometry.
+**Deterministic PCN.** The control keeps the masked encoder and coarse-to-dense folding architecture. It replaces the sampled latent with a learned 64-dimensional feature of the observation. The decoder uses the same coarse and dense reconstruction losses. This control helps assess the contribution of stochastic latent modeling beyond PCN-style geometric decoding.
 
 **Conditional FM2048 + RFNet16K.** The partial encoder uses Transolver-style slicing attention [6], averaging the resulting tokens to condition a velocity field. Training pairs Gaussian points $x_0$ with randomly permuted 2,048-point targets $x_1$. At interpolation point $x_t=(1-t)x_0+t x_1$, the network regresses the velocity $x_1-x_0$ with mean squared error. At inference, 50 Euler steps generate a 2,048-point coarse shape.
 
@@ -48,7 +48,14 @@ The ± values are sample standard deviations across independent training-run mea
 
 ![Five-method development benchmark in native-coordinate CD-L1](assets/cd_l1.png)
 
-On the same RTX 6000 Ada, **CVAE used 7.255M active parameters and 2.98 ms** warm batch-one inference. **FM + RFNet used 9.990M and 155.12 ms.** The timings include synchronization and output transfer, with model loading and compilation measured separately. Training budgets and batch sizes differed. CVAE and deterministic PCN used 60K updates per seed at batch size 4. FM used 60K at batch size 32, and the refiner used 120K at batch size 4 plus the generated coarse cache. These results support an accuracy-efficiency trade-off on this cohort. [Benchmark CSV](runs/CIS5180_KDE16K_20261119/five_model_comparison.csv) · [Per-car evidence and timing](docs/REPRODUCIBILITY.md#benchmark-evidence)
+| Computational cost and accuracy | PCN-CVAE | FM + RFNet |
+| --- | ---: | ---: |
+| Mean CD-L1 × 1,000 | 9.884 | 8.700 |
+| Inference-active parameters | 7.255M | 9.990M |
+| Warm batch-one inference | 2.98 ms | 155.12 ms |
+| Recorded training time | ≈50 min active per seed | ≈20 h for the complete route |
+
+Warm inference on the RTX 6000 Ada includes synchronization and output transfer. Model loading and compilation were timed separately. Training budgets and timing boundaries differ. CVAE used 60K updates at batch size 4 per seed. The cascade used 60K FM updates at batch size 32 and 120K RFNet updates at batch size 4. Its recorded time includes coarse-cache generation and overhead. [Benchmark CSV](runs/CIS5180_KDE16K_20261119/five_model_comparison.csv) · [Per-car evidence and timing](docs/REPRODUCIBILITY.md#benchmark-evidence)
 
 ## Real-world reconstruction
 
@@ -114,5 +121,5 @@ The benchmark is confined to one vehicle category and a development cohort. A he
 6. H. Wu, H. Luo, H. Wang, J. Wang, and M. Long. *Transolver: A Fast Transformer Solver for PDEs on General Geometries*. ICML, 2024. [Paper](https://proceedings.mlr.press/v235/wu24r.html)
 7. Z. Lyu, Z. Kong, X. Xu, L. Pan, and D. Lin. *A Conditional Point Diffusion-Refinement Paradigm for 3D Point Cloud Completion*. ICLR, 2022. [Paper](https://arxiv.org/abs/2112.03530)
 8. J. L. Schönberger and J.-M. Frahm. *Structure-from-Motion Revisited*. CVPR, 2016. [Paper](https://doi.org/10.1109/CVPR.2016.445)
-9. J. L. Schönberger, E. Zheng, M. Pollefeys, and J.-M. Frahm. *Pixelwise View Selection for Unstructured Multi-View Stereo*. ECCV, 2016. [Paper](https://doi.org/10.1007/978-3-319-46487-9_31)
+9. J. L. Schönberger, E. Zheng, J.-M. Frahm, and M. Pollefeys. *Pixelwise View Selection for Unstructured Multi-View Stereo*. ECCV, 2016. [Paper](https://doi.org/10.1007/978-3-319-46487-9_31)
 10. R. Wang, S. Xu, Y. Dong, Y. Deng, J. Xiang, Z. Lv, G. Sun, X. Tong, and J. Yang. *MoGe-2: Accurate Monocular Geometry with Metric Scale and Sharp Details*. NeurIPS, 2025. [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/336572db3e99930814d6b328d4220cb6-Abstract-Conference.html)
