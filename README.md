@@ -111,6 +111,10 @@ assets/ and docs/              Figures, reproduction guides, and experiment hist
 
 The benchmark is confined to one vehicle category and a development cohort. A held-out test cohort, more seeds, and matched compute budgets would help separate architectural effects from training exposure. Chamfer metrics can reward plausible surfaces while missing thin structures or specific vehicle parts. The photographic pipeline still depends on manual masks, landmarks, and scale priors. Broader training geometry, more viewpoints, and real vehicles with complete reference scans would make the transfer evaluation more informative.
 
+## Acknowledgments
+
+This work was supported by computational resources provided by the Predictive Intelligence Lab at the University of Pennsylvania. We gratefully acknowledge the lab for providing GPU resources for model training and experimental evaluation.
+
 ## References
 
 1. W. Yuan, T. Khot, D. Held, C. Mertz, and M. Hebert. *PCN: Point Completion Network*. 3DV, 2018. [Paper](https://arxiv.org/abs/1808.00671)
